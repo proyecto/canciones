@@ -1,0 +1,54 @@
+---
+title: "Je m'voyais déjà"
+artist: "Charles Aznavour"
+key: "Am"
+capo: 7
+tempo: 100
+tags: ["francés", "chanson", "clásico", "60s"]
+---
+
+## Verso 1
+[Am] [E7] (2) [Am] [A7] [Dm] [Am] [B] [E]
+À18 ans j'ai quitté ma province, bien décidé à empoigner la vie
+Le cœur léger et le bagage mince, j'étais certain de conquérir Paris
+Chez le tailleur le plus chic j'ai fait faire, ce complet bleu qu'était du dernier cri
+Les photos, les chansons et les orchestrations ont eu raison de mes économies
+
+[E7] [A6]* (2) [F] [Bm]_[E7] (2) -[A]
+Je m'voyais déjà en haut de l'affiche en dix fois plus gros que n'importe qui mon nom s'étalait
+Je m'voyais déjà adulé et riche signant mes photos aux admirateurs qui se bousculaient
+J'étais le plus grand des grands fantaisistes
+Faisant un succès si fort que les gens m'acclamaient debout
+Je m'voyais déjà cherchant dans ma liste celle qui le soir pourrait par faveur se pendre à mon cou
+
+[C] [F#m](2) [B7] [E] (2)
+Mes traits ont vieilli, bien sûr, sous mon maquillage
+Mais la voix est là, le geste est précis et j'ai du ressort
+Mon cœur s'est aigri un peu, en prenant de l'âge
+Mais j'ai des idées, j'connais mon métier et j'y crois encore
+> A6 002222/ 2424
+[E7] [A6] (2) [F] [Bm]_[E7] -[A]
+Rien que sous mes pieds de sentir la scène, de voir devant moi un public assis, j'ai le cœur battant
+On m'a pas aidé, je n'ai pas eu de veine mais au fond de moi
+Je suis sûr au moins que j'ai du talent
+
+[Am] [E7] (2) [Am] [A7] [Dm] [Am] [B7] [E]
+Mon complet bleu, y a trente ans que j'le porte et mes chansons ne font rire que moi
+J'cours le cachet, je fais du porte à porte, pour subsister je fais n'importe quoi
+Je n'ai connu que des succès faciles, des trains de nuit et des filles à soldats
+Les minables cachets, les valises à porter, les petits meublés et les maigres repas
+
+[E7] [A6] (2) [F] [Bm]_[E7] (2) -[A]
+Je m'voyais déjà en photographie au bras d'une star l'hiver dans la neige, l'été au soleil
+Je m'voyais déjà racontant ma vie, l'air désabusé à des débutants friands de conseils
+J'ouvrais calmement les soirs de première
+Mille télégrammes de ce Tout-Paris qui nous fait si peur
+Et mourant de trac devant ce parterre entré sur la scène sous les ovations et les projecteurs
+
+[C] [F#m](2) [B7] [E] (2)// [E7] [A6] (2) [F] [Bm]_[E7]-[A]
+J'ai tout essayé pourtant pour sortir du nombre
+J'ai chanté l'amour, j'ai fait du comique et de la fantaisie
+Si tout a raté pour moi, si je suis dans l’ombre,
+Ce n'est pas ma faute, mais celle du public qui n'a rien compris
+On ne m'a jamais accordé ma chance, d'autres ont réussi avec peu de voix et beaucoup d'argent
+Moi j'étais trop pur ou trop en avance, mais un jour viendra je leur montrerai que j'ai du talent

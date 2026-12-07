@@ -31,6 +31,22 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"19 Días y 500 Noches\"\nartist: \"Joaquín Sabina\"\nkey: \"E\"\ncapo: 0\ntempo: 110\ntags: [\"rumba\", \"autor\", \"español\", \"90s\"]\n---\n\n## Intro\n[E] [F#m] [B7] [E]\n\n## Verso 1\n[E] Lo nuestro duró, lo que duran dos peces de hielo\nEn un [F#m] whisky on the rocks,\n[B7] En vez de fingir, o estrellarme una copa de celos,\nLe [E] dio por reír.\n[E] De pronto me vi, como un perro de nadie\nLadrando a las [E7] puertas del [A] cielo, [Am]\nMe de[E]jó un neceser con agravios,\nLa miel en los [B7] labios y escarcha en el [E] pelo.\n\n## Verso 2\n[E] Tenían razón, mis amantes en eso de que antes,\nEl [F#m] malo era yo,\n[B7] Con una excepción: esta vez, yo quería quererla querer\nY [E] ella no.\n[E] Así que se fue, me dejó el corazón en los huesos\nY [E7] yo de ro[A]dillas, [Am]\nDesde el [E] taxi, y haciendo un exceso,\nMe tiró dos [B7] besos, uno por me[E]jilla.\n\n## Coro\n[A] Y regresé a la maldición del cajón sin su [E] ropa,\nA la perdi[B7]ción de los bares de [E] copas,\nA las ceni[A]cientas de saldo y es[E]quina,\nY por esas [B7] ventas del fino [E] Laina,\nPagando las [A] cuentas de gente sin [E] alma\nQue pierde la [F#m] calma con la coca[B7]ína,\nVolviéndome [A] loco, derrochando la bolsa y la [E] vida,\nLa fui poco a [B7] poco, dando por per[E]dida.\n\n## Verso 3\n[E] Y eso que yo, para no agobiar con flores a María,\nPara no ase[F#m]diarla con mi antología de sábanas frías y alcobas vacías,\n[B7] Para no comprarla con bisutería, ni ser el fantoche que va en romería,\nCon la cofra[E]día del Santo Reproche,\nTanto la que[A]ría, que tardé en aprender a olvi[E]darla,\nDiecinueve [B7] días... Y quinientas [E] noches.\n\n## Verso 4\n[E] Dijo: hola y adiós, y el portazo sonó como un signo de interroga[F#m]ción,\nSospecho que a[B7]sí, se vengaba a través del olvido, Cupido de [E] mí.\nNo, no pido perdón, ¿para qué? si me va a perdonar, porque ya no le im[F#m]porta,\nSiempre tuvo la [B7] frente muy alta, la lengua muy larga, y la falda muy [E] corta.\n\n## Verso 5\n[E] Me abandonó como se abandonan los zapatos [F#m] viejos,\nDestrozó el cris[B7]tal de mis gafas de lejos,\nSacó del es[E]pejo su vivo retrato,\nY fui tan to[E7]rero por los calle[A]jones [Am]\nDel juego y el [E] vino, que ayer el portero\nMe echó del ca[B7]sino de Torrelodones. [E]\nQué pena tan [A] grande, negaría el Santo Sacra[E]mento\nEn el mismo mo[B7]mento que ella me lo [E] mande.\n\n## Coro Final\n[A] Y regresé a la maldición del cajón sin su [E] ropa,\nA la perdi[B7]ción de los bares de [E] copas,\nA las ceni[A]cientas de saldo y es[E]quina,\nY por esas [B7] ventas del fino [E] Laina...\nTanto la que[A]ría, que tardé en aprender a olvi[E]darla,\nDiecinueve [B7] días... Y quinientas [E] noches.\n"
   },
   {
+    "id": "99-luftballons",
+    "title": "99 Luftballons",
+    "artist": "Nena",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "alemán",
+      "pop",
+      "80s",
+      "clásico"
+    ],
+    "file": "canciones/99-luftballons.md",
+    "content": "---\ntitle: \"99 Luftballons\"\nartist: \"Nena\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"alemán\", \"pop\", \"80s\", \"clásico\"]\n---\n\n## Verso 1\n[C]              [Am]\nHast du etwas Zeit für mich?\n[F]                    [G]\nDann singe ich, ein Lied für dich\n[C]  [Am]\nVon 99 Luftballons\n[F]                              [G]\nAuf ihrem Weg zum Horizont\n[C]                         [Am]\nDenkst du vielleicht grad an mich?\n[F]                     [G]\nDann singe ich, ein Lied für dich\n[C]     [Am]\nVon 99 Luftballons\n[F]                       [G]\nUnd, dass sowas, von sowas kommt\n[C]    [Am]                 [F]                           [G]\n99 Luftballons, auf ihrem Weg zum Horizont\nHielt man für Ufos aus dem All\nDarum schickte ein General\n-'Ne Fliegerstaffel hinterher\nAlarm zu geben, wenn's so wär\nDabei war'n dort am Horizont, nur 99 Luftballons\n\n-99 Düsenflieger, jeder war ein großer Krieger\nHielten sich für Captain Kirk\nEs gab ein großes Feuerwerk\nDie Nachbarn haben nichts gerafft\nUnd fühlten sich gleich angemacht\nDabei schoss man am Horizont\nAuf 99 Luftballons\n"
+  },
+  {
     "id": "a-contracorriente",
     "title": "A contracorriente",
     "artist": "David Bisbal & Álvaro Soler",
@@ -44,6 +60,37 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/a-contracorriente.md",
     "content": "---\ntitle: \"A contracorriente\"\nartist: \"David Bisbal & Álvaro Soler\"\nkey: \"Em\"\ncapo: 1\ntempo: 100\ntags: [\"pop latino\", \"alegre\", \"español\"]\n---\n## Intro\n[#1] [Em] [D] [C] (2)\n\n## Verso 1\n[Em] Voy contracorriente, al andar, pero no me pueden [D] cansar\n[C] Levantando el polvo, para atrás, [D] sé que la batalla acaba de empezar\n[Em] Suenan los tambores del alma, [D] llorando las luces de la alarma\n[C] Llevo mi bandera, a [B7] jugar… la batalla acaba de empezar\n\n## Verso 2\n[Em] Uh, uh-uh… [D] Persiguiendo el [C] sol\n[Em] Soy caminante en camisa tejana, [D] sigo por el rumbo, voy persiguiendo al sol\n[C] Subo el río, a contracorriente, nadie me detiene, [D] voy persiguiendo al sol\n\n## Coro\n[Em] A contracorriente, y aunque caiga la tormenta, [D] yo nunca pierdo la fuerza\n[C] Este es mi lugar, persiguiendo al [B7] sol\n[Em] A contracorriente, y aunque caiga la tormenta, [D] yo nunca pierdo la fuerza\n[C] Este es mi lugar, persiguiendo, persiguiendo al sol, oh\n\n## Puente\nPor todos los que sueñan, con triunfar echando el miedo, pa fuera\nPor todos los que buscan, su lugar, sé que la batalla no acaba ya\nDicen que no puedo, que más da, yo sigo a mi aire a mí me da igual\nSoñando fuerte y además, mi batalla es la única que hay…\n\n[Em] Soy caminante en camisa tejana, [D] sigo por el rumbo, voy persiguiendo al sol\n[C] Subo el río, a contracorriente, nadie me detiene, [D] voy persiguiendo al sol\n[Em] A contracorriente, y aunque caiga la tormenta, [D] yo nunca pierdo la fuerza\n[C] Este es mi lugar, persiguiendo al sol\n[Em] A contracorriente, y aunque caiga la tormenta, [D] yo nunca pierdo la fuerza\n[C] Este es mi lugar, persiguiendo, persiguiendo al sol\n\nPero cuando me lloren las manos (Cuando me lloren las manos)\nEllas me dirán por donde ir (Me dirán, me dirán, yeah)\nDejaré mi huella en cada paso, oh, ellas me enseñarán a vivir\n\n[C] [D] [Em] (3) [C] [B7]\nA contracorriente la-la-ra-la-ra-la-la-ra…\n\nEste es mi lugar, persiguiendo al sol\nA contracorriente la-la-ra-la-ra-la-la-ra…\n\nEste es mi lugar, persiguiendo, persiguiendo al sol, la-la-ra-la-ra-la-la-ra…\nEste es mi lugar, persiguiendo, persiguiendo al sol\n"
+  },
+  {
+    "id": "a-far-l-amore-comincia-tu",
+    "title": "A far l'amore comincia tu",
+    "artist": "Raffaella Carrà",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "pop",
+      "clásico",
+      "70s"
+    ],
+    "file": "canciones/a-far-l-amore-comincia-tu.md",
+    "content": "---\ntitle: \"A far l'amore comincia tu\"\nartist: \"Raffaella Carrà\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"pop\", \"clásico\", \"70s\"]\n---\n\n## Verso 1\n[Am] -[Dm] [E7]                             [Am] (2)\n(Ahahaha) A far l'amore comincia tu (2)\n\n[Am] [Dm] [Am] (2)\nSe lui ti porta su un letto vuoto\nIl vuoto daglielo indietro a lui\nFagli vedere che non è un gioco\nFagli capire quello che vuoi\n\n[Am] [Dm] [E7] [Am] (2)\n(Ahahaha) A far l'amore comincia tu (2)\n\n[Am] [Dm] (2)\nE se si attacca col sentimento\nPortalo in fondo ad un cielo blu\nLe sue paure di quel momento\nLe fai scoppiare soltanto tu\n\n[A] [E7] [A] (2)\nScoppia, scoppia mi sco-\nScoppia, scoppia mi scoppia il cuor (2)\n\n[D] [A] [E] [Am]\nLiebe, Liebe, Liebelei\nÈ un disastro se te ne vai\nScoppia, scoppia mi sco’\nScoppia, scoppia mi scoppia il cuor\n\n[Am] [B7] [E7] [Am] (2)\n(Ahahaha) A far l'amore comincia tu (2)\n\n[D] [A] [E] [Am]\nScoppia, scoppia mi sco-\nScoppia, scoppia mi scoppia il cuor (4)\n\n[D] [A] [E] [Am]\nLiebe, Liebe, Liebelei\nÈ un disastro se te ne vai\nScoppia, scoppia mi sco’\nScoppia, scoppia, mi scoppia il cuor (4)\n"
+  },
+  {
+    "id": "a-me-mi-piace",
+    "title": "A me mi piace",
+    "artist": "Alfa & Manu Chao",
+    "key": "Dm",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "pop",
+      "2020s"
+    ],
+    "file": "canciones/a-me-mi-piace.md",
+    "content": "---\ntitle: \"A me mi piace\"\nartist: \"Alfa & Manu Chao\"\nkey: \"Dm\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"pop\", \"2020s\"]\n---\n\n## Verso 1\n[Dm] [Am] [G] [Dm]\n¿Qué horas son, mi corazón? (Te lo dije bien clarito)\nManu! ¡Aquí presente! Come va, amico mio?\n¿Qué pasa con la calle en Génova?\nA me mi piace il sole che mi scalda e la pelle me la cambia\nLa tua schiena che si inarca e mi sembra il Sud Italia\nAmo i nasi alla francese ed i baci all'eschimese\nInventarmi le parole quando canto un pezzo inglese\nA me mi piace dire, \"A me mi piace\" anche se non si dice\nPerò rende l'idea in maniera molto più efficace\nAmo G-E col mare mosso, il caffè col vino rosso\nQuando il primo settembre sembra il 32 di agosto, eh\n\nSei luce la mattina (me gustas tú)\nLa mia serotonina (me gustas tú)\nMi fai alzare l'autostima\n(Me gustas tú, me gustas tutto, me gustas tú)\nPiù del Mar Mediterraneo (me gustas tú)\nUna domenica allo stadio (me gustas tú)\nCon te ho tutto il necessario (me gustas tú)\nSì, me gustas tutto, me gustas tú\n\nPerché, tu sei come Roma -qualunque strada porta da te,\nSì, mi porta da te (11 de la noche en Managua Nicaragua)\nStavo pensando, se dormi otto ore al giorno,\nSon cento giorni in un anno\nMa fossi qui con me, non dormiremmo così tanto\nSì, così tanto, sì, così tanto\nA testa bassa mentre stavo camminando\nMi sono accorto ieri che il cielo parte dai piedi\nChe le cose cambian forma in base a come le vedi\nE a me mi piace che matchiamo l'energia\nE anche se vado via, mi prendi ovunque\nUn po' come Radio Maria\n\nSei luce la mattina (me gustas tú)\nLa mia serotonina (me gustas tú)\nMi fai alzare l'autostima\n(Me gustas tú, me gustas tutto, me gustas tú)\nPiù del Mar Mediterraneo (me gustas tú)\nUna domenica allo stadio (me gustas tú)\nCon te ho tutto il necessario (me gustas tú)\n[Am]\nSì, me gustas tutto, me gustas tú,\nManu! Che vita intensa (La-la-la-la, La-la-la-la)\nÈ il nostro grande cuore (La-la-la-la, La-la-la-la)\n(¿Qué pasa por la calle?) (La-la-la-la, La-la-la-la)\nYo digo un, dos, tres, cuatro\nSei luce la mattina (me gustas tú)\nLa mia serotonina (me gustas tú)\nMi fai alzare l'autostima\n(Me gustas tú, me gustas tutto, me gustas tú)\nPiù di Genova e Bilbao (me gustas tu)\nDi un concerto che è sold out (me gustas tú)\nPiù di Alfa e Manu Chao (me gustas tú)\nSì, me gustas tutto, me gustas tú.\n"
   },
   {
     "id": "a-mi-manera-siempre-asi",
@@ -75,6 +122,21 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/a-quien-le-importa.md",
     "content": "---\ntitle: \"A quién le importa\"\nartist: \"Alaska y Dinarama\"\nkey: \"Dm\"\ncapo: 0\ntempo: 100\ntags: [\"pop\", \"synthpop\", \"80s\", \"español\"]\n---\n\n## Intro\n[Dm]\n\n[Am] Susurra a mis espaldas y a mí me importa un bledo\n[Dm] Que más me da, si soy distinta a ellos, [G] no soy de [C] nadie, no [B7] tengo [E7] dueño\n[Am] Yo sé que me critican, me consta que me odian\n[Dm] La envidia les corroe, mi vida les agobia\n¿Por qué será? Yo no tengo la culpa, [G] mi circun[C]stancia les [B7] in[E7]sulta.\n\n[Dm] Mi destino es el [G] que yo de[C]cido, el [F] que yo e[Dm]lijo para [G] mi [E7]\n\n[Am] ¿A quién le importa [Dm] lo que yo haga?\n[G] ¿A quién le importa [C] lo que yo diga?\n[F] Yo soy así, y a[B7]sí seguiré, nunca cam[E7]biaré\n\n[Am] Quizá la culpa es mía, por no seguir la norma\n[Dm] Ya es demasiado tarde, para cambiar ahora\n[Am] Me mantendré, [D] firme en mis convic[G]ciones, reforza[C]ré mis [B7] posi[E7]ciones\n\n[Dm] Mi destino es el [G] que yo de[C]cido, el [F] que yo e[Dm]lijo para [G] mí [E7]\n"
+  },
+  {
+    "id": "aan-de-kust",
+    "title": "Aan de kust",
+    "artist": "Bløf",
+    "key": "G",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "neerlandés",
+      "pop rock",
+      "90s"
+    ],
+    "file": "canciones/aan-de-kust.md",
+    "content": "---\ntitle: \"Aan de kust\"\nartist: \"Bløf\"\nkey: \"G\"\ncapo: 0\ntempo: 100\ntags: [\"neerlandés\", \"pop rock\", \"90s\"]\n---\n\n## Verso 1\n[G]           [Em]                  [Bm]\nDe zoute zee slaakt een diepe zilte zucht\n[G]                          [Em]        [Bm]\nBoven het vlakke land, trilt stil de warme lucht\n[G]                                   [Em]               [Bm]\nIemand slaat soms onverwacht, maar zeker op de vlucht\n[G]        [Em]      [Bm]\nAlarmfase twee, is hier nauwelijks nog berucht\nAm               C                                                   D    Dsus4     D\nMaar men weet het niet, en zwijgt van wat men hoort en ziet\n\n[G]            [Em]        [Bm]                      [C]                 [D]\nHier aan de kust, de Zeeuwse kust, waar de mensen onbewust\n[Em]      [D]           [C]                     [Em]     [D]                [C]\nZin in mosselfeesten krijgen, en van eten slechts nog zwijgen\n[Em]         [D]         [C]         [Am]              [Bm]               [C]\nAls ze zat zijn en voldaan, dan weer rustig slapen gaan.\n[G]          [Em]         [Bm]                        [C]           [D]\nHier aan de kust, de Zeeuwse kust, waar een ieder onbewust\n[Em]                [D]          [C]                       [Em]        [D]      [C]\nIn het Duits wordt aangesproken, waar de ketting is gebroken\n[Em]        [D]            [C]        [Am]        [Bm]                     [C]\nEn alle schepen zijn verbrand, maar er is niets aan de hand\n\n[G]                            [Em]                [Bm]\nVlissingen ademt zwaar, en moedeloos vannacht\n[G]           [Em]                [Bm]\nDe haven is verlaten, want er is nog maar een vracht\n[G]                      [Em]               [Bm]\nDie moet in het donker buitengaats worden gebracht\n[G]                                 [Em]          [Bm]\nGedenk, de goede tijden, van zuiverheid en kracht\nAm              C                                                  D     Dsus4     D\nMaar men weet het niet en zwijgt van wat men hoort en ziet\n"
   },
   {
     "id": "abre-la-puerta",
@@ -162,6 +224,36 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Agua del pozo\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n## Verso 1\nAGU\n[F]-[Fm]-[C]-[Am]-[Dm]-[G7]-[C] (bis)\nAQUELLOS [C] TIEMPOS QUE VIVISTE JUNTO\n[E],\n[G] AQUELLOS TIEMPOS QUE TU AMOR FU\nPARA MI,\nQUE A TU INOCENCIA ME CONFIE\nY A TUS ENCANTOS ME [C] RENDI.\nMAS SI HE SABIDO QUE AL FIN TE IBA YO\nPERDER,\nTE HUBIERA [C7] DADO YO A [F] BEBER\nAGUA DEL [F] POZO DE LA [Fm] VIRGEN MEJICANA\nPA'QUE APRENDIERAS [Dm] [Am] TU [G7] A [C] QUERER.\n[G] Y AHORA TE MIRO CON DESPRECIO\nIGUAL,\nCARA [D] A [G] CARA\n[G] Y SI TE ACERCAS A MI LADO A COQUETEA\nYA [D] NO ES [G7] IGUAL.\nA DEL POZO\n[C] MAS SI HE SABIDO QUE AL FIN TE IBA YO A\nPERDER,\nE TE HUBIERA [C7] DADO YO A [F] BEBER\n[F]                  [Fm]\n[C] AGUA DEL POZO DE LA VIRGEN MEJICANA\nPA'QUE [Am] APRENDIERAS [Dm] A [C] [G7] QUERER.\n[F]-[Fm]-[C]-[Am]-[Dm]-[G7]-[C]\nA\n[C]-[G]-[C]-[C7]-[F]-[Fm]-[C]-[Am]-[Dm]-\n[C] [G7] DO(VERSION LIBRE)\nY AHORA TE MIRO...\n[F]                    [Fm]\n[C] [D] AGUA DEL POZO DE LA VIRGEN MEJICANA\n[C] [G7] [Dm] [Am] SIN\nPA'QUE APRENDIERAS TU A QUERER\n[D] R\n"
   },
   {
+    "id": "aguas-do-dao",
+    "title": "Águas do Dão",
+    "artist": "Popular",
+    "key": "D",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "portugués",
+      "popular",
+      "tradicional"
+    ],
+    "file": "canciones/aguas-do-dao.md",
+    "content": "---\ntitle: \"Águas do Dão\"\nartist: \"Popular\"\nkey: \"D\"\ncapo: 0\ntempo: 100\ntags: [\"portugués\", \"popular\", \"tradicional\"]\n---\n\n## Verso 1\n[D] [A]/ [D] / [G] [D] / [A] [D]\nQuando Deus criou o mundo\nPor vontade ou brincadeira\nFez o céu depois a Terra\nE a seguir a parreira\nFez o céu depois a Terra\nE a seguir a parreira\n[D] [A]/ [D] / [G] [D] / [A] [D]\nÉ a alegria da vida\nQue a gente sente melhor\nO vinho é coisa santa\nNão o bebesse o prior\nO vinho é coisa santa\nNão o bebesse o prior\n\n[F#] [Bm] [G] [D] [A] [D]\nAi amor, onde é que isto vai parar?\nForam as águas do Dão\nFiquei de pernas para o ar\nForam as águas do Dão\nFiquei de pernas para o ar\n\n[D] [A]/ [D] / [G] [D] / [A] [D]\nE quando falta a coragem\nP'ra garota conquistar\nHá sempre uns copos à espera\nQue nos podem ajudar\nHá sempre uns copos à espera\nQue nos podem ajudar\nEm tempos de marração,\nQuando tudo corre mal\nUma noitada nas águas\nLevanta logo a moral\nUma noitada nas águas\nLevanta logo a moral\n\n[F#] [Bm] [G] [D] [A] [D]\nAi amor, onde é que isto vai parar?\nForam as águas do Dão\nFiquei de pernas para o ar\nForam as águas do Dão\nFiquei de pernas para o ar\n"
+  },
+  {
+    "id": "al-vent",
+    "title": "Al vent",
+    "artist": "Raimon",
+    "key": "Em",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "catalán",
+      "canción de autor",
+      "himno"
+    ],
+    "file": "canciones/al-vent.md",
+    "content": "---\ntitle: \"Al vent\"\nartist: \"Raimon\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"catalán\", \"canción de autor\", \"himno\"]\n---\n\n## Verso 1\n[Em] [Am] [Em] [B7] [Em]\nAl vent, la cara al vent,\nEl cor al vent, les mans al vent,\nEls ulls al vent, al vent del món.\n\nI tots, tots plens de nit,\nBuscant la llum, buscant la pau,\nBuscant a Déu al vent del món.\n\n[B7] [Em] [Am] [Em] [B7] [Em]\nLa vida ens dóna penes,\nJa el nàixer és un gran plor.\nLa vida pot eixe plor,\nPerò nosaltres…\n\n[Em] [Am] [Em] [B7] [Em]\nAl vent, la cara al vent,\nEl cor al vent, les mans al vent\nEls ulls al vent, al vent del món\nEls ulls al vent… al vent del món!!\n"
+  },
+  {
     "id": "alfonsina-y-el-mar",
     "title": "Alfonsina y el mar",
     "artist": "Tuna de Filosofía y Letras de Málaga",
@@ -205,6 +297,22 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Algo se muere en el alma\"\nartist: \"Cantores de Híspalis\"\nkey: \"E\"\ncapo: 0\ntempo: 100\ntags: [\"sevillana\", \"clásico\", \"popular\"]\n---\n\n## Intro\n[E] [F] [E] (2)\n\n## 1ª Sevillana\n[E] Algo se muere en el alma, cuando un a[F]migo se [E] va.\nAlgo se muere en el alma, cuando un a[F]migo se [E] va.\nY va de[Am]jando una huella que no se [F] puede bo[E]rrar.\nY va de[Am]jando una huella que no se [F] puede bo[E]rrar.\n\n## Estribillo\nNo te [Am] vayas toda[E]vía, no te [F] vayas, por fa[E]vor,\nNo te [Am] vayas toda[E]vía, que hasta la gui[F]tarra [E] mía\nLlora [F] cuando dice a[E]diós.\n\n## 2ª Sevillana\n[E] Un pañuelo de silencio a la hora [F] de par[E]tir.\nUn pañuelo de silencio a la hora [F] de par[E]tir.\nPorque hay pa[Am]labras que hieren y no se [F] deben de[E]cir.\nPorque hay pa[Am]labras que hieren y no se [F] deben de[E]cir.\n\n## Estribillo\nNo te [Am] vayas toda[E]vía, no te [F] vayas, por fa[E]vor,\nNo te [Am] vayas toda[E]vía, que hasta la gui[F]tarra [E] mía\nLlora [F] cuando dice a[E]diós.\n\n## 3ª Sevillana\n[E] El barco se hace pequeño cuando se a[F]leja en el [E] mar.\nEl barco se hace pequeño cuando se a[F]leja en el [E] mar.\nY cuando [Am] se va perdiendo, ¡qué grande [F] es la sole[E]dad!\nY cuando [Am] se va perdiendo, ¡qué grande [F] es la sole[E]dad!\n\n## Estribillo\nNo te [Am] vayas toda[E]vía, no te [F] vayas, por fa[E]vor,\nNo te [Am] vayas toda[E]vía, que hasta la gui[F]tarra [E] mía\nLlora [F] cuando dice a[E]diós.\n\n## 4ª Sevillana\n[E] Ese vacío que deja el amigo [F] que se [E] va.\nEse vacío que deja el amigo [F] que se [E] va.\nEs como un [Am] pozo sin fondo que no se [F] vuelve a lle[E]nar.\nEs como un [Am] pozo sin fondo que no se [F] vuelve a lle[E]nar.\n\n## Estribillo Final\nNo te [Am] vayas toda[E]vía, no te [F] vayas, por fa[E]vor,\nNo te [Am] vayas toda[E]vía, que hasta la gui[F]tarra [E] mía\nLlora [F] cuando dice a[E]diós.\n"
   },
   {
+    "id": "aline",
+    "title": "Aline",
+    "artist": "Christophe",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "balada",
+      "clásico",
+      "60s"
+    ],
+    "file": "canciones/aline.md",
+    "content": "---\ntitle: \"Aline\"\nartist: \"Christophe\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"balada\", \"clásico\", \"60s\"]\n---\n\n## Verso 1\n[C] [E7] [F] [G7]\nJ'avais dessiné sur le sable\nSon doux visage, qui me souriait\nPuis  il a plu sur cette plage\nDans cet orage, elle a disparu\n\nEt j'ai crié, crié \"Aline!\"\nPour qu'elle revienne\nEt j'ai pleuré, pleuré\nOh j'avais, trop de peine\n\nJe me suis assis auprès de son âme\nMais la belle dame s'était enfuie\nEt je l'ai cherchée sans plus y croire\nEt sans un espoir, pour me guider\n\nEt j'ai crié, crié \"Aline!\"\nPour qu'elle revienne\nEt j'ai pleuré, pleuré\nOh j'avais trop peine\n\nJe n'ai gardé, que ce doux visage\nComme une épave sur le sable mouillé\n\nEt j'ai crié, crié \"Aline!\"\nPour qu'elle revienne\nEt j'ai pleuré, pleuré\nOh j'avais trop peine\n\nEt j'ai crié, crié \"Aline!\"\nPour qu'elle revienne\nEt j'ai pleuré, pleuré\nOh j'avais trop peine\n\nEt j'ai crié \"Aline! Aline! Aline!\nAline! Aline! Aline!\"\n"
+  },
+  {
     "id": "all-my-loving",
     "title": "All My Loving",
     "artist": "The Beatles",
@@ -222,6 +330,21 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/all-my-loving.md",
     "content": "---\ntitle: \"All My Loving\"\nartist: \"The Beatles\"\nkey: \"Dm\"\ncapo: 0\ntempo: 100\ntags: [\"rock\", \"pop\", \"60s\", \"classic\", \"inglés\", \"tuna\", \"español\"]\n---\n\n## Intro\n[Dm] [G] [C] [Am]\n\n## Verso 1\nClose your [Dm] eyes and I'll [G] kiss you, to[C]morrow I'll [Am] miss you\nRe[F]member I'll [Dm] always be [Bb] true [G]\nAnd then [Dm] while I'm a[G]way, I'll write [C] home every [Am] day\nAnd I'll [F] send all my [G] loving to [C] you\n\n## Verso 2\nI'll pre[Dm]tend that I'm [G] kissing the [C] lips I am [Am] missing\nAnd [F] hope that my [Dm] dreams will come [Bb] true [G]\nAnd then [Dm] while I'm a[G]way, I'll write [C] home every [Am] day\nAnd I'll [F] send all my [G] loving to [C] you\n\n## Coro\nAll my [Am] loving [C+] I will send to [C] you\nAll my [Am] loving, [C+] darling, I'll be [C] true\n\n## Solo\n[F] [C] [Dm] [G] [C]\n\n## Verso 3\nClose your [Dm] eyes and I'll [G] kiss you, to[C]morrow I'll [Am] miss you\nRe[F]member I'll [Dm] always be [Bb] true [G]\nAnd then [Dm] while I'm a[G]way, I'll write [C] home every [Am] day\nAnd I'll [F] send all my [G] loving to [C] you\n\n## Coro\nAll my [Am] loving [C+] I will send to [C] you\nAll my [Am] loving, [C+] darling, I'll be [C] true\nAll my [Am] loving, all my [C] loving, ooh\nAll my [Am] loving I will send to [C] you\n"
+  },
+  {
+    "id": "allez-reste",
+    "title": "Allez reste",
+    "artist": "Boulevard des Airs & Vianney",
+    "key": "Em",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "pop",
+      "2010s"
+    ],
+    "file": "canciones/allez-reste.md",
+    "content": "---\ntitle: \"Allez reste\"\nartist: \"Boulevard des Airs & Vianney\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"pop\", \"2010s\"]\n---\n\n## Verso 1\n[Em]     [C]               [G]                [Am]                [Em]\nJ'ai les souvenirs qui toussent et la mémoire qui bégaie\n[C]         [G]                        [D]\nLe temps a filé en douce sans m'en parler\n[Em]-[C]                      [G]                [Am]                [Em]\nEt j'ai beau faire au mieux, j'ai beau sans cesse essayer\n[C]                 [G]                [D]\nCe que j'ai vu de mes yeux s'est délavé\n\n[Em]                    [C]                [G]                  [D]\nToi le rire, de mon enfance, toi l'odeur, de mon école\n[Em]                  [C]             [G]                  [D]\nToi mon amour, perdu d'avance, j'ai peur que tu t'envoles\n[Em]            [C]                            [G]                         [Am]\nAllez reste, allez reste encore un peu, toi et moi devenir vieux,\n[Em]            [C]                            [G]                            [D]\nAllez reste, allez reste encore un peu, toi et moi faire au mieux (bis)\n[Em]    [C]     [G]    [D]              [Em]                [C]       [D]\nDa-ba-da-ba dam, da-ba-da-ba-da (3) da-ba-da-ba dam\n\n[Em]     [C]           [G]                [Am]            [Em]\nJe me rêvais éléphant, me voilà devenu moineau\n[C]               [G]                          [D]\nOn ne dompte pas le temps, ce drôle d'oiseau\n[Em]  [C]         [G]          [Am]                 [Em]\nOn égare les valises, qui gardent nos moments\n[C]                    [G]                      [D]\nEt se vident de nos remises, à pas de géant\n\n[Em]                    [C]                [G]                  [D]\nToi le rire, de mon enfance, toi l'odeur, de mon école\n[Em]                  [C]             [G]                  [D]\nToi mon amour, perdu d'avance, j'ai peur que tu t'envoles\n[Em]            [C]                            [G]                         [Am]\nAllez reste, allez reste encore un peu, toi et moi devenir vieux,\n[Em]            [C]                            [G]                            [D]\nAllez reste, allez reste encore un peu, toi et moi faire au mieux (bis)\n[Em]    [C]     [G]    [D]              [Em]                [C]       [D]\nDa-ba-da-ba dam, da-ba-da-ba-da (3) da-ba-da-ba dam\n"
   },
   {
     "id": "alma-corazon-y-vida",
@@ -371,6 +494,21 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Amiga\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"Bm\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n[A] AMIGA HAY QUE VER COMO ES EL [C#m] AMOR\nQUE VUELVE A QUIEN LO [B7] TOMA\nGAVILAN O [D] PALOMA\nPOBRE [Bm] TONTO, INGENUO [E] CHARLATAN\nQUE FUI [Bm] PALOMA POR QUERER [B7] SER [E] GAVILAN\n[A] AMIGA,IGA,IGA,IGA HAY QUE VER COMO ES EL [C#m] AMOR\nQUE VUELVE A QUIEN LO [B7] TOMA\nGAVILAN O [D] PALOMA\nPOBRE [Bm] TONTO,(SHUBARIBARI) INGENUO [E] CHARLATAN(WASHUBARIIBARI)\nQUE FUI [Bm] PALOMA POR QUERER [B7] SER [E] GAVILAN\n## Instrumental\nAMIGA...\nAMIGA (A CAPELLA)\n"
   },
   {
+    "id": "amigo-roberto-carlos",
+    "title": "Amigo",
+    "artist": "Roberto Carlos",
+    "key": "Am",
+    "capo": 2,
+    "tempo": 100,
+    "tags": [
+      "portugués",
+      "balada",
+      "clásico"
+    ],
+    "file": "canciones/amigo-roberto-carlos.md",
+    "content": "---\ntitle: \"Amigo\"\nartist: \"Roberto Carlos\"\nkey: \"Am\"\ncapo: 2\ntempo: 100\ntags: [\"portugués\", \"balada\", \"clásico\"]\n---\n\n## Verso 1\nIntro: [Am] [Dm] [G] [Am] (2)\n[Am] [Dm] [G] [C]/ [F] [Dm] [E] [Am]\nVocê meu amigo de fé,\nMeu irmão camarada\nAmigo de tantos caminhos\nE tantas jornadas\nCabeça de homem,\nMas o coração de menino\nAquele que está do meu lado\nEm qualquer caminhada\n[Am] [Dm] [G] [C]/ [F] [Dm] [E] [Am]\nMe lembro de todas as lutas,\nMeu bom companheiro\nVocê tantas vezes provou\nQue é um grande guerreiro\nO seu coração é uma casa\nDe portas abertas\nAmigo você é o mais certo\n[Am] [Dm] [G] [Am]\nDas horas incertas\n[Am] [Dm] [G] [C]/ [F] [Dm] [E] [Am]\nÀs vezes em certos momentos\nDifíceis da vida\nEm que precisamos de alguém\nPra ajudar na saída\nA sua palavra de força,\nDe fé e de carinho\nMe dá a certeza de que eu\nNunca estive sozinho\n[Am] [Dm] [G] [C]/ [F] [Dm] [E] [Am]\nVocê meu amigo de fé,\nMeu irmão camarada\nSorriso e abraço festivo\nDa minha chegada\nVocê que me diz as verdades\nCom frases abertas\nAmigo você é o mais certo\n[Am] [Dm] [G] [Am]\nDas horas incertas\n[Am] [Dm] [G] [Am]\nNão preciso nem dizer,\nTudo isso que eu lhe digo\nMas é muito bom saber,\nQue você é meu amigo (3)            * sh\n(2º Que eu tenho um grande amigo)\n"
+  },
+  {
     "id": "amor-y-fiesta",
     "title": "Amor y fiesta",
     "artist": "Tuna de Filosofía y Letras de Málaga",
@@ -460,6 +598,21 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Ansiedad\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"G\"\ncapo: 4\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n(CEJILLA EN 4º TRASTE)\n[D7]-[G]-[Em]-[Am]-[D7]-[G]-[B7]-[Em]-[B7]-[Em]-[D7]\n[C]-[Cm]-[G]-[Em]-[Am]-[D7]-[G]\n[G] ANSIEDAD, [D7] DE TENERTE EN MIS [D7] [G] BRAZOS\n## Verso 1\nSOL           LA#dis               LAm\nMUSITANDO PALABRAS DE AMOR\n[D7] ANSIEDAD, [Am] DE TENER TUS [Am] [D7] ENCANTOS\nY EN LA [C] BOCA [C] VOLVERTE A [D7] BESAR\nANSIEDAD...\nTAL VEZ ESTE LLORANDO [B7] AL [Em] RECORDARTE\nTUS LAGRIMAS SON [B7] PERLAS QUE CAEN AL [D] [Em] MAR\nY EL ECO ADORMECIDO [Cm] [C] DE ESTE [Em] [G] LAMENTO\nHACE QUE ESTES [Am] PRESENTE [D7] EN MI [G] SOÑAR\nQUIZAS ESTE LLORANDO [B7] TU [Em] PENSAMIENTO\nY ESTRECHES MI [B7] RETRATO CON [D] [Em] FRENESÍ\nY HASTA TU OIDO [Cm] [C] LLEGUE LA MELODIA [Em] [G] SALVAJE\nY EL ECO DE LA [Am] PENA DE ESTAR [D7] SIN [G] TI\n[Am]-[D7]-[G]-[Em]-[Am]-[D7]-[G]-[A#m]-[D#]-[G#m]-[Fm]-[Am]-[D7]-[G]\nPOR LA [Cm] [C] ANSIEDAD DE TENERTE EN MIS [Em] [G] BRAZOS\nY EL ECO [Am] DE LA PENA [D7] DE ESTAR [G] SIN TI\n"
   },
   {
+    "id": "arrels",
+    "title": "Arrels",
+    "artist": "Els Esquirols",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "catalán",
+      "folk",
+      "tradicional"
+    ],
+    "file": "canciones/arrels.md",
+    "content": "---\ntitle: \"Arrels\"\nartist: \"Els Esquirols\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"catalán\", \"folk\", \"tradicional\"]\n---\n\n## Verso 1\n[C] [Dm] [G7] [C] (2) [Am] [Em] (2) [F] [C] [G]\nCal que deixi la meva casa i prengui el bastó\nCal que amb una esperança trenqui la tristor\nFaré una cabana de pedra i de fang\nOn la terra em doni el seu guany\n\n[Am] [Em] (2) [F] [G] [C] [E7]/ [Am] [Em] (2) [F] [Dm] [G]\nClavaré les meves arrels\nCreixent de cara al cel\nDonaré fruit abundós\nI l'hivern em despullarà\nDe neu em cobrirà\nNeu que es fondrà a poc a poc.\n\n[C] [Dm] [G7] [C] (2) [Am] [Em] (2) [F] [C] [G]\nDesprés de la lluita intensa, vindrà el repòs\nDeixaré la terra adobada pel meu esforç.\nEls fills que em segueixin potser marxaran,\nPerò vagin on vagin, constants\n\n[Am] [Em] (2) [F] [G] [C] [E7]/ [Am] [Em] (2) [F] [Dm] [G](Bis)\nClavaran les seves arrels\nCreixent de cara al cel\nDonaran fruit abundós\nI l'hivern els despullarà\nDe neu els cobrirà\nNeu que es fondrà a poc a poc\n\n[C] [Dm] [G7] [C] (2)\nCal que deixi la meva casa i prengui el bastó\ncal que amb una esperança trenqui la tristor\n"
+  },
+  {
     "id": "asi-es-mi-granada",
     "title": "Así es mi Granada",
     "artist": "Popular",
@@ -520,6 +673,22 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/ayo-technology.md",
     "content": "---\ntitle: \"Ayo Technology\"\nartist: \"Milow\"\nkey: \"Am\"\ncapo: 2\ntempo: 100\ntags: [\"acoustic\", \"pop\", \"2000s\", \"inglés\"]\n---\n\n## Intro\n[Am] [G] [F]\n\n## Verso 1\n[Am] Baby this a new [G] age, you like my new [F] craze\nLet's get to[Am]gether, maybe [G] we can start a new [F] phase.\nThe [Am] smokes got the [G] club all hazy,\n[F] Spotlights don't do you justice baby\n[Am] Why don't you come [G] over here,\n[F] You got me saying:\n[Am] Ayo, I'm tired of [G] using technology,\n[F] Why don't you sit down, on top of me\n[Am] Ayo, I'm tired of [G] using technology\n[F] I need you right in front of me\n\n[Am] She work it girl, [G] she work the pole\n[F] She break it down, she take it low\n[Am] She’s fine as hell, [G] she’s about the dough\n[F] She doing her thing out on the floor\n[Am] Her money money, she [G] makin' makin’\n[F] Look at the way she shakin'\n[Am] Make you wanna touch it, [G] make you wanna taste her\n[F] Have you lustin' for her…\nGo crazy, face it\n\n[Am] Baby this a new [G] age, you like my new [F] craze\nLet's get to[Am]gether, maybe [G] we can start a new [F] phase\nThe [Am] smokes got the [G] club all hazy,\n[F] Spotlights don't do you justice baby\n[Am] Why don't you come [G] over here,\n[F] You got me saying:\n[Am] Ayo, I'm tired of [G] using technology,\n[F] Why don't you sit down on top of me\n[Am] Ayo, I'm tired of [G] using technology\n[F] I need you right in front of me.\n"
+  },
+  {
+    "id": "azzurro",
+    "title": "Azzurro",
+    "artist": "Adriano Celentano",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "pop",
+      "clásico",
+      "60s"
+    ],
+    "file": "canciones/azzurro.md",
+    "content": "---\ntitle: \"Azzurro\"\nartist: \"Adriano Celentano\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"pop\", \"clásico\", \"60s\"]\n---\n\n## Verso 1\n[Am]-[E7]-[Am] (3) /[Dm]-[A7]-[Dm] (3)\nCerco l’estate tutto l’anno\nE all’improvviso eccola qua\nLei è partita per le spiagge\nE sono solo quassù in città\n[A]-[E7]-[C#m/F#] [B7] [E7] [A]\nSento fischiare sopra i tetti\nUn aeroplano che se ne va\n\n[A] [E] [A/D] [C#m] [F#] [B/A] [F#m] [A]-[E]-[Am]\nAzzurro, il pomeriggio è troppo azzurro\nE lungo per me. Mi accorgo\nDi non avere più risorse senza di te\nE allora, io quasi quasi prendo il treno\nE vengo, vengo da te, ma il treno ei desideri,\nDei miei pensieri all’incontrario va\n\n[Am]-[E]-[Am]/[Dm]-[A7]-[Dm]\nSembra quando ero all’ oratorio\nCon tanto sole, tanti anni fa\nQuelle domeniche da solo,\nIn un cortile, a passeggiar,\n[A]-[E7]-[C#m/F#] [B7] [E7] [A]\nOra mi annoio più di allora\nNeanche un prete per chiacchierar\n\n[A] [E] [A]/ [D] [C#m]-[F#]-[B/A] [F#] [A] [E7] [A]\nAzzurro, il pomeriggio è troppo azzurro\nE lungo per me. Mi accorgo\nDi non avere più risorse senza di te\nE allora, io quasi quasi prendo il treno\nE vengo, vengo da te, ma il treno ei desideri,\nDei miei pensieri all’incontrario va\n\n[Am]-[E7]-[Am] (3) /[Dm]-[A7]-[Dm] (3)\nCerco un po’ d’Africa in giardino\nTra l’oleandro ed il baobab\nCome facevo da bambino,\nMa qui c’è gente, non si può più\n[A]-[E7]-[C#m/F#] [B7] [E7] [A]\nStanno innaffiando le tue rose,\nNon c’è il leone, chi sa dov’è\n"
   },
   {
     "id": "baila-baila-negra",
@@ -627,6 +796,21 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Bikina\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"G\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n## Intro\n1: [G]-[A#]-[Am]-R\n## Intro\n2: [G]-[B7]-[Em]-[F]\n[G]-[B7]-[Em]-F\nSOLITARIA [G] CAMINA LA [B7] BIKINA\n[Em]\n[G7] Y LA GENTE COMIENZA A MURMURAR\n[C] DICEN QUE TIENE [B7] UNA [Em] PENA,\n[A] DICEN QUE TIENE UNA PENA QUE LA\n[D7] HACE LLORAR.\nALTANERA, [G] PRECIOSA Y [B7] ORGULLOSA,\nNO PERMITE [Em] LA QUIERAN [G7] [F] CONSOLAR,\n[C] PASA LUCIENDO [B7] SU REAL [Cm] [Em] MAJESTAD,\n[G] PASAN, CAMINAN LOS DIAS [D] SIN\n[G] VERLOS JAMAS.\n[Cm] LA [F] BI-KI- [Cm] [Gm] [A#] NA\nTIENE [F] PENA Y [A#] DOLOR,\n[Cm] LA [F] BI-KI- [Cm] [Gm] [A#] NA\nNO [Cm7] CONOCE EL [D7] AMOR.\nALTANERA, [G] PRECIOSA Y [B7] ORGULLOSA\nNO PERMITE [Em] LA QUIERAN [G7] [F] CONSOLAR,\nDO                         SI7                          M\nDICEN QUE ALGUIEN YA VINO Y SE\n[Cm] FUE,\nBIKINA\nE7 (BIS)\n-[G7]-[C7]-[B7]-[Em]-[A]-[A7]-[D]-[D7]\nA-[G7]-[C7]-[B7]-[Em]-[Cm]-[G]-[D]-SOL.\nFA-DICEN [G] QUE PASA LA VIDA [D] SOÑANDO\n[G] CON EL.\n[A7] (INTRODUCCION2)\n[Cm] LA [F] BI-KI- [Cm] [Gm] [A#] NA...\n[G] ALTANERA...\n[G] DICEN QUE PASA LA VIDA [D] SOÑANDO\n[G] CON EL. (BIS)\nIm\n"
   },
   {
+    "id": "bikini",
+    "title": "Bikini (Μπικίνι)",
+    "artist": "Kings",
+    "key": "Em",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "griego",
+      "pop",
+      "2010s"
+    ],
+    "file": "canciones/bikini.md",
+    "content": "---\ntitle: \"Bikini (Μπικίνι)\"\nartist: \"Kings\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"griego\", \"pop\", \"2010s\"]\n---\n\n## Transliteración\nTrela pu ya panda tha mini\nke o ilios simadia mu afini\nto kormi mu anavi ke svini\nmesa sto kafto mu bikini\ntrela pu ya panda tha mini\nke o ilios simadia mu afini\nto kormi mu anavi ke svini\nmesa sto kafto mu bikini\n\n## Original\n[Em]\nΤρέλα που για πάντα, θα μείνει\n[C]                   [D]\nΚαι ο ήλιος σημάδια μου αφήνει\n[Em]\nΤο κορμί μου ανάβει και σβήνει\n[C]                  [D]\nΜέσα στο καυτό μου bikini.\n[Em]\nΤρέλα που για πάντα θα μείνει\n[C]               [D]\nότι θες μωρό μου θα γίνει\n[Am]\nΤο κορμί μου ανάβει και σβήνει\n[C]                        [D] (2) -[Em]\nΜέσα στο καυτό μου bikini.\n"
+  },
+  {
     "id": "blowing-in-the-wind",
     "title": "Blowin' in the Wind",
     "artist": "Bob Dylan",
@@ -676,6 +860,22 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Bridge Over Troubled Water\"\nartist: \"Simon & Garfunkel\"\nkey: \"F\"\ncapo: 0\ntempo: 100\ntags: [\"folk\", \"balada\", \"70s\", \"classic\", \"inglés\"]\n---\n\n## Intro\n[F] [C] [G7] [C7] [F] [D7] [G]\n\n## Verso 1\nWhen you’re [C] weary, [F] feeling [C] small, when [F] tears are [C] in your eyes, [G7] I will [C] dry them [C7] all\n[F] I’m on [D7] your [G] side, [C7] ooh when times get rough and [F] friends just [D7] can’t be [G] found\n\nLike a [C7] bridge over [F] troubled [C] water, [A7] [F] I will [E7] lay me [Am] down [C]\nLike a [C7] bridge over [F] troubled [C] water, [A7] [F] I will [E7] lay me [Am] down [C]\n\nWhen you’re [C] down and [F] out, when you’re [C] on the street,\nWhen [F] evening falls so [C] hard, [G7] I will [C] comfort [C7] you,\n[F] I’ll take [D7] your [G] part, [C7] ooh when darkness comes, and [F] pain is [D7] all a[G]round\n\nLike a [C7] bridge over [F] troubled [C] water, [A7] [F] I will [E7] lay me [Am] down [C]\nLike a [C7] bridge over [F] troubled [C] water, [A7] [F] I will [E7] lay me [Am] down [C]\n\nSail on [C] silver [F] girl, sail [C] on by, your [F] time has come to [C] shine, all your [G7] dreams are [C] on the [C7] way.\n[F] See how [D7] they [G] shine, [C7] ooh if you need a friend, [F] I’m sailing [D7] right be[G]hind\n\nLike a [C7] bridge over [F] troubled [C] water, [A7] [F] I will [E7] ease your [Am] mind [C]\n"
   },
   {
+    "id": "buonanotte-fiorellino",
+    "title": "Buonanotte fiorellino",
+    "artist": "Francesco De Gregori",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "canción de autor",
+      "balada",
+      "70s"
+    ],
+    "file": "canciones/buonanotte-fiorellino.md",
+    "content": "---\ntitle: \"Buonanotte fiorellino\"\nartist: \"Francesco De Gregori\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"canción de autor\", \"balada\", \"70s\"]\n---\n\n## Verso 1\n[C] [Em] [Dm]/ [F] [G7] [C] -[G7]/ [C] [Em] [Dm]/ [F] [G7]\nBuonanotte, buonanotte amore mio\nBuonanotte tra il telefono e il cielo\nTi ringrazio per avermi stupito\nPer avermi giurato che è vero\n\n[C] [Em] [Dm] / [D7]/4 [D7] [G]/ [Em] [Am]-[F]/ [C] [G7] [C]\nIl granturco nei campi è maturo\nEd ho tanto bisogno di te\nLa coperta è gelata, l'estate è finita\nBuonanotte, questa notte è per te\n\n[C] [Em] [Dm]/ [F] [G7] [C] -[G7]/ [C] [Em] [Dm]/ [F] [G7]\nBuonanotte, buonanotte fiorellino\nBuonanotte tra le stelle e la stanza\nPer sognarti devo averti vicino\nE vicino non è ancora abbastanza\n\n[C] [Em] [Dm] / [D7]/4 [D7] [G]/ [Em] [Am]-[F]/ [C] [G7] [C]  -[A7]\nOra un raggio di sole si è fermato\nProprio sopra il mio biglietto scaduto\nTra i tuoi fiocchi di neve e le tue foglie di tè\nBuonanotte, questa notte è per te\n\n[D] [F#m] [Em]/ [G] [A7] [D7] -[A7]/ [D] [F#m] [Em]/ [G] [A7]\nBuonanotte, buonanotte monetina\nBuonanotte tra il mare e la pioggia\nLa tristezza passerà domattina\nE l'anello resterà sulla spiaggia\n\n[D] [F#m] [Em]/ [E7]/4 [E7] [A]/ [F#m] [Bm]-[G/D] [A] [D]\nGli uccellini nel vento\nNon si fanno mai male\nHanno ali più grandi di me\nE dall'alba al tramonto sono soli nel sole\nBuonanotte, questa notte è per te\n[D7]/4: X00213\n[E7]/4: 020200\n\nIntro: [A] [Bm] [C#m] [D](2)\nRimmel:\n[A]/ [D] [E] [A]/ [F#m]-[C#m]-[D]-[E]-[A]\n[Bm] [C#m] [D]/ [A] [E] (2)\nRit:     [F#m] [C#m] [D] [A]\n[F#m] [C#m] /[D] [E] [D] [E]\n"
+  },
+  {
     "id": "caballo-viejo",
     "title": "Caballo viejo",
     "artist": "Simón Díaz",
@@ -689,6 +889,21 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/caballo-viejo.md",
     "content": "---\ntitle: \"Caballo viejo\"\nartist: \"Simón Díaz\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"joropo\", \"folklore\", \"venezolano\"]\n---\n\n## Verso 1\nJazmines en el pelo y rosas en la cara…\n\n[Am] Cuando el amor llega así de esta manera\nUno no se da ni [E] cuenta.\nEl carutal reverdece,\n[Dm] El guamachito flo[E]rece\nY las sogas se re[Am]vientan.\n[Am] Cuando el amor llega así de esta manera\nUno no se da ni [E] cuenta.\nEl carutal reverdece,\n[Dm] El guamachito flo[E]rece\nY las sogas se re[Am]vientan.\n\n[Dm] Caballo, le dan sa[Am]bana\nPorque está [E] viejo y can[Am]sao\n[Dm] Pero no se dan de [Am] cuenta\nQue a un cora[E]zón ama[Am]rrao\n[Dm] Cuando le sueltan las [Am] riendas\nEs ca[E]ballo desbo[Am]cao.\n[Dm] Y si una potra ala[Am]zana\nCaballo [E] viejo se en[Am]cuentra\n[Dm] El pecho se le des[Am]grana,\nNo le hace [E] caso a fal[Am]seta\n[Dm] Y no le obedece a [Am] freno,\nNi lo [E] paran falsas [Am] riendas.\n\n[Am] Cuando el amor llega así de esta manera\nUno no tiene la [E] culpa\nQuererse no tiene horario,\n[Dm] Ni fecha en el calen[E]dario\nCuando las ganas se [Am] juntan.\n[Am] Cuando el amor llega así de esta manera\nUno no tiene la [E] culpa\nQuererse no tiene horario,\n[Dm] Ni fecha en el calen[E]dario\nCuando las ganas se [Am] juntan.\n\n[Dm] Caballo le dan sa[Am]bana y tiene el [E] tiempo con[Am]tao.\n[Dm] Y se va por la ma[Am]ñana con su pa[E]sito apu[Am]rao.\n[Dm] A verse con su po[Am]tranca\nQue lo [E] tiene embarbas[Am]cao.\n[Dm] El potro da tiempo al [Am] tiempo\nPorque le [E] sobra la [Am] edad,\n[Dm] Caballo viejo no [Am] puede\nPerder la [E] flor que le [Am] dan\n[Dm] Porque después de esta [Am] vida\nNo hay [E] otra oportuni[Am]dad.\n"
+  },
+  {
+    "id": "cada-dia-surt-el-sol",
+    "title": "Cada dia surt el sol",
+    "artist": "Els Esquirols",
+    "key": "Dm",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "catalán",
+      "folk",
+      "popular"
+    ],
+    "file": "canciones/cada-dia-surt-el-sol.md",
+    "content": "---\ntitle: \"Cada dia surt el sol\"\nartist: \"Els Esquirols\"\nkey: \"Dm\"\ncapo: 0\ntempo: 100\ntags: [\"catalán\", \"folk\", \"popular\"]\n---\n\n## Verso 1\n[Dm]                               [C]        [Dm]\nCada dia surt el sol i tot recomença\n[Dm]            [C]            [Dm]\nI la fosca de la nit, amb força hem de vèncer\n[Dm]       [C]          [A7]       [Dm]\nTots volem un mon millor,\n[Dm]    [C]       [A7]    [Dm]\nOn hi brilli la claror,\n[Dm]                         [A7] [Dm]                         [A7]\nRes no ens pot fer por, res no ens pot fer por\n\n[A] capela\nCada dia surt el sol i tot recomença\nI la fosca de la nit, amb força hem de vèncer\nTots volem un mon millor,\nOn hi brilli la claror,\nRes no ens pot fer por,\nRes no ens pot fer por.\n\n[Dm] [C] (2) /[Dm] [D]  [C] [F]/ [Dm] [C] [A] [Dm]/[Dm]  [Am] (3)\nCada dia surt el sol i tot recomença\nI la fosca de la nit, amb força hem de vèncer\nTots volem un mon millor,\nOn hi brilli la claror,\nRes no ens pot fer por,\nRes no ens pot fer por,\nRes no ens pot fer por.\n\n[Dm] [C] (2) /[Dm] [D]  [C] [F]/ [Dm] [C] [A] [Dm]/[Dm] [Am] (3)\nCada dia surt el sol i tot recomença\nI la fosca de la nit, amb força hem de vèncer\nTots volem un mon millor,\nOn hi brilli la claror,\nRes no ens pot fer por,\nRes no ens pot fer por,\nRes no ens pot fer por,\nNo!\n"
   },
   {
     "id": "cadillac-solitario",
@@ -925,6 +1140,69 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Cartagenera\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"Bm\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n[Em]-[Bm]-[F#]-[Bm]-(bis)\n[Bm] PASEANDO MI SOLEDAD [F#] POR LAS PLAYAS DE [Bm] MARBELLA\nYO TE [A] VI [G] CARTAGENERA, [F#] LUCIENDO TU PIEL [Bm] MORENA\nEN TIBIA NOCHE DE [F#] LUNA, CUANDO TE BESA LA [Bm] BRISA\nSE ESCUCHA [G] [A] CARTAGENERA, [F#] EL CASCABEL DE TU [Bm] RISA\nCARTAGENERA [F#] TU BOCA, COMO GUAYABA [Bm] MADURA\nCARTAGENERA [F#] TUS OJOS, EN MI RECUERDO [Bm] PERDURAN\nCARTAGENERA [A] MORENA, DORADA [G] CON LUZ DE [F#] LUNA\n[Em] DORADA CON LUZ DE [Bm] LUNA, CARTAGENERA [Bm] [F#] MORENA\n"
   },
   {
+    "id": "caruso",
+    "title": "Caruso",
+    "artist": "Lucio Dalla",
+    "key": "E",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "balada",
+      "clásico",
+      "80s"
+    ],
+    "file": "canciones/caruso.md",
+    "content": "---\ntitle: \"Caruso\"\nartist: \"Lucio Dalla\"\nkey: \"E\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"balada\", \"clásico\", \"80s\"]\n---\n\n## Verso 1\n[Am7] [Dm7] [G7] [E]-[Am9]\nQui dove il mare luccica,\nE tira forte il vento\nSulla vecchia terrazza\nDavanti al golfo di Surriento\nUn uomo abbraccia una ragazza\nDopo che aveva pianto\nPoi si schiarisce la voce e\nE ricomincia il canto\n\nTe vojo bene assai,\nMa tanto, tanto bene sai\nE una catena ormai\nChe scioglie il sangue dint’e vene sai...\n\nVide le luci in mezzo al mare,\nPensò alle notti là in America\nMa erano solo le lampare\nE la bianca scia di un’elica\nSentì il dolore nella musica,\nE si alzò dal pianoforte\nMa quando vide uscire la luna da una nuvola\nGli sembrò più dolce anche la morte\nGuardò negli occhi la ragazza,\nQuegli occhi verde come il mare\nPoi all’improvviso uscì una lacrima\nE lui credette di affogare\n\nTe vojo bene assai…\n\nPotenza della lirica,\nDove ogni dramma è un falso\nChe con un po’ di trucco e con la mimica\nPuoi diventare un altro\nMa due occhi che ti guardano,\nCosì vicini e veri, ti fan scordare le tue parole,\nConfondono i pensieri\nCosì diventa tutto piccolo,\nAnche le notti là in America\nTi volti e vedi la sua vita,\nDietro la scia di un’elica\nMa sì, è la vita che finisce,\nE non ci penso poi tanto\nAnzi, si sentiva già felice,\nE ricominciò il suo canto.        Lam9 007500\n"
+  },
+  {
+    "id": "cerco-un-centro-di-gravita",
+    "title": "Centro di gravità permanente",
+    "artist": "Franco Battiato",
+    "key": "Em",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "pop",
+      "clásico",
+      "80s"
+    ],
+    "file": "canciones/cerco-un-centro-di-gravita.md",
+    "content": "---\ntitle: \"Centro di gravità permanente\"\nartist: \"Franco Battiato\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"pop\", \"clásico\", \"80s\"]\n---\n\n## Verso 1\n[Em]             [Dm]                           (# [Dm])\nUna vecchia bretone\n[A]                                   [F]\nCon un cappello e un ombrello\n[Dm]                          [A]   [F] [A]\nDi carta di riso e canna di bambù,    uh\n\n[Em]               [Dm]\nCapitani coraggiosi\n[A]                      [F]         [A]         -[F] [A]\nFurbi contrabbandieri macedoni.\n[Em]            [Dm]     [A]                  [F]\nGesuiti euclidei, vestiti come dei bonzi\n[Dm]                      [A]\nPer entrare a corte degli imperatori\n[F]                        [A]\nDella dinastia dei Ming\n\n[D]                       [Bm]                 [G]\nCerco un centro di gravità permanente\n[A]\nChe non mi faccia mai cambiare\n[D]           [Bm]           [G]   [A]\nIdea sulle cose sulla gente, avrei bisogno di\n[D]                       [Bm]                 [G]\nCerco un centro di gravità permanente\n[A]\nChe non mi faccia mai cambiare\n[D]           [Bm]           [G]                       [E]-[F]-[A]\nIdea sulle cose sulla gente, over and over again…\n\n[Em]             [Dm]           [A]                    [F]\nPer le strade di Pechino erano giorni di maggio\n[Dm]                           [A]   -[F]-[A]\nTra noi si scherzava a raccogliere ortiche, ah\n[Em]                  [Dm]               [A]                [F]\nNon sopporto i cori russi, la musica finto rock\n[Dm]                                     [A]\nLa new wave italiana, il free jazz punk inglese\n[F]                        [A]\nNeanche la nera africana\n"
+  },
+  {
+    "id": "chacho",
+    "title": "Chacho",
+    "artist": "Los Berrones",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "asturiano",
+      "rock",
+      "popular"
+    ],
+    "file": "canciones/chacho.md",
+    "content": "---\ntitle: \"Chacho\"\nartist: \"Los Berrones\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"asturiano\", \"rock\", \"popular\"]\n---\n\n## Verso 1\n[C] [Em] [F] [G]\nDicen que tienes muches perres\nY nun gastes un chapu sabrá Dios\nEn onde tendrás el furacu.\nCuantos, cuantos restolaron\npor tos les otravies debaxo\nlas teyes y hasta per les matos\n\nSiempre que te vi andaves solu per camín\nCon les madreñes desferraes\nUn paraguón y un callau\nSiempre que te vi andaves solu per camín\nCon les madreñes desferraes un paraguón\nChacho, onde tas Chacho\nFuisti pa´l otro mundu sin haberlo probao\n\nMucho te gustaben les mozes\ny nun hubo ninguna que mirare pa ti\nNunca perdiste un cabudallu\ny dives a tos los entierros\ny mises que hubiera en el añu\n\nSiempre con la misma chaqueta\nlos mismos bombachos,\nles mismes chiruques que enseñen la dea.\n\n[C] [G] [Am]/ [Em] / [F] [G] (2) [F] [G] (2) [C]\nNun yes tu, nun yes,       \nNun yes tu que vas a ser\nPresumisti ser buen mozo\nE agora yes una mulher (BIS)\nE agora yes (4) una mulher\n\n[Am] [G] [Am]\nToi fechu caldo, toi que nun me armo (2)\ny hoy ye llunes pela mañana y toi currando\n\nControlando el encargáu\nPa tar un ratiquín sentáu (2)\n"
+  },
+  {
+    "id": "che-sara",
+    "title": "Che sarà",
+    "artist": "Ricchi e Poveri",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "pop",
+      "clásico",
+      "70s"
+    ],
+    "file": "canciones/che-sara.md",
+    "content": "---\ntitle: \"Che sarà\"\nartist: \"Ricchi e Poveri\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"pop\", \"clásico\", \"70s\"]\n---\n\n## Verso 1\n[C] [G] [C7]/ [F] [G] [C]\nPaese mio che stai sulla collina,\nDisteso come un vecchio addormentato\n\n[F] [G] /[Em] [Am]/ [Dm] [G] [C]\nLa noia, l’abbandono e niente\nSon la sua malattia\nPaese mio, ti lascio, io vado via\n\n[C]_/ [F] [G] [C]/ [F] [G]/ [Em] [Am] / [Dm] [G] [C]\nChe sarà, che sarà, che sarà\nChe sarà della mia vita, chi lo sa\nSo far tutto forse niente,\nDa domani si vedrà\nChe sarà, sarà quel che sarà\n\n[C] [G] [C7] [F] [G] [C]\nAmore mio, ti bacio sulla bocca\nChe fu la fonte del mio primo amore\n\n[F] [G]/ [Em] [Am] / [Dm] [G] [C]\nIo ti do l’appuntamento\nCome, quando, io non lo so\nMa so soltanto che ritornero’\n\n[C]_/ [F] [G] [C]/ [F] [G]/ [Em] [Am] / [Dm] [G] [C]\nChe sarà, che sarà, che sarà\nChe sarà della mia vita, chi lo sa\nCome porto una chitarra\nE se la notte piangerò,\nUna nenia di paese suonero’\n\n[C] [G] [C7]/ [F] [G] [C]\nGli amici miei, son’ quasi tutti via,\nE gli altri partiranno dopo me,\n\n[F] [G] /[Em] [Am]/ [Dm] [G] [C]\nPeccato perché stavo bene\nIn loro compagnia\nMa tutto passa, tutto se ne va\n"
+  },
+  {
     "id": "chiquilla",
     "title": "Chiquilla",
     "artist": "Seguridad Social",
@@ -939,6 +1217,21 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/chiquilla.md",
     "content": "---\ntitle: \"Chiquilla\"\nartist: \"Seguridad Social\"\nkey: \"F\"\ncapo: 0\ntempo: 140\ntags: [\"rock\", \"rumba\", \"español\", \"90s\"]\n---\n\n## Intro\n[F] [F#] [G#] [F#] [F]\n\n## Verso 1\n[F] Por la mañana yo me levanto,\n[F#] Y voy corriendo desde mi cama,\n[G#] Para poder ver a esa chi[F#]quilla por mi ven[F]tana.\n\n[F] Es que yo llevo todo el día sufriendo,\n[F#] Y es que la quiero con todo el alma,\n[G#] Y la persigo en mi pensa[F#]miento de madru[F]gada.\n\n[F] Tengo una cosa que me arde dentro,\n[F#] Que no me deja pensar en nada,\n[G#] Ay, que no sea de esa chi[F#]quilla y de su mi[F]rada.\n\n## Coro\n[Bb] Y yo la [F] miro,\nY [F#] ella no me dice [F] nada,\nPero sus [F#] dos ojos negros se me [F] clavan como espadas,\nPero sus [F#] dos ojos negros se me [F] clavan como espadas.\n¡Ay, chi[F]quilla!\n\n## Verso 2\n[F#] Ese silencio que me desvive,\n[G#] Me dice cosas que son tan claras,\nQue [F#] yo no puedo, no puedo, no puedo de[F]jar de mirarla.\n\n[F] Y yo le tengo que decir pronto,\n[F#] Que estoy loquito de amor por ella,\n[G#] Y que sus ojos llevan el [F#] fuego de alguna es[F]trella.\n\n## Coro\n[Bb] Y yo la [F] miro,\nY [F#] ella no me dice [F] nada,\nPero sus [F#] dos ojos negros se me [F] clavan como espadas,\nPero sus [F#] dos ojos negros se me [F] clavan como espadas.\n¡Ay, chi[F]quilla!\n\n[Bb] Y yo la [F] quiero, como el Sol a la mañana,\n[F#] Como los rayos de luz a mi ven[F]tana...\n[F#] Yo la quiero como los rayos de luz a mi ven[F]tana.\n"
+  },
+  {
+    "id": "chora-no-meu-colo",
+    "title": "Chora no meu colo",
+    "artist": "Ágata",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "portugués",
+      "pop",
+      "balada"
+    ],
+    "file": "canciones/chora-no-meu-colo.md",
+    "content": "---\ntitle: \"Chora no meu colo\"\nartist: \"Ágata\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"portugués\", \"pop\", \"balada\"]\n---\n\n## Verso 1\n[Am] [Dm] [E7] [Am]…\nSe quer chorar,\nChora no meu colo que ele compreende,\nDesabafar,\nChora no meu colo como eu faço sempre\nPorque, afinal,\nNão é fraqueza se isso acontecer\nFique à vontade,\nEu não vou dizer\nAos teus amigos que tu és carente\n\nSe quer gritar,\nGrita no meu colo que eu guardo segredo\nVou te afagar,\nComo tu me afagas quando eu tenho medo\nPorque afinal\nSó por ser homem e eu ser mulher\nRigorosamente nada quer dizer\nNão tenhas vergonha de chorar mais cedo\n\nQuero ser, ser o teu colo\nTeu abraço amigo\nE viver tudo contigo, contigo\nSabes bem quando eu preciso\nNem sequer imploro\nÉ no teu colo que eu choro. Ai, choro\nEntão vem, retire as mágoas pela porta afora\nQue um homem também chora. Ai, chora\n\nSe quer chorar, chora no meu colo\nMesmo que te doa\nE podes mais, chore como eu choro,\nQuando me magoas\nPois afinal, dói,\nmas eu não guardo mágoas para mim\nPorque não repartes tua dor enfim\nSou o teu amor e não qualquer pessoa\n\nSe quer gritar, grita no meu colo\nQue ele não diz nada\nVai te escutar\nComo tu me escutas quando amargurado\nPorque afinal\nA natureza nos fez tão iguais\nÀs vezes uma lágrima quer dizer mais\nDo que uma vida cheia de palavras\n"
   },
   {
     "id": "cielito-lindo",
@@ -1043,6 +1336,38 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/color-esperanza.md",
     "content": "---\ntitle: \"Color esperanza\"\nartist: \"Diego Torres\"\nkey: \"E\"\ncapo: 0\ntempo: 100\ntags: [\"pop latino\", \"himno\", \"esperanza\"]\n---\n\n## Intro\n[E] Saber que se [G#m7] puede, querer que se [C#m] pueda\n[A] Quitarse los miedos, [B7] sacarlos afuera\n[E] Pintarse la [G#m7] cara, color espe[C#m7]ranza, tentar al fu[A]turo, con el cora[B7]zón\n\n[E] Sé qué hay en tus [G#m7] ojos con solo mirar, [C#m7] que estás cansado de an[Bm]dar y de an[E7]dar\nY cami[Amaj7]nar, [E] girando [F#m] siempre en un lu[B7]gar.\n\n[E] Sé que las ven[G#m7]tanas se pueden abrir, [C#m7] cambiar el [Bm] aire de[E7]pende de [Amaj7] ti\nTe ayuda[E]rá, [F#m] vale la pena una [B7] vez más\n\n[E] Saber que se [G#m7] puede, querer que se [C#m7] pueda\n[A] Quitarse los miedos, [B7] sacarlos afuera\n[E] Pintarse la [G#m7] cara, color espe[C#m7]ranza, tentar al fu[A]turo, con el cora[B7]zón\n\n[E] Es mejor per[G#m7]derse que nunca embarcar, [C#m7] mejor tentarse a de[Bm]jar de inten[E7]tar\nAunque ya [Amaj7] ves, [E] que no es tan [F#m] fácil empe[B7]zar\n\n[E] Sé que lo impo[G#m7]sible se puede lograr, [C#m7] que la tristeza al[Bm]gún día se i[E7]rá\nY así se[Amaj7]rá, [E] la vida [F#m] cambia y cambia[B7]rá\n\n[A] Sentirás, [E] que el alma vuela, [F#m] por cantar una [B7] vez más\n\n[E] Saber que se [G#m7] puede, querer que se [C#m7] pueda\n[A] Quitarse los miedos, [B7] sacarlos afuera\n[E] Pintarse la [G#m7] cara, color espe[C#m7]ranza, tentar al fu[A]turo, con el cora[B7]zón\n\n[F#m] Vale más, po[B7]der brillar, [D7] [A] que solo buscar [E] ver el sol\n\n[G] Pintarse la [B7] cara, color espe[Em]ranza, [C] tentar al fu[D]turo, con el cora[G]zón\nPintarse la [B7] cara, color espe[Em]ranza, [C] tentar al fu[A7]turo, con el cora[D]zón [D7]\n\n[G] Saber que se [B7] puede, querer que se [Em] pueda\n[C] Quitarse los miedos, [D] sacarlos afuera\n[G] Pintarse la [B7] cara, color espe[Em]ranza, tentar al fu[C]turo, con el cora[D]zón [D7]\n\n[G] Saber [B7] que se pueee[Em]deeee, [C] querer [A7] que se pue[D]da\n[C] Saber que se pueeeee[E7]deeee, querer que se pueeee[Am]da\n\n[G] Pintarse la [B7] cara, color espe[Em]ranza, tentar al fu[C]turo, con el cora[D]zón [D7]\n"
+  },
+  {
+    "id": "come-prima",
+    "title": "Come prima",
+    "artist": "Tony Dallara",
+    "key": "A",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "balada",
+      "clásico"
+    ],
+    "file": "canciones/come-prima.md",
+    "content": "---\ntitle: \"Come prima\"\nartist: \"Tony Dallara\"\nkey: \"A\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"balada\", \"clásico\"]\n---\n\n## Verso 1\n[A]/ [F#m] [Bm] /[E7] [A] /[Em] [A7] [D]/ [Bm] [B7] -[E7]\nCome prima, più di prima t’amerò\nPer la vita, la mia vita ti darò\nSembra un sogno rivederti, accarezzarti\nLe tue mani tra le mani stringere ancor\n\n[A] [F#m] [Bm]/[E7] [A]/[Bm] [E] [F#m] [E7]\nIl mio mondo, tutto il mondo sei per me\nA nessuno voglio bene come a te\nOgni giorno, ogni istante,\nDolcemente, ti dirò\n\n[A] [F#m] [E] [A]\nCome prima…più di prima… t’ameròoo\n"
+  },
+  {
+    "id": "comme-d-habitude-claude-francois",
+    "title": "Comme d'habitude",
+    "artist": "Claude François",
+    "key": "G",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "chanson",
+      "balada",
+      "clásico",
+      "60s"
+    ],
+    "file": "canciones/comme-d-habitude-claude-francois.md",
+    "content": "---\ntitle: \"Comme d'habitude\"\nartist: \"Claude François\"\nkey: \"G\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"chanson\", \"balada\", \"clásico\", \"60s\"]\n---\n\n## Verso 1\n[G] [Bm] [Em] [E7]/ [Am] [Am7] [C] [G] / [G] [G7] [C] [Cm]/ [G] [D] [C] [G]\nJe me lève et je te bouscule, tu te réveilles pas, comme d'habitude\nSur toi, je remonte le drap, j’ai peur que tu aies froid comme d'habitude\nMa main caresse tes cheveux, presque malgré moi, comme d'habitude\nMais toi, tu me tournes le dos, comme d'habitude\n\n[G] [Bm] [Em] [E7]/ [Am] [Am7] [C] [G] / [G] [G7] [C] [Cm]/ [G] [D] [C] [G]\nEt puis je m'habille très vite, je sors de la chambre, comme d'habitude\nTout seul je bois mon café, je suis en retard, comme d'habitude\nSans bruit je quitte la maison, tout est gris dehors, comme d'habitude,\nJ'ai froid, je relève mon col, comme d'habitude\n\n[G] [G7] [C] [Am]/ [C] [D] [B7] [Em]/ [C] [D] [C] [G]\nComme d'habitude, toute la journée, je vais jouer à faire semblant\nComme d'habitude, je vais sourire, comme d'habitude je vais même rire,\nComme d'habitude, enfin je vais vivre, comme d'habitude\n\n[G] [Bm] [Em] [E7]/ [Am] [Am7] [C] [G] / [G] [G7] [C] [Cm]/ [G] [D] [C] [G]\nEt puis le jour s'en ira, moi je reviendrai, comme d'habitude\nToi tu seras sortie et pas encore rentrée, comme d'habitude\nTout seul j'irai me coucher dans ce grand lit froid, comme d'habitude\nMes larmes je les cacherai,comme d'habitude\n\n[G] [G7] [C] [Am]/ [C] [D] [B7] [Em]/ [C] [D] [C] [G]\nMais comme d'habitude, même la nuit, je vais jouer à faire semblant,\nComme d'habitude, tu rentreras, oui, comme d'habitude, je t'attendrai,\nComme d'habitude, tu me souriras, oui, comme d'habitude\n"
   },
   {
     "id": "comme-d-habitude",
@@ -1287,6 +1612,21 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Dame veneno\"\nartist: \"Los Chunguitos\"\nkey: \"E\"\ncapo: 0\ntempo: 100\ntags: [\"rumba\", \"flamenco\", \"70s\"]\n---\n\n## Intro\n[E] [F] [G] [F] [E]\n\n## Estribillo\n[E] Dame veneno que [F] quiero morir,\nDame ve[G]neno,\nQue antes prefiero la muerte\nQue vivir contigo, dame ve[F]neno,\nAy para mo[E]rir. (2)\n\n## Verso 1\n[E] Ay, ¿qué adelantas con te[F]ner,\nLos ojos como las [G] moras,\nSi cuando sales a la [F] calle,\nAy de cualquiera te ena[E]moras?\n\n[E] Ay, mira si eres presu[F]mía,\nAy, mira si eres presu[G]mía,\nAy, que el traje de los do[F]mingos\nTe lo pones to' los [E] días.\n\n## Estribillo\n[E] Dame veneno que [F] quiero morir,\nDame ve[G]neno,\nQue antes prefiero la muerte\nQue vivir contigo, dame ve[F]neno,\nAy para mo[E]rir. (2)\n\n## Verso 2\n[E] Ay, levántame la cha[F]queta\nY mírame este cos[G]tao',\nAy, verás la puñala[F]íta\nQue por tu querer me han [E] dao'.\n\n[E] Ay, Virgencita los Re[F]medios\nTiene la cara de [G] pena,\nPorque to' los ale[F]luyas\nYa no tienen fe en [E] ella.\n\n## Estribillo Final\n[E] Dame veneno que [F] quiero morir,\nDame ve[G]neno,\nQue antes prefiero la muerte\nQue vivir contigo, dame ve[F]neno,\nAy para mo[E]rir. (2)\n"
   },
   {
+    "id": "dammi",
+    "title": "Dammi",
+    "artist": "Mannarino",
+    "key": "Em",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "folk",
+      "canción de autor"
+    ],
+    "file": "canciones/dammi.md",
+    "content": "---\ntitle: \"Dammi\"\nartist: \"Mannarino\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"folk\", \"canción de autor\"]\n---\n\n## Verso 1\n[Em] [E7] [Am] [Em] [B7] (2) [Em]\n[Em]                                           [B7]                                       [Em]\nDammi un ospedale, dammi un nome, dammi un padre naturale.\n[Em]                                         [B7]                                    [Em]\nDammi una carezza, dammi il sole, dammi quello che ti pare.\n[Am]                                  [G]            [B7]             [Em]\nDammi un animale da portare, in una gabbia di parole.\n[B7]                      [Em]\nDammi un documento con la foto di un ragazzo col mio nome.\n[B7]                    [Am]\nDammi un monumento che mi spieghi perché provo 'sto dolore.\n[G]                                      [B7]                                [Em]\nDammi un fiore rosso di cartone, dammi una rivoluzione.\n[Am]               [G]                                  [B7]                                 [Em]\nDamme un bacio, de passione, damme un po' d'amore, che me piace morì.\n[Am]              [G]                                     [B7]                               [Am]\nDamme un bacio, de passione, damme un po' d'amore, che nun vojo morì\n[G]                            [D]                          [Am]\n[Em] [E7] [Am] [Em] [B7](2) [Em]\nChe nun vojo morì, che nun vojo morì, che nun vojo morì (2)\n[Em]                                            [B7]                                 [Em]\nDammi un buon lavoro, dammi l'oro, per pagare a modo loro.\n[Em]                                             [B7]                                     [Em]\nDammi un po' di vento, un po' di sale, dammi un sabato illegale.\n[Am]                                   [G]                [B7]          [Em]\nDammi solo un grido da lasciare, sulla giostra siderale.\n[B7]                      [Em]\nDammi tutto il bene, tutto il male, una chitarra da abbracciare.\n[B7]               [Am]\nDammi un motorino per portare questa vita verso il mare.\n[G]                                      [B7]                                [Em]\nDammi la tua linea della mano che ci voglio camminare.\n[Am]               [G]                                  [B7]                                 [Em]\nDamme un bacio, de passione, damme un po' d'amore, che me piace morì.\n[Am]              [G]                                     [B7]                               [Am]\nDamme un bacio, de passione, damme un po' d'amore, che nun vojo morì\n[G]                            [D]                          [Am]\n[Em] [E7] [Am] [Em] [B7](2) [Em]\nChe nun vojo morì, che nun vojo morì, che nun vojo morì (2)\n\n[Em]                                          [B7]                                 [Em]\nDammi la corrente, dammi un fiume che ritorna alla sorgente.\nDammi un buon motivo per ridare, tutto quello che si prende.\n[Em] [E7] [Am] [Em] [B7](2) [Em]\nPrendi questa vita fra le braccia finché non diventa… niente.\n"
+  },
+  {
     "id": "de-colores",
     "title": "De colores",
     "artist": "Tuna de Filosofía y Letras de Málaga",
@@ -1452,6 +1792,21 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Despierta\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"A\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\nDESPIERTA NIÑA [D] DESPIERTA\nDESPIERTA SI ESTAS [Em] DORMIDA\nY ESCUCHA LAS [A] DULCES NOTAS\nQUE CANTA LA ESTUDIANTINA [D] (BIS)\nSAL NIÑA AL [A] BALCON\nY OIRAS NUESTRAS [D] CANCIONES\nQUE SALEN DEL FONDO DEL [A] ALMA\nY ALEGRAN LOS CORAZONES [D] (BIS)\nDEBAJO DE [D] TU VENTANA\nHAY UN LINDO [A] MIRADOR\n## Verso 1\nDONDE SE PARA LA TUNA\nDETENIDA POR TU [D] AMOR\nYA SE QUE ESTAS EN EL LECHO\nPERO QUE NO DUERMES [A] NO\nYA SE QUE ESTAS ESCUCHANDO\nLAS NOTAS DE MI [D] CANCION\nNO VAYAS, NO VAYAS\nDONDE LA MAR SE [G] AGITA\nQUE SI DULCE ES LA [D] BRISA\nMAS DULCE [A] SERA EL AMOR [D] (BIS)\n"
   },
   {
+    "id": "deux-guitares",
+    "title": "Deux guitares",
+    "artist": "Charles Aznavour",
+    "key": "Dm",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "chanson",
+      "clásico"
+    ],
+    "file": "canciones/deux-guitares.md",
+    "content": "---\ntitle: \"Deux guitares\"\nartist: \"Charles Aznavour\"\nkey: \"Dm\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"chanson\", \"clásico\"]\n---\n\n## Verso 1\n[Dm] [Am] [E] [F]/ [Dm] [Am] [E] [Am] (2)\nDeux tziganes sans répit, grattent leur guitare\nRanimant du fond des nuits, toute ma mémoire.\nSans savoir que roule en moi, un flot de détresse.\nFont renaître sous leurs doigts ma folle jeunesse.\n\nEkh ras, yicho ras yicho mnoga, mnoga ras (2)\n\nJouez tziganes, jouez pour moi, avec plus de flamme\nAfin de couvrir la voix qui dit à mon âme.\nOù as-tu mal, pourquoi as-tu mal ? Ah, t'as mal à la tête\nMais bois un peu moins aujourd'hui,\nTu boiras plus demain et encore plus après-demain\n\nEkh ras yicho ras yicho mnoga, mnoga ras (2)\n\nJe veux rire et veux chanter,   et soûler ma peine\nPour oublier le passé, qu'avec moi je traîne, allez\nApportez-moi du vin fort, car le vin délivre\nOh versez, versez-m'en encore\nPour que je m'enivre\n\nEkh ras yicho ras yicho mnoga, mnoga ras (2)\n\nDeux guitares en ma pensé jettent un trouble immense\nM'expliquant la vanité, de notre existence\nQue vivons-nous, pourquoi vivons-nous ? Quelle est la raison d’être ?\nTu es vivant aujourd'hui, tu seras mort demain et encore plus après-demain, lalala\n\nEkh ras yicho ras yicho mnoga, mnoga ras (2)\n\nQuand je serai ivre-mort, faible et lamentable eh\nEt que vous verrez mon corps rouler sous la table, alors,\nAlors vous pourrez cesser vos chants qui résonnent, mais\nEn attendant jouez, jouez, j'ordonne\n\nEkh ras yicho ras yicho mnoga, mnoga ras (2)\n"
+  },
+  {
     "id": "dime-lole-y-manuel",
     "title": "Dime",
     "artist": "Lole y Manuel",
@@ -1465,6 +1820,21 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/dime-lole-y-manuel.md",
     "content": "---\ntitle: \"Dime\"\nartist: \"Lole y Manuel\"\nkey: \"Am\"\ncapo: 2\ntempo: 100\ntags: [\"flamenco\", \"nuevo flamenco\", \"poético\"]\n---\n\n## Verso 1\nDi… [Am] dime… si has men[Dm]tido alguna [E] vez [Am]\nY [A7] dime si cuando lo hiciste\nSen[Dm]tiste vergüenza de [E] ser embustero.\n\n[Dm] Dime, [E] dime, dime…\nSi has odiado alguna vez\nA [Am] quien hiciste creer un cariño de verdad,\n[Dm] Dime [E] .... [Am]\n\nSi [A7] sientes tu corazón, como en sí mismo\nEl [Dm] dolor de tus her[E]manos.\n\n[Dm] Dime, [E] dime, dime, si has cor[Am]tado alguna flor\nSin [Dm] que tem[E]blaran tus [Am] manos.\n\n[Dm] Dime…. [E] si de ver[Am]dad crees en [A7] Dios\nComo [Dm] crees en el fuego [E] cuando te quema.\n\n[Dm] Dime, [E] dime, dime... Si es el cielo tu ilusión\nO [Am] es la ver[Dm]dad en la [E] Tierra, [Am] dime ...\n\nA cada cosa, sí o no, y entonces sabré yo\nSi [A7] eres mi sueño. [Dm] [E] Dime, dime, dime, dime\nA cada cosa, sí o no, y entonces sabré yo [Am]\n"
+  },
+  {
+    "id": "dins-la-fosca-tot-d-una",
+    "title": "Dins la fosca tot d'una",
+    "artist": "Popular",
+    "key": "D",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "catalán",
+      "popular",
+      "tradicional"
+    ],
+    "file": "canciones/dins-la-fosca-tot-d-una.md",
+    "content": "---\ntitle: \"Dins la fosca tot d'una\"\nartist: \"Popular\"\nkey: \"D\"\ncapo: 0\ntempo: 100\ntags: [\"catalán\", \"popular\", \"tradicional\"]\n---\n\n## Verso 1\n[D] [A7]\nDins la fosca tot d’uma,\nSobre el tronc d’um vell pi,\nS’enfilava la lluna com el punt d’una i,\nBal.larà, diria, bal.larà dirà (2)\n"
   },
   {
     "id": "donde-habita-el-olvido",
@@ -1513,6 +1883,22 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Dormido entre rosas\"\nartist: \"Carlos Cano\"\nkey: \"Am\"\ncapo: 2\ntempo: 100\ntags: [\"copla\", \"pasodoble\", \"andaluz\"]\n---\n\n## Intro\n[Am] [E] [Am] [G] [C]\n\n## Verso 1\n[Am] Dormido entre rosas y encajes de hilo, so[G]ñando en los lirios que vienen del [C] sur,\n[E] Buscando en la noche los claveles [Am] fríos, del a[E]mor prohibido, vive el anda[Am]luz.\nSom[Am]brero en los ojos, pañuelo esmeralda, [G] fuego en las pestañas, menudo va[C]lor,\n[E] Quedó en el olvido tal vez las ra[Am]zones, aquel [E] pasodoble que en Madrid can[Am]tó.\n\n[G] Cuentan que en las noches de luna de [C] mayo, entre los mal[E]vados de la oscuri[Am]dad,\nSe pinta los [G] ojos, se muerde los [C] labios y aba[E]nico en mano, se [E7] pone a can[Am]tar:\n\n## Coro\n¡Ay [E] rosas! Málaga [Am] bella, biz[F]nagas de mi pa[E]sión,\nDonde yo apren[E7]dí a querer, donde cono[Am]cí el amor.\n¡Ay [Am] rosas! Málaga [E7] bella, biz[Am]nagas del cora[Dm]zón,\n¿De qué me [E7] sirve volver? Si el a[Am]mor se marchi[E]tó. [Am]\n\n## Verso 2\n[Am] Preguntan las rosas por qué fue al exilio, pre[G]guntan los lirios por qué no vol[C]vió,\n[E] Tan solo la luna y el amargo [Am] vino saben [E] los motivos de su cora[Am]zón.\n[G] Cuentan que por rojo, por republi[C]cano, que an[E]daba enredado con un mili[Am]tar,\nCuatro seño[G]ritos de pistola en [C] mano, sin [E] voz lo dejaron en la madru[Am]gá.\n\n## Coro Final\n¡Ay [E] rosas! Málaga [Am] bella, biz[F]nagas de mi pa[E]sión,\nDonde yo apren[E7]dí a querer, donde cono[Am]cí el amor.\n¡Ay [Am] rosas! Málaga [E7] bella, biz[Am]nagas del cora[Dm]zón,\n¿De qué me [E7] sirve volver? Si el a[Am]mor se marchi[E]tó. [Am]\n"
   },
   {
+    "id": "dorogoi-dlinnoyu",
+    "title": "Dorogoi Dlinnoyu (Дорогой длинною)",
+    "artist": "Popular",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "ruso",
+      "tradicional",
+      "romance",
+      "folk"
+    ],
+    "file": "canciones/dorogoi-dlinnoyu.md",
+    "content": "---\ntitle: \"Dorogoi Dlinnoyu (Дорогой длинною)\"\nartist: \"Popular\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"ruso\", \"tradicional\", \"romance\", \"folk\"]\n---\n\n## Transliteración\n[Am]  [E7]-[Am]    -7 [Dm] [G] [C] [Dm] [Am] [Dm] [E] [Am]\nDarrúgai dlínnayu da nochiu lúnnayu\nDa s pieniei toi, chto vdal litit zveñá.\nDa so starinnaiu, da simistrúnnaiu\nChto pa nacham, tak múchila miñá\n\n[Am] [A7] [Dm]/ [Am] [B7] [E]\nYéjali na troiki s bubientsami\nA vdalí mielkali, agañki\nEj, kagda by mie, tiepier za vami\nDushu by razvieyat at taskí\n\n[Am]  [E7]-[Am]    -7 [Dm] [G] [C] [Dm] [Am] [Dm] [E] [Am]\nDarrúgai dlínnayu da nochiu lúnnayu\nDa s pieniei toi, chto vdal litit zveñá.\nDa so starinnaiu, da simistrúnnaiu\nChto pa nacham, tak múchila miñá\n\n## Original\n[Am] -[E7]-[Am] [Dm] [G7] [C] [Dm] [Am] [Dm] [E] [Am]\nДорогой длинною, да ночью лунною,\nДа с песней той, Что в даль летит, звеня.\nДа со старинною, да семиструнною,\nЧто по ночам так мучила меня.\n\n[Am] [Dm] [Am] [E7]\nЕхали на тройке с бубенцами,\nА вдали мелькали огоньки.\nЭх, когда бы мне теперь за вами,\nДушу бы развеять от тоски!\n"
+  },
+  {
     "id": "dos-palomitas",
     "title": "Dos palomitas",
     "artist": "Tuna de Filosofía y Letras de Málaga",
@@ -1539,6 +1925,37 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/dos-puntas.md",
     "content": "---\ntitle: \"Dos puntas\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n## Verso 1\nD\n[G7]-[C]-[G7]-[F]-[G]-DO(BIS)\nCUANDO PA' CHILE ME [G7] VOY\nCRUZANDO [F] LA [G] CORDILLERA [C] (BIS).\nLATE EL CORAZON [G7] CONTENTO\n[F] UNA CHILENA [G] ME [C] ESPERA (BIS).\nY CUANDO VUELVO DE [G7] CHILE\nENTRE [G] [F] CERROS Y QUEBRADAS [C] (BIS\nLATE EL CORAZON [G7] CONTENTO\n[F] PUES ME ESPERA [G] UNA CUYANA [C] (BI\n[D] VIVA LA CHICHA Y EL [G] VINO,\n[D]                       [G]\n[G] VIVA [F#] LA CUECA Y LA SAMBA.\n[F] DOS PUNTAS [G] TIENE EL [C] CAMINO\n[G]\n[C] Y EN LAS DOS ALGUIEN\nAGUARDA (BIS).\nOS PUNTAS\n[G7]-[C]-[G7]-[F]-[G]-[C] (bis)\nYO BAILO LA CUECA EN [G7] CHILE,\nEN [F] CUYO BAILO [G] LA [C] SAMBA (BIS).\nEN CHILE CON LA [G7] CHILENA\n[F] EN CUYO [G] CON LA [C] CUYANA (BIS )\n[G7] VIDA TRISTE, VIDA ALEGRE\nES [F] LA VIDA [G] DEL [C] ARRIERO (BIS).\n).                               SOL7\nPENITAS EN EL CAMINO,\n[F] RISAS AL [G] FIN DEL [C] SENDERO (BIS).\nS).\n[D] VIVA LA CHICHA...\n[F] DOS PUNTAS [G] TIENE EL [C] CAMINO\n[G7]\n[C] Y EN LAS DOS ALGUIEN ME\n7 AGUARDA.\nME\n"
+  },
+  {
+    "id": "dvye-guitary",
+    "title": "Dvye Guitari / Tsigánochka (Две гитары)",
+    "artist": "Popular",
+    "key": "Dm",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "ruso",
+      "tradicional",
+      "romance",
+      "folk"
+    ],
+    "file": "canciones/dvye-guitary.md",
+    "content": "---\ntitle: \"Dvye Guitari / Tsigánochka (Две гитары)\"\nartist: \"Popular\"\nkey: \"Dm\"\ncapo: 0\ntempo: 100\ntags: [\"ruso\", \"tradicional\", \"romance\", \"folk\"]\n---\n\n## Transliteración\n[Dm] [Am] [E7] [Am]\nEj ras, yisho ras, yisho mnoga mnoga ras (2)\n\n[Dm] [Am] [E] [F]/ [Dm] [Am] [E] [Am] [A7]\nDvié guitary zasvienief, zhalobna zanyli\nSdietsva pamiatnyi napief “Drug moi, eta ty-li?”\n\n[Dm] [Am] [E7] [Am]\nEj ras, yisho ras, yisho mnoga mnoga ras (2)\n\n[Dm] [Am] [E] [F]/ [Dm] [Am] [E] [Am] [A7]\nPagavari jot ty sa mnoi, guitara simistrúnnaya\nFsia dushá palna taskoi, a noch takaya lunnaya\n\n[Dm] [Am] [E7] [Am]\nEj ras, yisho ras, yisho mnoga mnoga ras (2)\n\n[Dm] [Am] [E] [F]/ [Dm] [Am] [E] [Am] [A7]\nChibiriak moi chibiriak chibiriashichka\nS galubymi ty glazami, maya dushechka\n\n[Dm] [Am] [E7] [Am]\nEj ras, yisho ras, yisho mnoga mnoga ras (2)\n[Dm] [Am] [E] [F]/ [Dm] [Am] [E] [Am] [A7]\nChibiriak moi, chibiriak chibiriashichka\nPotirial tibiá naviek, maya dushechka\n\n## Original\n[Dm]     [Am]         [E7]               [Am]\nЭх раз ещё раз, ещё много много раз (2)\n\n[Dm]            [Am]\nДве гитары зазвенев\n[E]                [F]\nЖалобно заныли.\n[Dm]                     [Am]\nС детства памятный напев,\n[E]                  [Am] [A7]\nдруг мой, это ты-ли?\n\n[Dm]     [Am]         [E7]               [Am]\nЭх раз ещё раз, ещё много много раз (2)\n\n[Dm]                   [Am]\nПоговори хоть, ты со мной,\n[E]                  [F]\nГитара семиструнная!\n[Dm]                [Am]\nВся душа полна тоской,\n[E]                  [Am] [A7]\nА ночь такая лунная!\n\n[Dm]     [Am]         [E7]               [Am]\nЭх раз ещё раз, ещё много много раз (2)\n\n*Чибиряк, чибиряк, чибиряшечка,\nС голубыми ты глазами, моя душечка!\n\nСибиряк мой сиберяк сибиряшечка.\nПотерял тебя навек, моя душечка.\n"
+  },
+  {
+    "id": "ekdromi",
+    "title": "Ekdromi (Εκδρομή)",
+    "artist": "Michalis Hatzigiannis",
+    "key": "Dm",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "griego",
+      "pop",
+      "balada"
+    ],
+    "file": "canciones/ekdromi.md",
+    "content": "---\ntitle: \"Ekdromi (Εκδρομή)\"\nartist: \"Michalis Hatzigiannis\"\nkey: \"Dm\"\ncapo: 0\ntempo: 100\ntags: [\"griego\", \"pop\", \"balada\"]\n---\n\n## Intro\n[Dm]  [Am]  [Gm]  [Dm](2)\n\n## Verso 1\n[Dm]                         [A]          [Dm]\nΜου έχεις τάξει, μια εκδρομή\n[F]                   [Gm]             [A]           [Dm]\nΜα είναι για μας η κάθε μέρα βροχή\n[Dm]                              [A]              [Dm]\nΜ' έχει κουράσει, αυτή η διαδρομή\n[Gm]                    [A]        [Dm]\nΈνα τοπίο όλο όχι και μη\n\n[Gm]                [C]\nΚι είναι η πόρτα, κλειστή\n[Gm]\nΌμως για μένα ήσουν πάντα\n[A]         [Dm]\nΜια πληγή ανοιχτή\n[Gm]               [C]\nΜα που ξέρεις, μπορεί\n[Gm]\nΝα ταξιδέψουμε μια μέρα\n[A]        [Dm]\nΉ μια νύχτα μαζί\n\n[Dm]                              [Am]\nΘα 'θελα ξανά να με θες\n[Gm]         [Am]          [Dm]\nθα 'θελα αέρας να γίνεις\n[Bb]                      [C]                  [F]\nΝα περνάω τις νύχτες που καις\n[Gm]             [Am]             [Dm]\nΤο πουκάμισό μου ν' ανοίγεις\n[Gm]             [Am]             [Dm]\nΤο πουκάμισό μου ν' ανοίγεις\n\n[Dm]   [Am]\n[Gm]   [Am]   [Dm]\n[Bb]   [C]    [F]\n[Gm]   [Am]   [Dm]\n[Gm]   [Am]   [Dm]\n\n[Dm]                            [A]           [Dm]\nΔεν είναι η αγάπη, σαν εκδρομή\n[F]             [Gm]                      [A]     [Dm]\nΕίναι μια μάχη που 'χει και νικητή\n[Dm]                              [A]             [Dm]\nΜα τι απ' τα δύο, πονάει πιο πολύ;\n[Gm]                         [A]         [Dm]\nΗ μοναξιά πονάει ή η επαφή;\n\n[Gm]               [C]\nΜα που ξέρεις, μπορεί\n[Gm]                                     [A]         [Dm]\nνα ταξιδέψουμε μια μέρα ή μια νύχτα μαζί\n[Gm]                [C]\nΚι είναι η πόρτα, κλειστή\n[Gm]\nΌμως για μένα ήσουν πάντα\n[A]         [Dm]\nΜια πληγή ανοιχτή\n\n[Dm]                              [Am]\nΘα 'θελα ξανά να με θες\n[Gm]         [Am]          [Dm]\nθα 'θελα αέρας να γίνεις\n[Bb]                      [C]                  [F]\nΝα περνάω τις νύχτες που καις\n[Gm]             [Am]             [Dm]\nΤο πουκάμισό μου ν' ανοίγεις\n\n[Dm]                                        [Am]\nΝα 'μαι φάντασμα στη σιωπή,\n[Gm]                  [Am]           [Dm]\nνα 'σαι όλα αυτά που φοβάμαι\n[Bb]                  [C]         [F]\nΚι ύστερα μ' ένα φιλί\n[Gm]                   [Am]             [Dm]\nΜες στα χέρια σου να κοιμάμαι (4)\n"
   },
   {
     "id": "el-andariego",
@@ -1716,6 +2133,22 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"El mariachi\"\nartist: \"Antonio Banderas\"\nkey: \"Dm\"\ncapo: 0\ntempo: 100\ntags: [\"ranchera\", \"mexicano\", \"soundtrack\"]\n---\n\n## Intro\n[Dm] [A7] [Dm]\n\n## Verso 1\n[Dm] Soy un hombre muy honrado, que le [A7] gusta lo mejor\nLas mujeres no me faltan, ni el di[Dm]nero, ni el amor.\n[Dm] Jineteando en mi caballo por la [A7] sierra yo me voy\nLas estrellas y la luna, ellas me [Dm] dicen donde voy.\n\n## Coro\n[Gm] Ay, ay, ay, ay, [Dm] ay, ay amor\n[A7] Ay, mi morena de mi cora[Dm]zón.\n[Gm] Ay, ay, ay, ay, [Dm] ay, ay amor\n[A7] Ay, mi morena de mi cora[Dm]zón.\n\n## Verso 2\n[Dm] Me gusta tocar guitarra, me [A7] gusta cantar el son\nMariachi me acompaña cuando [Dm] canto mi canción.\n[Dm] Me gusta tomar mis copas, aguar[A7]diente es lo mejor\nTambién el tequila blanco, con su [Dm] sal le da sabor.\n\n## Coro\n[Gm] Ay, ay, ay, ay, [Dm] ay, ay amor\n[A7] Ay, mi morena de mi cora[Dm]zón.\n[Gm] Ay, ay, ay, ay, [Dm] ay, ay amor\n[A7] Ay, mi morena de mi cora[Dm]zón.\n"
   },
   {
+    "id": "el-meu-avi",
+    "title": "El meu avi",
+    "artist": "J. L. Ortega Monasterio",
+    "key": "Em",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "catalán",
+      "habanera",
+      "popular",
+      "tradicional"
+    ],
+    "file": "canciones/el-meu-avi.md",
+    "content": "---\ntitle: \"El meu avi\"\nartist: \"J. L. Ortega Monasterio\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"catalán\", \"habanera\", \"popular\", \"tradicional\"]\n---\n\n## Verso 1\n[Em] [B7] [Em] [E7] [Am]/ [Em] [B7] [Em]\nEl meu avi se’n va anar a Cuba a bordo del Català\nEl millor barco de guerra de la flota d'ultramar.\nEl timoner i el nostramo i catorze mariners\nEren nascuts a Calella, eren nascuts a Palafurgell.\n\n[E] [B7] [E] [A] [B7] [E]\nQuan el català, sortia a la mar,\nEls nois de Calella, feien un cremat,\nMans a la guitarra solien cantar, solien cantar:\nVisca Catalunya! Visca el Català!!\n\n[Am] [E] [Am] [Dm] [Am] [E7] [Am]\nArribaren temps de guerres, de perfídies i traïcions\nI en el mar de les Antilles, retronaren els canons.\nEls mariners de Calella, i el meu avi enmig de tots\nVaren morir a coberta, varen morir, al peu del canó.\n\n[E] [B7] [E] [A] [B7] [E]\nQuan el 'Català', sortia a la mar,\nCridava el meu avi: Apa, nois, que és tard!\nPerò els valents de bordo,\nNo varen tornar, no varen tornar...\nTingueren la culpa, els Americans!!\n"
+  },
+  {
     "id": "el-muerto-vivo",
     "title": "El muerto vivo",
     "artist": "Peret",
@@ -1838,6 +2271,21 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"El vagabundo\"\nartist: \"Los Panchos\"\nkey: \"Gm\"\ncapo: 0\ntempo: 100\ntags: [\"bolero\", \"clásico\", \"mexicano\"]\n---\n\n## Intro\n[Gm] [Dm] [A7] [Dm] (x2)\n\n## Verso 1\n[Gm] Qué importa saber quién [Dm] soy,\nNi de [A7] dónde vengo ni por dónde [Dm] voy,\n[D7] Lo que yo quiero son tus [Gm] lindos ojos,\nMo[C7]rena, tan llenos de a[F]mor.\n[A#] El sol brilla en lo infi[A7]nito,\nY el [A#] mundo tan peque[A7]ñito,\n[Gm] Qué importa saber quién [Dm] soy,\nNi de [A#] dónde [A] vengo ni por dónde [Dm] voy.\n\n## Puente\n[Gm] Tú me desprecias por [A7] ser vaga[Dm]bundo,\nY mi des[A7]tino es vivir a[Dm]sí.\nSi [C] vagabundo es el [A#] propio [A7] mundo,\nQue va girando en un cielo azul.\n\n## Verso 2\n[Gm] Qué importa saber quién [Dm] soy,\nNi de [A7] dónde vengo ni por dónde [Dm] voy,\n[D7] Lo que yo quiero son tus [Gm] lindos ojos,\nMo[C7]rena, tan llenos de a[F]mor.\n[A#] El sol brilla en lo infi[A7]nito,\nY el [A#] mundo tan peque[A7]ñito,\n[Gm] Qué importa saber quién [Dm] soy,\nNi de [A#] dónde [A] vengo ni por dónde [Dm] voy.\n\n[Gm] Solo quiero que me [Dm] des tu amor,\nQue me [A7] da la vida, que me da ca[Dm]lor.\n\n## Solo\n[Gm] [Dm] [A7] [Dm] (x2)\n\n## Puente\n[Gm] Tú me desprecias por [A7] ser vaga[Dm]bundo,\nY mi des[A7]tino es vivir a[Dm]sí.\nSi [C] vagabundo es el [A#] propio [A7] mundo,\nQue va girando en un cielo azul.\n\n## Outro\n[Gm] Qué importa saber quién [Dm] soy,\nNi de [A7] dónde vengo ni por dónde [Dm] voy,\n[Gm] Solo quiero que me [Dm] des tu amor,\nQue me [A7] da la vida, que me da ca[Dm]lor.\n[Gm] Qué importa saber quién [Dm] soy,\nNi de [A7] dónde vengo ni por dónde [Dm] voy.\n"
   },
   {
+    "id": "em-viagem",
+    "title": "Em viagem",
+    "artist": "Popular",
+    "key": "Em",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "portugués",
+      "popular",
+      "tradicional"
+    ],
+    "file": "canciones/em-viagem.md",
+    "content": "---\ntitle: \"Em viagem\"\nartist: \"Popular\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"portugués\", \"popular\", \"tradicional\"]\n---\n\n## Verso 1\n[Em] [D] (4) [G] [D] [C] [D] (2)\n[C] [G] [Em]/ [C] [G] [B7]\n\n[Em] [D] (2) [Em] [Am] [B7] [Em] (2) [Am] [Em] [B7] /[Em] [E7]/ [Am] [Em] [B7]\nDo Tejo, pela madrugada,\nSaem naus de lusitanos.\nE longa será a jornada\nPor todos os Oceanos.\nCaravelas já partiram\nDe Belém para além-mar,\nE nas velas, a cruz de Cristo\nNovas gentes irão salvar.\n\n[Am] [Em] [B7] [Em] [E7]/ [Am] [Em] [B7] / [Em] [D]\nAi adeus, marinheiro\nTão triste é o teu fado\nAi adeus, companheiro\nEm viagem, estarei a teu lado.\n\nAi adeus, marinheiro Tão triste é o teu fado Ai adeus, companheiro uh, uh. Uh, uh, uh\n\n[Em] [D] (2) [Em] [Am] [B7] [Em] (2)\n[Am] [Em] [B7] [Em] [E7]/ [Am] [Em] [B7]\nE levam no peito a coragem,\nUnidos nesse mistério.\nPortugueses vão em viagem\nPela fé e pelo império.\nPovo e terra, feito ao mar,\nNessa voz que ainda soa.\nE, um dia, poder cantar\nUm Camões e um Pessoa.\n\n[Am] [Em] [B7] [Em] [E7]/ [Am] [Em] [B7] / [Em] [D]\nAi adeus, marinheiro\nTão triste é o teu fado\nAi adeus, companheiro\nEm viagem, estarei a teu lado.\n"
+  },
+  {
     "id": "emborracharme",
     "title": "Emborracharme",
     "artist": "Lori Meyers",
@@ -1852,6 +2300,22 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/emborracharme.md",
     "content": "---\ntitle: \"Emborracharme\"\nartist: \"Lori Meyers\"\nkey: \"G\"\ncapo: 0\ntempo: 130\ntags: [\"indie\", \"pop\", \"español\", \"2010s\"]\n---\n\n## Intro\n[D] [G] [Am] (x2)\n\n## Verso 1\n[D] Empiezo a que[G]rerte, [Am]\nEmpiezo a pen[G]sar que no hay un [Am] día\nQue no quiera [D] verte,\nY demos[G]trar todo el a[Am]mor que te me[D]reces.\nY vesti[G]ré como tú [Am] digas, iré más de[D]cente\nPara poder [G] ir a esos [Am] sitios depri[D]mentes,\nHaré de es[G]coba y de fel[Am]pudo, haré de sir[D]viente\nY tritu[G]rar mi cora[Am]zón con ingre[C]dien[D]tes.\n\n## Coro\n[G] Y beber todo ese batido,\n[Em] Acompañarlo después con vino,\n[Am] Beber hasta emborracharme,\n[D] Hasta caer rendido y levantarme.\n\n## Verso 2\n[D] Me levanté [G] tarde [Am]\nY la re[G]saca que ahora [Am] tengo\nMe impide lla[D]marte,\nY con las [G] ganas que ahora [Am] tengo de fo[D]llarte.\nY me has man[G]dado algún men[Am]saje que vi [D] tarde,\nNo va el Whats[G]App, no carga el [Am] vídeo que man[C]das[D]te.\n\n## Coro\n[G] Y beber todo ese batido,\n[Em] Acompañarlo después con vino,\n[Am] Beber hasta emborracharme,\n[D] Hasta caer rendido y levantarme.\n\n## Puente\n[G] Sigo aún borracho per[Em]dido\nPero me atrevo a con[Am]tarte\nQue yo no puedo ser tu a[D]migo.\n[G] Sigo aún borracho per[Em]dido\nPero me atrevo a con[Am]tarte\nQue yo no quiero ser tu a[D]mante.\n\n## Coro Final\n[G] Y beber todo ese batido,\n[Em] Acompañarlo después con vino,\n[Am] Beber hasta emborracharme,\n[D] Hasta caer rendido y levantarme... [G]\n"
+  },
+  {
+    "id": "emmenez-moi",
+    "title": "Emmenez-moi",
+    "artist": "Charles Aznavour",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "chanson",
+      "clásico",
+      "60s"
+    ],
+    "file": "canciones/emmenez-moi.md",
+    "content": "---\ntitle: \"Emmenez-moi\"\nartist: \"Charles Aznavour\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"chanson\", \"clásico\", \"60s\"]\n---\n\n## Verso 1\n[Am]                         [G]                                            [Am] [E7]\nVers les docks où le poids et l'ennui me courbent le dos.\n[Am]                         [G]                         [Am]\nIls arrivent le ventre alourdi de fruits, les bateaux.\n[F]                                [G]                  [F]                         [G]\nIls viennent du bout du monde, apportant avec eux des idées vagabondes\n[F]              [C]\nAux reflets de ciels bleus; de mirages.\n[F]                       [C]                      [F]\nTraînant un parfum poivré de pays inconnus et d'éternels étés,\n[C]        [E7]\nOù l'on vit presque nus, sur les plages.\n[Am]                         [G]          [Am] [E7]\nMoi qui n'ai connu toute ma vie que le ciel du nord.\n[Am]                           [G]                      [Am]\nJ'aimerais débarbouiller ce gris, en virant de bord\n\n[Am]-[E]-[Am]-[G]                [C]                      [G]                             [C]\nEmmenez-moi au bout de la terre, emmenez-moi au pays des merveilles\n[E7]             [Am]        [F]              [G]             [Am]\nIl me semble, que la misère serait moins pénible au soleil.\n\n[Am]                         [G]                    [Am] [E7]\nDans les bars à la tombée du jour, avec les marins.\n[Am]                                 [G]        [Am]-[E7]-[Am]\nQuand on parle de filles et d'amour un verre à la main.\n[F]                             [G]                   [F]                            [G]\nJe perds la notion des choses et soudain ma pensée m'enlève et me dépose\n[F]             [C]\nUn merveilleux été; sur la grève.\n[F]                                       [C]                   [G]\nOù je vois tendant les bras l'amour qui comme un fou court au-devant de moi\n[C]              [E7]\nEt je me pends au cou, de mon rêve.\n[Am]                             [G]                            [Am] [E7]\nQuand les bars ferment que les marins rejoignent leur bord.\n[Am]                             [G]                     [Am]\nMoi je rêve encore jusqu'au matin, debout sur le port.\n\nEmmenez-moi au bout de la terre, emmenez-moi au pays des merveilles…(2)\n"
   },
   {
     "id": "en-algun-lugar",
@@ -1897,6 +2361,37 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/en-inglaterra.md",
     "content": "---\ntitle: \"En Inglaterra\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"E\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\nEN INGLATERRA SE HA [E] PERMITIDO\nQUE SE CASE EL VARON CON EL [B7] VARON\n## Verso 1\nLO QUE DEMUESTRA QUE EN ESAS TIERRAS\nAL MENOS UNO DE LOS DOS ES [E] MARICON\nRECOMENDAMOS A ESOS SEÑORES\nYA QUE LES [E7] CABE UN TRANVIA POR [A] DETRAS\nLES MANDAMOS UNA ESCUADRA [E] GASTADORES\nY NOS [B7] DEVUELVEN EL PEÑON DE [E] GIBRALTAR\nEN ALEMANIA SE HA [E] PERMITIDO\nQUE SE CASEN LAS MUJERES ENTRE [B7] SI\nLO QUE DEMUESTRA QUE EN ESAS TIERRAS\nANDAN ESCASOS DEL BENDITO [E] PIRULI\nRECOMENDAMOS A ESAS SEÑORAS\nYA QUE LES [E7] FALTA EL CARIÑO [A] NATURAL\nQUE SE DEN UNA VUELTA POR LA [E] TUNA\nA VER SI [B7] ESO LO PODEMOS [E] REMEDIAR\n"
+  },
+  {
+    "id": "ena-to-chelidoni",
+    "title": "Ena to chelidoni (Ένα το χελιδόνι)",
+    "artist": "Mikis Theodorakis / Odysseas Elytis",
+    "key": "Em",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "griego",
+      "clásico",
+      "himno",
+      "60s"
+    ],
+    "file": "canciones/ena-to-chelidoni.md",
+    "content": "---\ntitle: \"Ena to chelidoni (Ένα το χελιδόνι)\"\nartist: \"Mikis Theodorakis / Odysseas Elytis\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"griego\", \"clásico\", \"himno\", \"60s\"]\n---\n\n## Verso 1\nΜπιθικώτσης\n[Em]_       [Am]-[G]      [Am] - ([Em]) [G]-[D]\nΈνα το χελιδόνι,       κι η άνοιξη ακριβή,\n[Em]             [Am]-[G] [Am]          [G]-[D]-[Em]\nΓια να γυρίσει ο ήλιος,      θέλει δουλειά πολλή (2)\n\n[G]                            [Am]        [G]-[Em]-[D]\nΘέλει νεκροί χιλιάδες, να 'ναι στους τροχούς\n[G]                         [Am] [Em]         [Bm]   [Am]\nΘέλει κι οι ζωντανοί να, δίνουν το αίμα τους\n[C]              [D]    [G]-[Em]-[Am]        [G]-[D]-[Em]\nΘέλει κι οι ζωντανοί   να,    δίνουν το αίμα     τους\n\n[D]          [Em]    [Am]   [Em]\nΘεέ μου Πρωτομάστορα\n[Bm]        [Am]    [G]     [Am]\nΜ'έχτισες μέσα στα βουνά\n[D]        [Em]  [Am]    [Em]\nΘεέ μου Πρωτομάστορα\n[Am]         [G]         [D]    [Em]\nΜ'έκλεισες μες, στη θάλασσα! (2)\n\n[Em]                 [Am] [G]      [Am]                [G]  -[D]\nΠάρθηκεν από μάγους, το σώμα του Μαγιού\n[Em]                  [Am] [G] [Am]          [G]-[D]-[Em]\nΤο, 'χουνε θάψει σ'ένα,     μνήμα του πέλαγου (2)\n\n[G]                      [Am]    [G] [Em] [G]   -[D]\nΣ'ένα βαθύ πηγάδι, το 'χουνε κλειστό\n[G]                 [Am]   [Em]      [Bm] [Am]\nΜύρισε το σκοτάδι κι όλη η άβυσσος\n[C]       [D]    [G] [Em]   [Am]   [G]-[D]-[Em]\nΜύρισε το σκοτάδι      κι όλη η άβυσσος\n\n[D]          [Em]    [Am]   [Em]\nΘεέ μου Πρωτομάστορα\n[Bm]        [Am]    [G]     [Am]\nΜ'έχτισες μέσα στα βουνά\n[D]        [Em]  [Am]    [Em]\nΘεέ μου Πρωτομάστορα\n[Am]         [G]         [D]    [Em]\nΜ'έκλεισες μες, στη θάλασσα! (2)\n"
+  },
+  {
+    "id": "enas-turkos-sto-parisi",
+    "title": "Enas Turkos sto Parisi (Ένας Τούρκος στο Παρίσι)",
+    "artist": "Lavrentis Machairitsas",
+    "key": "Em",
+    "capo": 2,
+    "tempo": 100,
+    "tags": [
+      "griego",
+      "rock",
+      "90s"
+    ],
+    "file": "canciones/enas-turkos-sto-parisi.md",
+    "content": "---\ntitle: \"Enas Turkos sto Parisi (Ένας Τούρκος στο Παρίσι)\"\nartist: \"Lavrentis Machairitsas\"\nkey: \"Em\"\ncapo: 2\ntempo: 100\ntags: [\"griego\", \"rock\", \"90s\"]\n---\n\n## Transliteración\n[Em]                     [Am]                [Em]\nMu grafis δe tha rthis ya δiakopés\n[Am]                   [Em]\nJrostás, mathímata mu les\n[B7]                          [Em]\nFotografíes stélnis apto Luvro\n[B7]                          [Em]\nKe ales me, to gato su to Turko\n\n[Em]                [Am]           [Em]\nO Turkos na pidai sta skaliá\n[Em]                [Am]           [Em]\nKe ístera pejnidi na su kani\n[B7]                         [Em]\nSti gaba su, na tremi miá ura\n[B7]                                [Em]   [E7]\nAftós o Turkos, Turko tha me kani\n[Am]                       [Em]\nSti gaba su, na tremi miá urá\n[B7]                             [Em]\nAftós o Turkos, Turko tha me kani\n\n[C]                           [Em]\nZilevo to, mikró su to gatí\n[C]                                [Em]\nSta pódia su, kimate otan diavázis\n[C]          [D]                  [G]\nDe xero an, kimaste ke mazí\n[B7]                         [Em]\nI m’alon sto, krevati to alázis\n[Am]                          [Em]\nDe xero an, kimaste ke mazí\n[B7]                     [Em]\nI m’alon sto, krevati to alázis\n\nMu grafis pos su élipsa polí\nMu stelnis, jártino filí\nTo jrono su, metrás ya to ptijío\nTo grama mu, su fánike astío\n\nKi o Turkos, sti moketa arajtós\nFilíes me tus Galus su na piani\n//:Na pini ke, na troi, o, ti tros\nAftós o Turkos, Turko tha me kani://\n[C]                        [Em]\nZilevo to, mikró su to gatí…\n\nSinjora me, pu yínome mikrós\nMa i anánki na, se nióso íne megali\n//: Makriá su niauritso monakós\nMa c’est la vie. pu lene ke i Gali://\n\n## Original\n> #2 =estr.\n[Em]-[Am]-[Em](2)[B7] [Em](2)(Bis) [E7]-[Am] [Em] [B7] [Em]\nΜου γράφεις δε θα 'ρθεις για διακοπές\nΧρωστάς μαθήματα μου λες\nΦωτογραφίες στέλνεις απ' το Λούβρο\nΚαι άλλες με το γάτο σου το Τούρκο\n\nΟ Τούρκος να πηδάει στα σκαλιά\nΚαι ύστερα παιχνίδια να σου κάνει\n//:Στη γάμπα σου, να τρέμει μια ουρά\nΑυτός ο Τούρκος Τούρκο θα με κάνει://\n\n[C] [Em](2) [C] [D] [G]/ [B7] [Em] [Am] [Em] [B7] [Em]\nΖηλεύω το, μικρό σου το γατί\nΣτα πόδια σου, κοιμάται όταν διαβάζεις\n//: Δε ξέρω αν, κοιμάστε και μαζί\nΉ μ' άλλον στο, κρεβάτι το αλλάζεις ://\n\n[Em]-[Am]-[Em](2)[B7] [Em](2)(Bis) [E7]-[Am] [Em] [B7] [Em]\nΜου γράφεις πως σου έλειψα πολύ\nΜου στέλνεις χάρτινο φιλί\nΤο χρόνο σου, μετράς για το πτυχίο\nΤο γράμμα μου σου φάνηκε αστείο\n\nΚι ο Τούρκος, στη μοκέτα αραχτός\nΦιλίες με τους Γάλλους σου να πιάνει\n//:Να πίνει και, να τρώει ό, τι τρως\nΑυτός ο Τούρκος Τούρκο θα με κάνει://\n\n[C] [Em](2) [C] [D] [G]/ [B7] [Em] [Am] [Em] [B7] [Em]\nΖηλεύω το, μικρό σου το γατί\nΣτα πόδια σου, κοιμάται όταν διαβάζεις\n//: Δε ξέρω αν, κοιμάστε και μαζί\nΉ μ' άλλον στο, κρεβάτι το αλλάζεις ://\n\n[C] [Em](2) [C] [D] [G]/ [B7] [Em] [Am] [Em] [B7] [Em]\nΣυγχώρα με, που γίνομαι μικρός\nΜα η ανάγκη να, σε νιώσω είναι μεγάλη\n//: Μακριά σου νιαουρίζω μοναχό\nΜα c' est la vie που λένε και οι Γάλλοι ://\n"
   },
   {
     "id": "encuentro-junto-al-jaguey",
@@ -2087,6 +2582,22 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Estudiantina portuguesa\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n[Am]-[E7]-[Am]-[A7]-[Dm]-[Am]-[E7]-[Am]\nSOMOS [Am] CANTORES DE LA TIERRA [E7] LUSITANA,\nTRAEMOS CANCIONES DE LOS AIRES Y DEL [Am] MAR;\nVAMOS [A7] LLENANDO LOS BALCONES Y [Dm] VENTANAS\nDE MELODIAS [G7] DEL ANTIGUO [C] PORTUGAL.\nOPORTO [Am] RIEGA EN VINO ROJO SUS [E7] LADERAS,\nDE FLORES ROJAS VA TIÑENDO EL [Am] LITORAL,\nVERDE ES EL [Dm] TAJO, VERDES SON SUS DOS [Am] RIBERAS\nLOS DOS [E7] COLORES DE LA ENSEÑA [A] NACIONAL.\n¿PORQUE TU TIERRA TODA ES [A] UN ENCANTO?\n¿POR QUE, POR QUE SE MARAVILLA QUIEN TE [E] VE?\n¿AY PORTUGAL, [Bm] POR QUE TE QUIERO [E] TANTO?\n¿POR QUE, POR QUE TE ENVIDIAN TODOS, AY POR [A] QUE?\nSERA QUE TUS MUJERES [A] SON HERMOSAS,\nSERA, SERA QUE EL VINO ALEGRA EL [E] CORAZON;\nSERA QUE [Bm] HUELEN BIEN TUS LINDAS [E] ROSAS,\nSERA, SERA QUE ESTAS BAÑADA POR EL [A] SOL.\n[Am]-[E7]-[Am]-[A7]-[Dm]-[G7]-[C]\n## Verso 1\nOPORTO RIEGA...\n"
   },
   {
+    "id": "et-bam",
+    "title": "Et bam",
+    "artist": "Mentissa",
+    "key": "Am",
+    "capo": 2,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "pop",
+      "balada",
+      "2020s"
+    ],
+    "file": "canciones/et-bam.md",
+    "content": "---\ntitle: \"Et bam\"\nartist: \"Mentissa\"\nkey: \"Am\"\ncapo: 2\ntempo: 100\ntags: [\"francés\", \"pop\", \"balada\", \"2020s\"]\n---\n\n## Verso 1\n[Am] [Dm] [G]_[C]-[E] (2)\n> Arpège\nGare du Nord en novembre les cheveux en pagaille\nComme une boule au ventre qui me tend, qui me tord, et Paris qui s'étale\nTout à coup, me voilà, les jambes fébriles\nQu'elle est grande pour moi cette scène imposante où tout devient fragile\n\n[Am] [F]_[C] [G] (2)\nEt bam, et bam, dans la poitrine, maman, je l'ai fait pour ça\nJe veux pas, je veux pas l'Amérique, je veux ce cœur qui bat\nEt bam, et bam, sur la musique, maman, je l'ai fait pour toi\nJe veux pas, je veux pas l'Amérique\n\n[Am] [Dm] [G] [C] [E] (2)\nEnvolée, mon enfance, mais jamais rien n'efface\nLes rêves ou la violence, ah oui, ça vous glace, mais c'est pour ça qu'on chante\nDonnez-moi d'échouer et que vienne la pluie\nOn ne m'ôtera jamais que j'ai déjà gagné, de nouveaux amis\n\n[Am] [F]_[C] [G] (2)\nEt bam, et bam, dans la poitrine, maman, je l'ai fait pour ça\nJe veux pas, je veux pas l'Amérique, je veux ce cœur qui bat\nEt bam, et bam, sur la musique, maman, je l'ai fait pour toi\nJe veux pas, je veux pas l'Amérique\n\n[F]-[G] [C]/_[Am] [F]-[G] [C]\nEt plus fort que ma voix, je l'entends frapper\nCe cœur qui bat et balaie mes larmes et mes pourquoi\n\n[Am] [F]_[C] [G] (3)\nEt bam, et bam, dans la poitrine, maman, je l'ai fait pour ça\nJe veux pas, je veux pas l'Amérique, je veux ce cœur qui bat\nEt bam, et bam, sur la musique, messieurs, mesdames me voilà\nJe veux pas, je veux pas l'Amérique\nJe veux ce cœur qui bat (et bam, et bam) Oh-oh, oh-oh (et bam, et bam)\nOh-oh, oh-oh (et bam, et bam)Oh-oh, oh-oh (Je veux ce cœur qui bat)\n"
+  },
+  {
     "id": "every-breath-you-take",
     "title": "Every Breath You Take",
     "artist": "The Police",
@@ -2131,6 +2642,22 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/farola-de-santa-cruz.md",
     "content": "---\ntitle: \"Farola de Santa Cruz\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"A\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n[D]-[G]-[A] (bis)-[Dm]\n## Verso 1\nFAROLA DE SANTA CRUZ  (DE SANTA CRUZ)\nMARQUESA EN TU MARQUESINA [A7] (MARQUESA A TI)\nTANTAS NIEVES HECHIZADAS [Gm] (SIN GAS NI [A7] LUZ)\nHOY DESPIERTAS A LA VIDA (PARA [Dm] ALUMBRAR)\nPORQUE EL PUEBLO TE HA [A7] [Gm] BESADO\nY HA ROTO LA [D] HECHICERIA.\nFAROLA DE SANTA CRUZ,\nLINTERNITA [A] [G] CHICHARRERA,\n[Gm] SOLTERONA [A7] EMPEDERNIDA,\n[Gm] COQUETA DE LA [D] [A7] RIBERA.\nLA SEÑA DE LA PERICA\nLA LANZAS AL [A] [G] INFINITO,\n[Gm] COMO JUGANDO AL [A7] ENVITE\nCON [Gm] LOS PEJES Y [Dm] [A7] BARQUITOS.\n[Dm] TUS [A7] VIEJOS [Gm] ENAMORADOS [Dm] [A7] (EL [Dm] [A7] [Gm] LIMONAR)\nEN PORIS, TENO Y ANAGA (CON [A7] SU FULGOR)\nTE SALUDAN CADA [Gm] NOCHE (DE BLANCA [A7] LUZ)\n[Dm]\nCON SUS TRES LUCES CRUZADAS  (BESOS DE AMOR).\nTE SALUDAN CADA [A7] [Gm] NOCHE\nCON SUS TRES LUCES [D] CRUZADAS.\nPERO TU TE HACES LA CIEGA,\nMUY ESQUIVA Y [A] [G] REMOLONA;\nNO [Gm] SERA QUE TE [A7] CAMELA\nLA [Gm] VIEJA [D] [A7] LOCOMOTORA.\n[D]-[G]-[A]-[Gm]-[A7]-[Gm]-[A7]-[D]\nPERO TU TE HACES LA CIEGA,\nMUY ESQUIVA Y [A] [G] REMOLONA;\nNO [Gm] SERA QUE TE [A7] CAMELA\nLA VIEJA [D] LOCOMOTORA.\n"
+  },
+  {
+    "id": "fiore-di-maggio",
+    "title": "Fiore di maggio",
+    "artist": "Fabio Concato",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "pop",
+      "balada",
+      "80s"
+    ],
+    "file": "canciones/fiore-di-maggio.md",
+    "content": "---\ntitle: \"Fiore di maggio\"\nartist: \"Fabio Concato\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"pop\", \"balada\", \"80s\"]\n---\n\n> Arpegio\n\n## Verso 1\n[C] [F7] [G]/[Dm] [G] [C]/[Am] [Em7]/[F7]+ [G]\nTu che sei nata dove c’è sempre il sole,\nSopra uno scoglio che ci si può tuffare,\nE quel sole ce l’hai dentro il cuor,\nSole di primavera\n\n[C] [F7]+ [G]-[C]\nSu quello scoglio in maggio è nato un fiore\n\n[C] [F7]+ [G]/[Dm7] [G] [C]/[Am] [Em7]/[F7]+ [G]\nE ti ricordi? C’era un paese in festa,\nTutti ubriachi di canzoni, di allegria\nE pensavo che su quella sabbia,\nYeah, forse sei nata tu\n\n[C] [F7]+ [G]-[C]\nO a casa di mio fratello, non ricordo più\n\n[Dm7] [C] [G] / [Am] [G7] (2)\nE ci hai visto su dal cielo yeah\nCi hai trovato e piano sei venuta giù\nUn passaggio da un gabbiano,\nTi ha posata su uno scoglio ed eri tu\n\n[C] [F7]+ [G]/ [Dm] [G] [C]/ [Am] [Em7]/ [F7]+ [G]\nMa che bel sogno era maggio e c’era caldo,\nNoi sulla spiaggia, vuota ad aspettare\nE tu che mi dicevi, guarda su quel gabbiano!\n\n[C] [F7]+ [G]-[C]\nStami vicino e tienimi la mano.\n\n[Dm7] [C] [G] / [Am] [G7] (2)\nE ci hai visti su dal cielo yeah\nCi hai trovato e piano sei venuta giù\nUn passaggio da un gabbiano,\nTi ha posata su uno scoglio ed eri tu\n[C] [F7]+ [G]/ [Dm] [G] [C]/ [Am] [Em7]/ [F7]+ [G]\nTu che sei nata dove c’è sempre il sole,\nSopra uno scoglio che ci si può tuffare,\nE quel sole ce l’hai dentro il cuor,\nSole di primavera\n\n[C] [F7]+ [G]-[C]                     -[F] [G] [C]\nSu quello scoglio in maggio nasce un fiore\n"
   },
   {
     "id": "flaca-calamaro",
@@ -2221,6 +2748,21 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Gaudeamus igitur\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n## Intro\n(A capella)\n\n## Verso 1\n[C] Gaude[G]amus [C] igi[F]tur,\n[C] juvenes dum [G7] sumus; [C]\n[C] Gaude[G]amus [C] igi[F]tur,\n[C] juvenes dum [G7] sumus; [C]\n[C] Post jucundam [G] juventutem,\n[C] post molestam [G] senectutem,\n[C] nos ha[F]bebit [C] humus, [G7]\n[C] nos ha[F]bebit [C] hu[G7]mus. [C]\n\n## Verso 2\n[C] Vita [G] nostra [C] brevis [F] est,\n[C] brevi fini[G7]etur; [C]\n[C] venit [G] mors ve[C]loci[F]ter,\n[C] rapit nos a[G7]trociter,\n[C] nemi[F]ni par[C]cetur, [G7]\n[C] nemi[F]ni par[C]ce[G7]tur. [C]\n\n## Verso 3\n[C] Vivat Aca[G]demia, [C]\n[F] vivant pro[C]fessores, [G7]\n[C] vivat [G] membrum [C] quodli[F]bet,\n[C] vivant membra [G7] quaelibet,\n[C] semper [F] sint in [C] flore, [G7]\n[C] semper [F] sint in [C] flo[G7]re! [C]\n"
   },
   {
+    "id": "gia-ta-lefta-ta-kaneis-ola",
+    "title": "Gia ta lefta ta kaneis ola (Για τα λεφτά τα κάνεις όλα)",
+    "artist": "Antypas",
+    "key": "E",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "griego",
+      "laiko",
+      "2000s"
+    ],
+    "file": "canciones/gia-ta-lefta-ta-kaneis-ola.md",
+    "content": "---\ntitle: \"Gia ta lefta ta kaneis ola (Για τα λεφτά τα κάνεις όλα)\"\nartist: \"Antypas\"\nkey: \"E\"\ncapo: 0\ntempo: 100\ntags: [\"griego\", \"laiko\", \"2000s\"]\n---\n\n## Verso 1\n[E]                    [D]\nΓια τα λεφτά τα κάνεις όλα\n[E]                    [D]\nΓια τα λεφτά δεν μ' αγαπάς\n[E]                    [D]\nMα θα 'ρθει κάποτε η ώρα\n[E]                    [D]\nKαι δε θα ξέρεις που χρωστάς\n\nΠες μου πόσο με χρεώνεις\nΔυο φιλιά που με κερνάς\nΞέρω γιατί με πληγώνεις\nKαι γιατί με τυραννάς\n\nΓια τα λεφτά τα κάνεις όλα…\n\nΠες μου πόσα να πληρώσω\nTι χρωστάω τελικά\nΣ' αγαπώ και δεν αντέχω\nNα μην σ' εχω αγκαλιά\n\nΓια τα λεφτά τα κάνεις όλα…\n"
+  },
+  {
     "id": "girl",
     "title": "Girl",
     "artist": "The Beatles",
@@ -2236,6 +2778,22 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/girl.md",
     "content": "---\ntitle: \"Girl\"\nartist: \"The Beatles\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"rock\", \"folk\", \"60s\", \"classic\", \"inglés\"]\n---\n\n## Intro\n[Am] [E7] [Am] [Dm] [C] [E7] [Am]\n\n## Verso 1\n[Am] Is there anybody [E7] going to listen [Am] to my story\n[Dm] All about the girl who came to [C] stay? [E7]\n[Am] She’s the kind of girl you want so [E7] much it makes you [Am] sorry,\n[Dm] Still you don’t regret a single [Am] day.\n\n## Coro\n[C] Ah, [Em] girl! [Dm] [G7]\n[C] Girl! [Em] [Dm7] [G7]\n\n## Verso 2\n[Am] When I think of all the times I’ve [E7] tried so hard to [Am] leave her,\n[Dm] She will turn to me and start to [C] cry. [E7]\n[Am] And she promises the earth to [E7] me and I be[Am]lieve her,\n[Dm] After all this time I don’t know [Am] why.\n\n## Coro\n[C] Ah, [Em] girl! [Dm] [G7]\n[C] Girl! [Em] [Dm7] [G7]\n\n## Puente\n[Dm] She’s the kind of girl who puts you [A] down\nWhen friends are there you feel a [Dm] fool. [A]\n[Dm] When you say she’s looking good,\nShe [A] acts as if it’s understood, she’s [Dm7] cool,\n[F] Oh, oh, [C] oh...\n\n## Coro\n[Em] Girl! [Dm7] [G7]\n[C] Girl! [Em] [Dm]\n\n## Verso 3\n[Am] Was she told when she was young that [E7] pain would lead to [Am] pleasure,\n[Dm] Did she understand it when they [C] said [E7]\n[Am] That a man must break his back to [E7] earn his day of [Am] leisure?\n[Dm] Will she still believe it when he’s [Am] dead?\n\n## Coro\n[C] Ah, [Em] girl! [Dm] [G7]\n[C] Girl! [Em] [Dm7] [G7]\n\n## Outro\n[Am] [E7] [Am] [Dm] [C] [E7] [Am]\n"
+  },
+  {
+    "id": "gloria",
+    "title": "Gloria",
+    "artist": "Umberto Tozzi",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "pop",
+      "clásico",
+      "70s"
+    ],
+    "file": "canciones/gloria.md",
+    "content": "---\ntitle: \"Gloria\"\nartist: \"Umberto Tozzi\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"pop\", \"clásico\", \"70s\"]\n---\n\n## Verso 1\n[C] [F] (4)\nGloria, manchi tu nell′aria\nManchi ad una mano che lavora piano\nManchi a questa bocca, che cibo più non tocca\nÈ sempre questa storia che lei la chiamo Gloria\n[Dm] [G7] [C] [F7]+ [A] # [C] [F]\nGloria sui tuoi fianchi, la mattina nasce il sole\nEntra odio ed esce amore, dal nome Gloria\n[C] [F] (2) [C] [A#] [C] [F]\nGloria. manchi tu nell'aria\nManchi come il sale, manchi più del Sole\nSciogli questa neve, che soffoca il mio petto\nT′aspetto Gloria\n[C] [F] (2) [Dm] [G7] [C] [F7]+ [A] # [C] [F]\nGloria (Gloria) chiesa di campagna (Gloria)\nAcqua nel deserto (Gloria)\nLascio aperto il cuore (Gloria)\nScappa senza far rumore\nDal lavoro, dal tuo letto,\nDai gradini di un altare, t'aspetto Gloria\n[C] [F] (4)\nAh-ah-ah, ah-ah-ah, Gloria\nPer chi accende il giorno\nE invece di dormiré, con la memoria torna\nA un tuffo nei papaveri, in una terra libera\nPer chi respira nebbia, per chi respira rabbia\n[Dm] [G7] [C] [F7]+ [A] # [C] [F]\nPer me che senza Gloria\nCon te nuda sul divano\nFaccio stelle di cartone\nPensando a Gloria\n[C] [F] (2) [C] [A#] [C] [F]\nGloria. manchi tu nell'aria\nManchi come il sale, manchi più del Sole\nSciogli questa neve, che soffoca il mio petto\nT′aspetto Gloria\n[C] [F] (2) [Dm] [G7] [C] [F7]+ [A] # [C] [F]\nGloria (Gloria) chiesa di campagna (Gloria)\nAcqua nel deserto (Gloria)\nLascio aperto il cuore (Gloria)\nScappa senza far rumore\nDal lavoro, dal tuo letto,\nDai gradini di un altare, t'aspetto Gloria\n"
   },
   {
     "id": "granada",
@@ -2268,6 +2826,21 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/guantanamera.md",
     "content": "---\ntitle: \"Guantanamera\"\nartist: \"Tradicional\"\nkey: \"G\"\ncapo: 0\ntempo: 110\ntags: [\"latino\", \"folk\", \"fácil\", \"clásico\", \"tuna\", \"español\"]\n---\n\n// Una de las canciones más fáciles para empezar: sólo usa G - C - D\n\n## Coro\n[G] Guantanamera, [C] guajira [D] guantanamera\n[G] Guantanamera, [C] guajira [D] guantanamera\n[G] Guantanamera, [C] guajira [D] guantanamera\n[G] Guantanamera, [C] guajira [D] guantanamera\n\n## Verso 1\n[G] Yo soy un [C] hombre sin[D]cero\n[G] De donde [C] crece la [D] palma\n[G] Yo soy un [C] hombre sin[D]cero\n[G] De donde [C] crece la [D] palma\n[G] Y antes de [C] morirme [D] quiero\n[G] Cantar mis [C] versos del [D] alma\n\n## Coro\n[G] Guantanamera, [C] guajira [D] guantanamera\n[G] Guantanamera, [C] guajira [D] guantanamera\n\n## Verso 2\n[G] Mi verso es [C] de un verde [D] claro\n[G] Y de un car[C]mín encen[D]dido\n[G] Mi verso es [C] de un verde [D] claro\n[G] Y de un car[C]mín encen[D]dido\n[G] Mi verso es [C] un ciervo [D] herido\n[G] Que busca en [C] el monte a[D]mparo\n\n## Coro\n[G] Guantanamera, [C] guajira [D] guantanamera\n[G] Guantanamera, [C] guajira [D] guantanamera\n"
+  },
+  {
+    "id": "ha-ahava-hayeshana",
+    "title": "Ha'ahavá Hayeshaná (האהבה הישנה)",
+    "artist": "Shlomo Artzi",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "hebreo",
+      "pop",
+      "balada"
+    ],
+    "file": "canciones/ha-ahava-hayeshana.md",
+    "content": "---\ntitle: \"Ha'ahavá Hayeshaná (האהבה הישנה)\"\nartist: \"Shlomo Artzi\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"hebreo\", \"pop\", \"balada\"]\n---\n\n## Transliteración\n[Am] [Em] [F]/ [C] [Em] ([F]/[Dm]) [G] (2)\nHa'ahavá hayeshaná, zot shebarja li\nMunajat sham ve'af ejad kvar lo, nogue'a\nMizman lifney kol hasratim hapornografim\nHayá od mashehu, pashut mitga'ague'a\n\n[Am] [Em] [F]/ [C] [Em] ([F]/[Dm]) [G] (2)\nHaqinorot hametuqim lo menaguim li\nLo ashaqer laj, sheetzli hakol beseder\nEin shum patentim haolam, nia kvar guimiq\nAz boi venajzor lintimiut bajeder\n\n[Am] [Em] [F] [A#] ([Am])-[E] (2)\nBishlat rajok, mabit rajok,\nve'at shuv loveshet laj simlat kalá\nV'ani taku'a bajalifat jayenu\nBishlat rajok mabit rajok,\nLo, ani lo ani'aj laj\nAd sheha'ahava tajzor eleinu\n\n[Am] [Em] [F]/ [C] [Em] ([F]/[Dm]) [G] (2)\nAt yoda'at lo hayiti sham rak stam kaj\nHanevi'im kvar metu ve'en mi sheyenabe li\nJalaliyot tasot lema'ala velamata\nMitoj shir ga'agu'im kmo shenidmeh li\n\n[Am] [Em] [F] [A#] ([Am])-[E] (2)\nBishlat rajok, mabit rajok,\nve'at shuv loveshet laj simlat kalá\nV'ani taku'a bajalifat jayenu\nBishlat rajok mabit rajok,\nLo, ani lo ani'aj laj\nAd sheha'ahava tajzor eleinu\n\n## Original\n[Am] [Em] [F]/ [C] [Em] ([F]/[Dm]) [G] (2)\n\n[Am] [Em] [F]/ [C] [Em] ([F]/[Dm]) [G] (2)\n,האהבה הישנה, זאת שברחה לי\nמונחת שם ואף אחד כבר לא נוגע\nמזמן לפני כל הסרטים הפורנוגרפיים\nהיה עוד משהו פשוט להתגעגע\n\n[Am] [Em] [F]/ [C] [Em] ([F]/[Dm]) [G] (2)\nהכינורות המתוקים לא מנגנים לי\nלא אשקר לך שאצלי הכל בסדר\nאין שום פטנטים, העולם נהיה כבר גימיק\nאז בואי ונחזור לאינטימיות בחדר\n\n[Am] [Em] [F] [A#] ([Am])-[E] (2)\nבשלט רחוק, מביט רחוק\nאת שוב לובשת לך שמלת כלה\nואני תקוע בחליפת חיינו\nבשלט רחוק מביט רחוק\nלא אני לא אניח לך\nעד שהאהבה\nתחזור אלינו\n\n[Am] [Em] [F]/ [C] [Em] ([F]/[Dm]) [G] (2)\nאת יודעת לא הייתי שר לך סתם כך\nהנביאים כבר מתו, ואין מי שינבא לי\nחלליות עפות למעלה ולמטה\nפתאום זה שיר געגועים או שנדמה לי...\n\n[Am] [Em] [F] [A#] ([Am])-[E] (2)\nבשלט רחוק, מביט רחוק\nאת שוב לובשת לך שמלת כלה\nואני תקוע בחליפת חיינו\nבשלט רחוק מביט רחוק\nלא אני לא אניח לך\nעד שהאהבה\nתחזור אלינו\n"
   },
   {
     "id": "habanera",
@@ -2316,6 +2889,54 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/hallelujah.md",
     "content": "---\ntitle: \"Hallelujah\"\nartist: \"Leonard Cohen\"\nkey: \"C\"\ncapo: 0\ntempo: 60\ntags: [\"folk\", \"balada\", \"classic\", \"arpegios\", \"himno\"]\n---\n\n// Tocar con compás de 6/8 o arpegio suave\n\n## Intro\n[C] [Am] [C] [Am]\n\n## Verso 1\nI've [C] heard there was a [Am] secret chord\nThat [C] David played, and it [Am] pleased the Lord\nBut [F] you don't really [G] care for music, [C] do you? [G]\nIt [C] goes like this: the [F] fourth, the [G] fifth\nThe [Am] minor fall, the [F] major lift\nThe [G] baffled king com[E7]posing Halle[Am]lujah\n\n## Coro\nHalle[F]lujah, Halle[Am]lujah\nHalle[F]lujah, Halle[C]lu---[G]jah [C] [Am] [C] [Am]\n\n## Verso 2\nYour [C] faith was strong but you [Am] needed proof\nYou [C] saw her bathing [Am] on the roof\nHer [F] beauty and the [G] moonlight over[C]threw you [G]\nShe [C] tied you to a [F] kitchen [G] chair\nShe [Am] broke your throne, and she [F] cut your hair\nAnd [G] from your lips she [E7] drew the Halle[Am]lujah\n\n## Coro\nHalle[F]lujah, Halle[Am]lujah\nHalle[F]lujah, Halle[C]lu---[G]jah [C] [Am] [C] [Am]\n\n## Verso 3\nMaybe [C] there's a God a[Am]bove\nAnd [C] all I ever [Am] learned of love\nWas [F] how to shoot at [G] someone who out[C]drew you [G]\nAnd it's [C] not a cry you can [F] hear at [G] night\nIt's [Am] not somebody who's [F] seen the light\nIt's a [G] cold and it's a [E7] broken Halle[Am]lujah\n\n## Coro Final\nHalle[F]lujah, Halle[Am]lujah\nHalle[F]lujah, Halle[C]lu---[G]jah [C]\n"
+  },
+  {
+    "id": "hejo-spann-den-wagen-an",
+    "title": "Hejo, spann den Wagen an",
+    "artist": "Popular",
+    "key": "Dm",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "alemán",
+      "popular",
+      "tradicional",
+      "canon"
+    ],
+    "file": "canciones/hejo-spann-den-wagen-an.md",
+    "content": "---\ntitle: \"Hejo, spann den Wagen an\"\nartist: \"Popular\"\nkey: \"Dm\"\ncapo: 0\ntempo: 100\ntags: [\"alemán\", \"popular\", \"tradicional\", \"canon\"]\n---\n\n## Verso 1\n[Dm] [C] [B7] [A7]// [Em] [D] [C] [B7]\nHejo, spann den Wagen an,\nDenn der Wind treibt Regen übers Land\nHol die goldnen Garben,\nHol die goldnen Garben.\n\nHi ho! Nobody home.\nMeat nor drink nor money have I none   /noun/\nYet I will be merry, still I will be merry.\n\nVent frais, vent du matin,\nVent qui souffle au sommet de grands pins,\nJoie du vent qui passe, allons dans le grand\n\nBrisa de amanecer,\nQué placer produces al correr,\nQué feliz será, quien goce de la …\n"
+  },
+  {
+    "id": "het-is-een-nacht",
+    "title": "Het is een nacht",
+    "artist": "Guus Meeuwis & Vagant",
+    "key": "Em",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "neerlandés",
+      "pop",
+      "90s",
+      "clásico"
+    ],
+    "file": "canciones/het-is-een-nacht.md",
+    "content": "---\ntitle: \"Het is een nacht\"\nartist: \"Guus Meeuwis & Vagant\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"neerlandés\", \"pop\", \"90s\", \"clásico\"]\n---\n\n> Arpegio\n\n## Intro\n[Em] [C] [G] [D] (2)\n\n## Verso 1\nJe [Em] vraagt of ik zin heb, in een siga[C]ret, 't is twee uur 's [G] nachts, we liggen op [D] bed\nIn een ho[Em]tel in een stad, waar niemand ons [C] hoort, waar niemand ons [G] kent, en niemand ons [D] stoort\nOp de [C] vloer, ligt een lege fles [G] wijn, en kleding[D]stukken, die van jou of mij kunnen [D] zijn;\nEen [C] schemering, de radio [G] zacht, en deze [C] nacht heeft alles, wat ik van een [D] nacht verwacht. (N.C.)\n\n## Coro\nHet is een [G] nacht, die je nor[D]maal alleen in [Em] films [C] ziet,\nHet is een [G] nacht, die wordt be[D]zongen in het [Em] mooiste [C] lied.\nHet is een [G] nacht waarvan ik [D] dacht dat ik hem, [Em] nooit beleven [C] zou,\nMaar van[G]nacht beleef ik [D] hem, met [Em] jou, [C] oh, [G] oh, [D] oh (N.C.)\n\n## Verso 2\nIk ben nog [Em] wakker, en ik [C] staar naar het plafond, en ik [G] denk aan hoe de dag, lang geleden be[D]gon:\nhet zo[Em]maar ervan[C]door gaan met jou, niet [G] wetend waar de reis, [D] eindigen zou.\nNu lig ik [C] hier, in een wild[G]vreemde stad, en heb [D] net de nacht van mijn leven ge[D]had;\nMaar he[C]laas, er komt weer [G] licht door de ramen,\nHoewel [C] voor ons de wereld, van[D]nacht heeft stil gestaan.\n\n## Coro\nHet is een nacht, die je normaal alleen in films ziet\nHet is een nacht, die wordt bezongen in het mooiste lied\nHet is een nacht waarvan ik dacht dat ik hem, nooit beleven zou,\nMaar vannacht beleef ik hem, met jou, ou... (2)\n\n## Puente\nMaar een [C] lied blijft slechts bij woorden, een [G] film is in scène ge[D]zet, maar [C] deze nacht met jou, is [G] levens[D]echt.\n\n## Coro Final\nHet is een nacht, die je normaal alleen in films ziet (a capella)\nHet is een nacht, die wordt bezongen in het mooiste lied (a capella)\nHet is een nacht waarvan ik dacht dat ik hem, nooit beleven zou,\nMaar vannacht beleef ik hem, met jou, ou... (2)\nJa, ik hou alleen nog maar van jou (2)\n"
+  },
+  {
+    "id": "het-kleine-cafe-aan-de-haven",
+    "title": "Het kleine café aan de haven",
+    "artist": "Vader Abraham",
+    "key": "Gm",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "neerlandés",
+      "popular",
+      "clásico",
+      "70s"
+    ],
+    "file": "canciones/het-kleine-cafe-aan-de-haven.md",
+    "content": "---\ntitle: \"Het kleine café aan de haven\"\nartist: \"Vader Abraham\"\nkey: \"Gm\"\ncapo: 0\ntempo: 100\ntags: [\"neerlandés\", \"popular\", \"clásico\", \"70s\"]\n---\n\n## Verso 1\n[Gm]                 *\nDe avondzon valt over straten en pleinen,\n*                                     [D]\nde gouden zon zakt in de stad.\n*                     *\nEn mensen die moe in hun huizen verdwijnen,\n[D7]                   [Gm]\nze hebben de dag weer gehad.\n*               *\nDe neonreclame die knibbelt langs ramen,\n[Gm7]                   [Cm]\nhet motregent zachtjes op straat.\n*                         [Gm]\nDe stad lijkt gestorven toch klinkt er muziek,\n[D7]                     [G]      *\nuit een deur die nog wijd open staat.\n[G]\nDaar in dat kleine cafe aan de haven,\n[D]\nDaar zijn de mensen gelijk en tevree.\n[C]        *                 [G]      *\nDaar in dat kleine cafe aan de haven,\n[D]               [D7]             [Gm]      *\nDaar telt je geld of wie je bent niet meer mee.\n\n[Gm]\nNancy en hiver, une neige mouillée\n[D]\nUne fille entre dans un café\nMoi, je bois mon verre, elle s'installe à côté\n[D7]            [Gm]\nJe ne sais pas comment l'aborder\nLa pluie, le beau temps, ça n'a rien de génial\n[Gm7]                            [Cm]\nMais c'est bien pour forcer son étoile.\n*                         [Gm]\nPuis vient le moment où l'on parle de soi\n[D7]                                [G]\nEt la neige a fondu sous nos pas.\n[G]\nOn s'est connus au café des trois colombes\n[D]\nAu rendez-vous des amours sans abri\n[C]        *                                [G]      *\nOn était bien, on se sentait seuls au monde\n[D]                       [D7]             [Gm]\nOn n'avait rien, mais on avait toute la vie\n"
   },
   {
     "id": "hey-jude",
@@ -2491,6 +3112,69 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"I Will Survive\"\nartist: \"Gloria Gaynor\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"disco\", \"70s\", \"classic\", \"himno\", \"inglés\"]\n---\n\n## Intro\n[Am] [Dm] [G] [Cmaj7]*[Fmaj7]*RemMIsus4*[E]\n\n## Verso 1\n[Am] At first I was afraid, I was petrified\n[Dm] Kept thinking I could never live\n[G] Without you by my side\n[Cmaj7] But then I spent so many nights\n[Fmaj7] Thinking how you did me wrong\n[Dm] And I grew strong and I [E] learned how to get along\n\n[Am] And so you're back, from outer space\n[Dm] I just walked in to find you here\n[G] With that sad look upon your face\n[Cmaj7] I should've changed that stupid lock\n[Fmaj7] I should've made you leave your key\n[Dm] If I'd have known for just one second\n[E] You'd be back to bother me\n\n[Am] Go on, now, go, walk out the door,\n[Dm] Just turn around now,\n[G] Cause you're not welcome anymore\n[Cmaj7] Weren't you the one\n[Fmaj7] Who tried to hurt me with goodbye\n[Dm] Did you think I'd crumble?\n[E] You think I'd lay down and die?\n[Am] Oh, no, not I, I will survive\n[Dm] Oh, as long as I know how to love,\n[G] I know I'll stay alive. I've got all my life to live\n[Cmaj7] And I've got all my love to give\n[Fmaj7] And I'll survive, [E] I will survive, hey hey\n\n[Am] It took all my strength I had not to fall apart\n[Dm] Just trying hard to mend the pieces\n[G] Of my broken heart\n[Cmaj7] And I spent, oh so many nights\n[Fmaj7] Feeling sorry for myself\n[Dm] I used to cry but now I hold my head up high\n[Am] And you see me, somebody new\n[Dm] I'm not that chained up little person\n[G] Still in love with you\n[Cmaj7] And so you felt like droppin' in\n[Fmaj7] And just expect me to be free\n[Dm] But now I'm saving all my lovin'\n[E] For someone who's loving me\nGo on now, go, walk out the door…(bis)\n"
   },
   {
+    "id": "ich-wollte-wie-orpheus-singen",
+    "title": "Ich wollte wie Orpheus singen",
+    "artist": "Reinhard Mey",
+    "key": "C",
+    "capo": 2,
+    "tempo": 100,
+    "tags": [
+      "alemán",
+      "canción de autor",
+      "folk",
+      "60s"
+    ],
+    "file": "canciones/ich-wollte-wie-orpheus-singen.md",
+    "content": "---\ntitle: \"Ich wollte wie Orpheus singen\"\nartist: \"Reinhard Mey\"\nkey: \"C\"\ncapo: 2\ntempo: 100\ntags: [\"alemán\", \"canción de autor\", \"folk\", \"60s\"]\n---\n\n## Verso 1\n[C]-[C5]-[C]\n[C]                    [Dm]\nIch wollte wie Orpheus singen,\n[G7]                       [C] [C5]\nDem es einst gelang,\n[Am]                         [Dm]\nFelsen selbst zum Weinen zu bringen\n[G7]                      [C]  [C5]\nDurch seinen gesang.\n\n[C]        [Dm]\nWilde Tiere scharten sich\n[G7]                       [C] [C5]\nFriedlich um ihn her.\n[Am]                         [Dm]\nWenn er über die Saiten strich,\n[G7]                                        [C]\nSchwieg der Wind und das Meer.\n\n[C]                            [Em]\nMeine lieder, die klingen nach Wein\n[Dm]                [A7]                    [Dm]\nUnd meine Stimme nach Rauch,\n[G7]                                       [C]         [Am]\nMag mein Name nicht Orpheus sein,\n[Dm]           [G7]           [C]         [C5]\nMein Name gefällt mir auch!\n\n[C]            [Dm]\nMeine Lyra die trag' ich hin,\n[G7]                                  [C] [C5]\nBring' sie ins Pfandleihhaus\n[Am]                             [Dm]\nWenn ich wieder bei Kasse bin,\n[G7]                          [C]    [C5]\nLös' ich sie wieder aus.\n\n[C]                           [Dm]\nMeine Lieder die sing' ich Dir\n[G7]                                    [C] [C5]\nVon Liebe und von Ewigkeit\n[Am]                         [Dm]\nUnd zum, Dank teilst du mit mir\n[G7]                           [C]  [C5]\nMeine Mittelmäßigkeit\n\n[C]                       [Em]\nKein fels ist zu mir gekommen,\n[Dm]         [A7]                  [Dm]\nmich zu hören, kein meer!\n[G7]                      [C]         [Am]\nAber ich habe dich gewonnen,\n[Dm]            [G7]                   [C]      [C5]   [C]\nUnd was will ich, noch mehr?     (bis)\n\n> *C5 030013\n> Arpegio bordón (B)  32123\n> Intr:  C B32123 (C5) 123 123\n"
+  },
+  {
+    "id": "il-mio-canto-libero",
+    "title": "Il mio canto libero",
+    "artist": "Lucio Battisti",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "pop",
+      "clásico",
+      "70s"
+    ],
+    "file": "canciones/il-mio-canto-libero.md",
+    "content": "---\ntitle: \"Il mio canto libero\"\nartist: \"Lucio Battisti\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"pop\", \"clásico\", \"70s\"]\n---\n\n## Verso 1\n[C] [Em] [Fmaj7] [C]           ([D] [F#m] [G] [D])\nIn un mondo che non ci vuole più\nIl mio canto libero sei tu\nE l'immensità si apre intorno a noi\nAl di là del limite degli occhi tuoi\nNasce il sentimento\nNasce in mezzo al pianto\nE s'innalza altissimo e va\nE vola sulle accuse della gente\nA tutti i suoi retaggi indifferente\nSorretto da un anelito d'amor, di vero amore\n\nIn un mondo che\nPrigioniero è\nRespiriamo liberi, io e te\nE la verità\nSi offre nuda a noi\nE limpida è l'immagine, ormai\n\nNuove sensazioni giovani emozioni\nSi esprimono purissime in noi\nLa veste dei fantasmi del passato\nCadendo lascia il quadro immacolato\nE s'alza un vento tiepido d'amore,\nDi vero amore\n\n[F]           [C]  [F]           [C]\nE riscopro te\n\n[Em] [F7]+ [C] [A#] [C] [Dm] [G]\nDolce compagna che\nNon sai domandare ma sai\nChe ovunque andrai\nAl fianco tuo mi avrai.. se tu lo vuoi\n\n*Pietre un giorno, case\nRicoperte dalle rose selvatiche\nRivivono, ci chiamano\nBoschi abbandonati\nE perciò sopravvissuti vergini\nSi aprono, ci abbracciano…\n\nIn un mondo che\nPrigioniero è\nRespiriamo liberi, io e te\nE la verità\nSi offre nuda a noi\nE limpida è l'immagine, ormai\nNuove sensazioni…. E riscopro te\n"
+  },
+  {
+    "id": "il-mondo",
+    "title": "Il mondo",
+    "artist": "Jimmy Fontana",
+    "key": "A",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "balada",
+      "clásico",
+      "60s"
+    ],
+    "file": "canciones/il-mondo.md",
+    "content": "---\ntitle: \"Il mondo\"\nartist: \"Jimmy Fontana\"\nkey: \"A\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"balada\", \"clásico\", \"60s\"]\n---\n\n## Verso 1\n[A] [F#m] [D] [E]\nNo, stanotte, amore,\nNon ho più pensato a te.\nHo aperto gli occhi\nPer guardare in torno a me.\nIn torno a me girava il mondo,\nCome sempre\n\nGira, il mondo gira,\nNello spazio senza fine,\nCon gli amori appena nati,\nCon gli amori già finiti,\nCon la gioia e col dolore\nDella gente come me\n\nIl mondo,\nSoltanto adesso io ti guardo\nNel tuo silenzio io mi perdo,\nE sono niente accanto a te.\nIl mondo\nNon si è fermato mai un momento\nLa notte insegue sempre il giorno,\n[G7]-[C] [Am] [F] [G]\nEd il giorno verrà (BIS)\n[A7]- [D] [Bm] [G] [A]\n"
+  },
+  {
+    "id": "il-pagliaccio",
+    "title": "Il pagliaccio",
+    "artist": "Cesare Cremonini",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "pop",
+      "2000s"
+    ],
+    "file": "canciones/il-pagliaccio.md",
+    "content": "---\ntitle: \"Il pagliaccio\"\nartist: \"Cesare Cremonini\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"pop\", \"2000s\"]\n---\n\n## Verso 1\n[Am]               [E7]  [Am]            [E]\nSono il guardiano,   del Paradiso\n[Am]        [F]            [C]               [E]\nPer me si va soltanto se sei stato buono\n[Am]            [E]     [Am]       [E]\nSono il pagliaccio e tu il bambino\n[Am]              [F]             [C]                    [E]\nNel circo ho tutto e vivo solo di quel che sono\n[Am]            [E]   [Am]                  [E]\nLa sera quando,    mi sciolgo il trucco\n[Am]            [F]                [C]                  [E]\nRiscopro che, sono un pagliaccio anche sotto\n\n[F]                                    [C]\nMa in fondo io sto bene qua.       2ª (Tra le reti\n[Am]                                         [E]\ndel mio circo\nTra le mie facce e la mia falsità     che non va)\n[F]                                  [C]\nMa infondo io sto bene qua\n[E]                                                                 [Am]\nTrovando in quel che sono, un po', di libertà\n[F]       [C]         [E]            [Am]\nOh no! Non ridere perché\n[F]    [C]  [E]     [Am]\nLo sai, meglio di me\n[F]          [C]       [E]                 [Am]\nChe non ho, più voglia per risponderti\n[F]  [C] [E]          [Am]\nPerché, sei, sei, come me\n\n[Am]         [E] [Am]               [E]\nSono la sfera,  di un indovino\n[Am]           [F]                     [C]               [E]\nNei miei disegni è scritto e vedo il tuo futuro\n[Am]            [E]      [Am]              [E]\nSono il pagliaccio,   e tu il bambino\n[Am]    [F]                            [C]                 [E]\nFarò pagare caro ad ogni uomo il suo sorriso\n[Am]      [E]       [Am]                         [E]\nLa sera quando,  mi sciolgo il trucco\n[Am]            [F]                [C]                  [E]\nRiscopro che, sono un pagliaccio anche sotto\n[Am]      [E]      [Am]            [E]\nE sullo specchio,   del camerino\n[Am]        [F]               [C]                [E]\nMi faccio della stessa droga per cui vivo:la vanità\n"
+  },
+  {
     "id": "im-yours",
     "title": "I'm Yours",
     "artist": "Jason Mraz",
@@ -2553,6 +3237,22 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Ingenieros\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"A\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n[E]-[A] (ter)-[D]-[A]-[E]-[A] (bis)\nVA CAYENDO YA LA NOCHE [A] EN LA CIUDAD\nY SE ACERCA LA ALEGRE [E] ESTUDIANTINA,\n## Verso 1\nEL PANDERO VA MARCANDO YA EL COMPAS\nA LOS TUNOS DEL PINGUINO Y LA [A] GALLINA.\nLAS MUJERES TODAS LOQUITAS YA\nAL SENTIR QUE BAJO SU [A7] BALCON [D] PASAMOS\nY CELOSAS, TEMEROSAS, [A] TEMBLOROSAS,\nSE LES [F#m] HACE EL CULO [Bm] GASEOSA\nANTE [E] ESTAS TRAVESURAS QUE [A] CANTAMOS.\nLA DE [A] INGENIEROS LLEGO,\nCANTANDO VA, Y SU ALEGRIA EN LA CIUDAD [E] DEJO,\nY UN [Bm] TUNO CON AIRE [E] VACILON\nTE ROBARA EL CORAZON, [A] ¡MUJER!\nDEJATE [A] AMAR POR EL\nY LLEGARAS A ENLOQUECER [A7] DE [D] AMOR,\nY SENTIR LA VIDA [E] LLENA DE [F#m] [A] COLORES,\nDE ALEGRIA [Bm] Y BUEN [A] [E] HUMOR.\n[Bm] [E] [A] DEJATE [A] [E] AMAR...\n...DE [Dm] ALEGRIA [E] Y BUEN [A] [E] [A] HUMOR.\n"
   },
   {
+    "id": "io-vagabondo",
+    "title": "Io, vagabondo",
+    "artist": "Nomadi",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "rock",
+      "clásico",
+      "70s"
+    ],
+    "file": "canciones/io-vagabondo.md",
+    "content": "---\ntitle: \"Io, vagabondo\"\nartist: \"Nomadi\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"rock\", \"clásico\", \"70s\"]\n---\n\n## Verso 1\n[C] [G]/[Am] [G] [C]/ [C] [G/F] [G] [Am]\nIo, un giorno crescerò\nE nel cielo della vita volerò\nMa un bimbo che ne sa\nSempre azzurra non può essere l'età\n\n[F] [Dm]-[G]-[C]/ _[F]/ [G] [C]/ [Am] [Dm]/ [G] [E7]\nPoi, una notte di settembre mi svegliai\nIl vento sulla pelle\nSul mio corpo il chiarore delle stelle\nChissà dov'era casa mia\nE quel bambino che giocava in un cortile\n\n[C] [G] [Am]/ [G] [C]/ [G] [Am]/ [G] [C]\nIo, vagabondo che son io\nVagabondo che non sono altro\nSoldi in tasca non ne ho\nMa lassù mi è rimasto Dio\n\n[C] [G]/[Am] [G] [C]/ [C] [G/F] [G] [Am]\nSì, la strada è ancora là\nUn deserto mi sembrava la città\nMa un bimbo che ne sa\nSempre azzurra non può essere l'età\n\n[F] [Dm] [G] [C]/ [F]/ [G] [C]/ [Am] [Dm]/ [G] [E7]\nUna notte di settembre, me ne andai\nIl fuoco di un camino\nNon è caldo come il sole del mattino\nChissà dov'era casa mia\nE quel bambino che giocava in un cortile\n\n[C] [G] [Am]/ [G] [C]/ [G] [Am]/ [G] [C] (2)\nIo, vagabondo che son io\nVagabondo che non sono altro\nSoldi in tasca non ne ho\nMa lassù mi è rimasto Dio\nVagabondo che son io\nVagabondo che non sono altro\nSoldi in tasca non ne ho\nMa lassù mi è rimasto Dio\n"
+  },
+  {
     "id": "isa-de-candidito",
     "title": "Isa de Candidito",
     "artist": "Tuna de Filosofía y Letras de Málaga",
@@ -2595,6 +3295,22 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Islas Canarias\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"D\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n[D] Ay! Canarias. La tierra de mis [Gm] amores.\n[A] Ramo [A] de flores que [Dm] brotan de [A7] la [A7] [Dm] mar.\n[Dm] Vergel [Gm] de [A7] belleza sin [Dm] par\n[Gm] son nuestras [A#] Islas [A7] Canarias\n[A#] que hacen despierto [A7] soñar\n[Gm] [D] Jardín [A7] ideal siempre [Dm] en flor\n## Verso 1\n.SOLm     DO7      FA\nSon tu mujeres las rosas\n[A7] luz del cielo y [D] del [A7] amor.\nEL [D] CORAZÓN DE LOS [G] GUANCHES [A7] (coros) Y MURMULLO DE LA [D] BRISA.(BIS)\n[Dm] SUSPIRAN TODOS [Gm] AMANTES [A7] (coros) POR EL AMOR DE UNA [D] ISA.(BIS)\n[D] Desde la cumbre [A7] [G] bravía\nhasta el mar que nos abraza. [D] (BIS)\n[Dm] No hay tierra como [Gm] la [A7] mia\nni raza como mi [D] raza.(BIS)\nSiete estrellas [G] brillan en la [A7] mar\nEl agua del hielo y [D] samaran\nqueoda, [G] algares y [A7] alquinque\nAlboranza y Gomera [D] también\n[Dm] AY! MIS SIETE ISLAS [A7] CANARIAS CON EL PICO TEIDE DE [Dm] GUARDIÁN.\n[A7]\nSON SIETE HERMOSOS CORAZONES [Dm] QUE PALPITAN AL MISMO COMPÁS.\nSOLm      LA7         REdis\nMis siete Islas Canarias.\n"
   },
   {
+    "id": "j-t-emmene-au-vent",
+    "title": "J't'emmène au vent",
+    "artist": "Louise Attaque",
+    "key": "Em",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "rock",
+      "folk",
+      "90s"
+    ],
+    "file": "canciones/j-t-emmene-au-vent.md",
+    "content": "---\ntitle: \"J't'emmène au vent\"\nartist: \"Louise Attaque\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"rock\", \"folk\", \"90s\"]\n---\n\n## Verso 1\n[Em]         [G]          [Em]                          [G]\nAllez viens, j't'emmène au vent, je t'emmène au dessus des gens\n[Am]                   [Em]                                 [D]                    [F]\nEt je voudrais que tu te rappelles, notre amour est éternel et pas artificiel\n\n[Em]         [G]\nJe voudrais que tu te ramènes devant\n[Em]                      [G]\nQue tu sois là de temps en temps\n[Am]                   [Em]\nEt je voudrais que tu te rappelles\n[D]                    [F]\nNotre amour est éternel et pas artificiel\n\n[Em]             [G]                   [Em]                          [G]\nJe voudrais que tu m'appelles plus souvent, que tu prennes parfois les devants\n[Am]                   [Em]                                 [D]                    [F]\nEt je voudrais que tu te rappelles, notre amour est éternel et pas artificiel\n[Em]         [G]                 [Em]                                           [G]\nJe voudrais que tu sois celle que j'entends, allez viens j't'emmène au dessus des gens\n[Am]                   [Em]                                 [D]                    [F]\nEt je voudrais que tu te rappelles, notre amour est éternel et pas artificiel\n\n[Em]         [G]\nJe voudrais que tu te ramènes devant\n[Em]                      [G]\nQue tu sois là de temps en temps\n[Am]                   [Em]\nEt je voudrais que tu te rappelles\n[D]                    [F]\nNotre amour est éternel et pas artificiel            (6)\n"
+  },
+  {
     "id": "jamas",
     "title": "Jamás",
     "artist": "Tuna de Filosofía y Letras de Málaga",
@@ -2622,6 +3338,69 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/jardin-de-rosas.md",
     "content": "---\ntitle: \"Jardín de rosas\"\nartist: \"Duncan Dhu\"\nkey: \"G\"\ncapo: 0\ntempo: 100\ntags: [\"pop rock\", \"español\", \"80s\"]\n---\n\n## Intro\n[G] [Am] [D] [G]\n\n[G] Dime tu nombre,\nY te haré [Am] reina en un jardín de [D] rosas\nTus ojos [G] miran hacia el lugar\nDonde se oculta el [D] día\n\n[G] Has podido ver donde morirán\nLos oscuros [Am] sueños\nQue cada día vienen y [D] van,\nSoy el dueño del [G] viento y el mar.\nAl pasar el tiempo desperta[Am]rás\nY descubrirás,\nCientos de rosas a tu alrede[D]dor,\nHoy la luna y ma[G]ñana el sol\n\nY [Am] tú, sin saber aún quién [Dm] eres\n[Am] Desde el país donde mueren las [D7] flores\n[G] Dime que aún creerás en mí.\n\n[G] Dime tu nombre,\nY te haré [Am] reina en un jardín de [D] rosas\nTus ojos [G] miran hacia el lugar\nDonde se oculta el [D] día\n[G] I beg your pardon,\nI never [Am] promised you a rose [D] garden\nAlong [G] with the sunshine\nThere's gotta be a little [D] rain sometime\n[G] Dime tu nombre,\nY te haré [Am] reina en un jardín de [D] rosas\nTus ojos [G] miran hacia el lugar\nDonde se oculta el [G] día\n"
+  },
+  {
+    "id": "je-l-aime-a-mourir",
+    "title": "Je l'aime à mourir",
+    "artist": "Francis Cabrel",
+    "key": "C",
+    "capo": 5,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "balada",
+      "canción de autor",
+      "70s"
+    ],
+    "file": "canciones/je-l-aime-a-mourir.md",
+    "content": "---\ntitle: \"Je l'aime à mourir\"\nartist: \"Francis Cabrel\"\nkey: \"C\"\ncapo: 5\ntempo: 100\ntags: [\"francés\", \"balada\", \"canción de autor\", \"70s\"]\n---\n\n## Verso 1\n[C]/ [C/B]-[Am]/  [Dm]/ [F] [G]/ [C] [Em7/B] [Am]    -[Am7] (2)\nMoi je n'étais rien et voilà qu'aujourd'hui,\nJe suis le gardien du sommeil de ses nuits, je l'aime à mourir\nVous pouvez détruire tout ce qui vous plaira\nElle n'a qu'à ouvrir l'espace de ses bras\nPour tout reconstruire, pour tout reconstruire, je l'aime à mourir\nElle a gommé les chiffres des horloges du quartier\nElle a fait de ma vie des cocottes en papier, des éclats de rire\nElle a bâti des ponts entre nous et le ciel\nEt nous les traversons à chaque fois qu'elle\nNe veut pas dormir, ne veut pas dormir, je l'aime à mourir\n\n[E] [Am]-[Am7] [G] [C]/ [E] [Am7] [A#] [C]\nElle a dû faire toutes les guerres pour être si forte aujourd'hui,\nElle a dû faire toutes les guerres de la vie et l'amour aussi.\n\n[C] [C/B] [Am] [Dm] [F] [G] [C] [Em7/B] [Am] [Am7]\nElle vit de son mieux ses rêves d'opaline\nElle danse au milieu des forêts qu'elle dessine. Je l'aime à mourir\nElle porte des rubans qu'elle laisse s'envoler\nElle me chante souvent que j'ai tort d'essayer\nDe les retenir. De les retenir. Je l'aime à mourir\nPour monter dans sa grotte cachée sous les toits\nJe dois clouer des notes à mes sabots de bois. Je l'aime à mourir\nJe dois juste m'asseoir, je ne dois pas parler,\nJe ne dois rien vouloir, je dois juste essayer\nDe lui appartenir. De lui appartenir. Je l'aime à mourir.\n\n[E] [Am]-[Am7] [G] [C] [E] [Am7] [A#] [C]\nElle a dû faire toutes les guerres pour être si forte aujourd'hui,\nElle a dû faire toutes les guerres de la vie et l'amour aussi.\n\n[C] [C/B] [Am] [Dm] [F] [G] [C] [Em7/B] [Am] [Am7] [C]\nMoi je n'étais rien et voilà qu'aujourd'hui,\nJe suis le gardien du sommeil de ses nuits. Je l'aime à mourir\nVous pouvez détruire tout ce qui vous plaira\nElle n'a qu'à ouvrir l'espace de ses bras\nPour tout reconstruire. Pour tout reconstruire. Je l'aime à mourir\n"
+  },
+  {
+    "id": "je-m-voyais-deja",
+    "title": "Je m'voyais déjà",
+    "artist": "Charles Aznavour",
+    "key": "Am",
+    "capo": 7,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "chanson",
+      "clásico",
+      "60s"
+    ],
+    "file": "canciones/je-m-voyais-deja.md",
+    "content": "---\ntitle: \"Je m'voyais déjà\"\nartist: \"Charles Aznavour\"\nkey: \"Am\"\ncapo: 7\ntempo: 100\ntags: [\"francés\", \"chanson\", \"clásico\", \"60s\"]\n---\n\n## Verso 1\n[Am] [E7] (2) [Am] [A7] [Dm] [Am] [B] [E]\nÀ18 ans j'ai quitté ma province, bien décidé à empoigner la vie\nLe cœur léger et le bagage mince, j'étais certain de conquérir Paris\nChez le tailleur le plus chic j'ai fait faire, ce complet bleu qu'était du dernier cri\nLes photos, les chansons et les orchestrations ont eu raison de mes économies\n\n[E7] [A6]* (2) [F] [Bm]_[E7] (2) -[A]\nJe m'voyais déjà en haut de l'affiche en dix fois plus gros que n'importe qui mon nom s'étalait\nJe m'voyais déjà adulé et riche signant mes photos aux admirateurs qui se bousculaient\nJ'étais le plus grand des grands fantaisistes\nFaisant un succès si fort que les gens m'acclamaient debout\nJe m'voyais déjà cherchant dans ma liste celle qui le soir pourrait par faveur se pendre à mon cou\n\n[C] [F#m](2) [B7] [E] (2)\nMes traits ont vieilli, bien sûr, sous mon maquillage\nMais la voix est là, le geste est précis et j'ai du ressort\nMon cœur s'est aigri un peu, en prenant de l'âge\nMais j'ai des idées, j'connais mon métier et j'y crois encore\n> A6 002222/ 2424\n[E7] [A6] (2) [F] [Bm]_[E7] -[A]\nRien que sous mes pieds de sentir la scène, de voir devant moi un public assis, j'ai le cœur battant\nOn m'a pas aidé, je n'ai pas eu de veine mais au fond de moi\nJe suis sûr au moins que j'ai du talent\n\n[Am] [E7] (2) [Am] [A7] [Dm] [Am] [B7] [E]\nMon complet bleu, y a trente ans que j'le porte et mes chansons ne font rire que moi\nJ'cours le cachet, je fais du porte à porte, pour subsister je fais n'importe quoi\nJe n'ai connu que des succès faciles, des trains de nuit et des filles à soldats\nLes minables cachets, les valises à porter, les petits meublés et les maigres repas\n\n[E7] [A6] (2) [F] [Bm]_[E7] (2) -[A]\nJe m'voyais déjà en photographie au bras d'une star l'hiver dans la neige, l'été au soleil\nJe m'voyais déjà racontant ma vie, l'air désabusé à des débutants friands de conseils\nJ'ouvrais calmement les soirs de première\nMille télégrammes de ce Tout-Paris qui nous fait si peur\nEt mourant de trac devant ce parterre entré sur la scène sous les ovations et les projecteurs\n\n[C] [F#m](2) [B7] [E] (2)// [E7] [A6] (2) [F] [Bm]_[E7]-[A]\nJ'ai tout essayé pourtant pour sortir du nombre\nJ'ai chanté l'amour, j'ai fait du comique et de la fantaisie\nSi tout a raté pour moi, si je suis dans l’ombre,\nCe n'est pas ma faute, mais celle du public qui n'a rien compris\nOn ne m'a jamais accordé ma chance, d'autres ont réussi avec peu de voix et beaucoup d'argent\nMoi j'étais trop pur ou trop en avance, mais un jour viendra je leur montrerai que j'ai du talent\n"
+  },
+  {
+    "id": "je-veux",
+    "title": "Je veux",
+    "artist": "Zaz",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "pop",
+      "jazz",
+      "2010s"
+    ],
+    "file": "canciones/je-veux.md",
+    "content": "---\ntitle: \"Je veux\"\nartist: \"Zaz\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"pop\", \"jazz\", \"2010s\"]\n---\n\n## Verso 1\nIntro: [Am] [F]-[G]-[Am]/ [F]-[G]-\n\n[Am] [G] [F] [C] [E7](2)\nDonnez-moi une suite au Ritz, je n'en veux pas!\nDes bijoux de chez Chanel, je n'en veux pas!\nDonnez-moi une limousine, j'en ferais quoi, Papalapapapala\nOffrez-moi du personnel, j'en ferais quoi?\nUn manoir à Neufchâtel, ce n'est pas pour moi\nOffrez-moi la Tour Eiffel, j'en ferais quoi, Papalapapapala\n\n[F]-[G]\n\n[Am] [G] [F] [G] [E7](2)\nJe veux d'l'amour, d'la joie, de la bonne humeur\nCe n'est pas votre argent qui fera mon bonheur\nMoi, je veux crever la main sur le cœur, Papalapapapala\nAllons ensemble, découvrir ma liberté\nOubliez donc, tous vos clichés, bienvenue dans ma réalité.\n\n[Am] [G] [F] [C] [E7](2)\nJ'en ai marre de vos bonnes manières, c'est trop pour moi!\nMoi je mange avec les mains et j'suis comme ça!\nJe parle fort et je suis franche, excusez-moi!\nFinie l'hypocrisie moi, je me casse de là!\nJ'en ai marre des langues de bois, regardez-moi,\nToute manière j'vous en veux pas et j'suis comme ça\nJ'suis comme ça papalapapapala\n\n[Am] [G] [F] [G] [E7](2)\nJe veux d'l'amour, d'la joie, de la bonne humeur\nCe n'est pas votre argent qui fera mon bonheur\nMoi, je veux crever la main sur le cœur, Papalapapapala\nAllons ensemble, découvrir ma liberté\nOubliez donc, tous vos clichés, bienvenue dans ma réalité.\n"
+  },
+  {
+    "id": "je-vole",
+    "title": "Je vole",
+    "artist": "Michel Sardou / Louane",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "chanson",
+      "balada"
+    ],
+    "file": "canciones/je-vole.md",
+    "content": "---\ntitle: \"Je vole\"\nartist: \"Michel Sardou / Louane\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"chanson\", \"balada\"]\n---\n\n## Verso 1\n[G7] [C] (2) [G7] [F] [C] [G] (BIS)\nMes chers parents, je pars, je vous aime mais je pars\nVous n'aurez plus d'enfant, ce soir\nJe m'enfuis pas, je vole, comprenez bien, je vole\nSans fumée, sans alcohol, je vole, je vole\n\n[C] [G] (2) [F] [C] [G]/ [C] [G] (2) [F] [C]\nElle m'observait hier, soucieuse, troublée, ma mère\nComme si elle le sentait, en fait elle se doutait, entendait.\nJ'ai dit que j'étais bien, tout à fait l'air serein\nElle a fait comme de rien, et mon père démuni, a souri\n[G] [C] (2) [F] [C] [G7]\nNe pas se retourner, s'éloigner un peu plus\nIl y a gare une autre gare et enfin l'Atlantique\n\n[G7] [C] (2) [G7] [F] [C] [G] (BIS) [C]\nMes chers parents, je pars, je vous aime mais je pars\nVous n'aurez plus d'enfant, ce soir\nJe m'enfuis pas je vole, comprenez bien, je vole\nSans fumée, sans alcohol, je vole, je vole\n\n[C] [G] (2) [F] [C] [G]/ [C] [G] (2) [F] [C]\nJ'me demande sur ma route, si mes parents se doutent\nQue mes larmes ont coulé\nMes promesses et l'envie d'avancer\nSeulement croire en ma vie, voir ce qui m'est promis\nPourquoi, où et comment, dans ce train qui s'éloigne, chaque instant\n[G] [C] (2) [F] [C] [G7]\nC'est bizarre cette cage qui me bloque la poitrine\nJe peux plus respire, ça m'empêche de chanter\n\n[G7] [C] (2) [G7] [F] [C] [G] (BIS) [C]\nMes chers parents, je pars, je vous aime mais je pars\nVous n'aurez plus d'enfant, ce soir\nJe ne m'enfuis pas je vole, comprenez bien, je vole\nSans fumée, sans alcohol, je vole, je vole\nLa la la la la la (3) Je vole, je vole\n"
   },
   {
     "id": "junto-al-jaguey",
@@ -2653,6 +3432,53 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Júrame\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"Dm\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n## Verso 1\n[Dm] Todos dicen que es mentira que te quiero,\nporque nunca me han oído enamo[Gm]rado;\ny no saben que yo guardo en mi se[A7]creto\neste amor que de rodillas te he ju[Dm]rado.\n\n## Coro\nJúra[D7]me que aunque pase mucho [Gm] tiempo,\nno olvi[C7]darás el momento en que te co[F]nocí.\nMíra[Bb]me, que no hay nada más pro[Gm]fundo\nni más [A7] grande en este mundo que mi amor por [Dm] ti.\n\nBésa[D7]me, con un beso enamo[Gm]rado,\ncomo si [C7] fuera el primero que me diste [F] ayer.\nBésa[Bb]me, y no tengas nunca [Gm] miedo,\nque te [A7] juro que por siempre te he de que[Dm]rer.\n"
   },
   {
+    "id": "kalinka",
+    "title": "Kalinka (Калинка)",
+    "artist": "Popular",
+    "key": "E",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "ruso",
+      "popular",
+      "tradicional",
+      "folk"
+    ],
+    "file": "canciones/kalinka.md",
+    "content": "---\ntitle: \"Kalinka (Калинка)\"\nartist: \"Popular\"\nkey: \"E\"\ncapo: 0\ntempo: 100\ntags: [\"ruso\", \"popular\", \"tradicional\", \"folk\"]\n---\n\n## Verso 1\n[E] [Am] (2)\nКалинка, калинка, калинка мо я,\nВ саду́ я́года-малинка, малинка мо я (2)\n\n[Am]-[G]- [C]  [G7] [C](2)/ [F] [G] [E]\nпод сосно́ю, под зелёною\nСпать положи́те вы меня́.\n"
+  },
+  {
+    "id": "katyusha",
+    "title": "Katyusha (Катюша)",
+    "artist": "Popular",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "ruso",
+      "popular",
+      "tradicional",
+      "folk"
+    ],
+    "file": "canciones/katyusha.md",
+    "content": "---\ntitle: \"Katyusha (Катюша)\"\nartist: \"Popular\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"ruso\", \"popular\", \"tradicional\", \"folk\"]\n---\n\n## Verso 1\n[Am]                                   [E7]\nРасцветали яблони и груши,\n[Am]\nПоплыли туманы над рекой.\n[A7]     [Dm]                [Am]\nВыходила на берег Катюша,\n[Dm]    [Am]     [E7]                   [Am]\nНа высокий берег на крутой\n\nВыходила, песню заводила\nПро степного, сизого орла,\nПро того, которого любила,\nПро того, чьи письма берегла (2)\n\nОй ты, песня, песенка девичья,\nТы лети за ясным солнцем вслед.\nИ бойцу на дальнем пограничье\nОт Катюши передай привет (2)\n\nПусть он вспомнит\nдевушку простую,\nПусть услышит, как она поет,\nПусть он землю бережет родную,\nА любовь Катюша сбережет (2)\n"
+  },
+  {
+    "id": "keren-shemesh",
+    "title": "Keren Shemesh (קרן שמש)",
+    "artist": "Benaia Barabi",
+    "key": "G",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "hebreo",
+      "pop",
+      "balada"
+    ],
+    "file": "canciones/keren-shemesh.md",
+    "content": "---\ntitle: \"Keren Shemesh (קרן שמש)\"\nartist: \"Benaia Barabi\"\nkey: \"G\"\ncapo: 0\ntempo: 100\ntags: [\"hebreo\", \"pop\", \"balada\"]\n---\n\n## Transliteración\n[G]             [Bm]\nAl telchi, Keren shemesh\n[Em]            [Bm]\nLo nigmar lanu hayom\n[C]        [G]\nLama at, mistateret\n[Am]          [D]\nAnanim bekol makom\n[G]            [Bm]\nAl Tivki, Kmo HaGeshem\n[Em]            [Bm]\nLo Chaval al HaDmaot\n[C]           [G]\nYad Chama, Mevakeshet\n[Am]              [D]\nLehabek otach shaot\n\n[G]\nAsim shirim sheat ohevet\n[Em]                    [Bm]\nEten lach yom leheraga\n[C]                        [G]\nAni nignav ksheat tzocheket\n[Am]\nKacha Elai\n\n[D]                    [G]\nTagidi ma at mevakeshet\n[Em]                        [Bm]\nShelo yiehe li shum terutz\n[C]                       [G]\nKshein milim at mitrageshet\n[Am]  [D]\nKacha Elai\n\n[G]        [Bm]\nTechaichi, Ze yafe lach\n[Em]          [Bm]\nZe ose li et hayom\n[C]        [G]\nIm Pitom, At nirdmet\n[Am]          [D]\nTechaichi gam bachalom\n\n[G]         [Bm]\nMatosim bashamaim\n[Em]           [Bm]\nAnashim al Rakavot\n[C]          [G]\nAl Tivki, Keren shemesh\n[Am]                 [D]\nZe hazman shelach lichiot\n\n[G]\nAsim shirim sheat ohevet\n[Em]                    [Bm]\nEten lach yom leheraga\n[C]                        [G]\nAni nignav ksheat tzocheket\n[Am]\nKacha Elai\n\n[C] [Bm] [Em] [G]/ [D] [Am] [G]\n\n[G]           [Bm]\nAl tivki, Keren shemesh\n[Em]       [Bm]\nKchi lach bait acharon\n[C]      [G]\neich at tamid omeret\n[Am]             [D]\nNipagesh im or rishon\n\n[G]\nAsim shirim sheat ohevet\n[Em]                    [Bm]\nEten lach yom leheraga\n[C]                        [G]\nAni nignav ksheat tzocheket\n[Am]\nKacha Elai\n\n## Original\nמטוסים בשמיים\nאנשים על רכבות\nאל תבכי, קרן שמש\nזה הזמן שלך לחיות\n\nאשים שירים שאת אוהבת\nאתן לך יום להירגע\nאני נגנב כשאת צוחקת\nככה אליי\n?תגידי, מה את מבקשת\n?שלא יהיה לי שום תירוץ\nכשאין מילים את מתרגשת\nככה אליי\n\nאל תבכי, קרן שמש\nקחי לך בית אחרון\n?איך תמיד את אומרת\n\"ניפגש עם אור ראשון\"\n\nאשים שירים שאת אוהבת\nאתן לך יום להירגע\nאני נגנב כשאת צוחקת\nככה אליי\n?תגידי, מה את מבקשת\n?שלא יהיה לי שום תירוץ\nכשאין מילים את מתרגשת\nככה אליי\n\nאל תלכי, קרן שמש\nלא נגמר לנו היום\n?למה את, מסתתרת\nעננים בכל מקום\n\nאל תבכי, כמו הגשם\n?לא חבל על הדמעות\nיד חמה, מבקשת\nלחבק אותך שעות\n\nאשים שירים שאת אוהבת\nאתן לך יום להירגע\nאני נגנב כשאת צוחקת\nככה אליי\n?תגידי, מה את מבקשת\n?שלא יהיה לי שום תירוץ\nכשאין מילים את מתרגשת\nככה אליי\n\nתחייכי, זה יפה לך\nזה עושה לי את היום\nאם פתאום את נרדמת\nתחייכי גם בחלו\nם\n"
+  },
+  {
     "id": "knockin-on-heavens-door",
     "title": "Knockin' on Heaven's Door",
     "artist": "Bob Dylan",
@@ -2669,6 +3495,68 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/knockin-on-heavens-door.md",
     "content": "---\ntitle: \"Knockin' on Heaven's Door\"\nartist: \"Bob Dylan\"\nkey: \"G\"\ncapo: 0\ntempo: 70\ntags: [\"rock\", \"folk\", \"70s\", \"classic\", \"fácil\", \"himno\"]\n---\n\n// La progresión de 4 acordes más famosa del mundo: G - D - Am / G - D - C\n\n## Intro\n[G] [D] [Am]\n[G] [D] [C]\n\n## Verso 1\n[G] Mama, take this [D] badge off of [Am] me\n[G] I can't [D] use it any[C]more\n[G] It's gettin' [D] dark, too dark to [Am] see\n[G] I feel I'm [D] knockin' on heaven's [C] door\n\n## Coro\n[G] Knock, knock, [D] knockin' on heaven's [Am] door\n[G] Knock, knock, [D] knockin' on heaven's [C] door\n[G] Knock, knock, [D] knockin' on heaven's [Am] door\n[G] Knock, knock, [D] knockin' on heaven's [C] door\n\n## Verso 2\n[G] Mama, put my [D] guns in the [Am] ground\n[G] I can't [D] shoot them any[C]more\n[G] That long black [D] cloud is comin' [Am] down\n[G] I feel I'm [D] knockin' on heaven's [C] door\n\n## Coro\n[G] Knock, knock, [D] knockin' on heaven's [Am] door\n[G] Knock, knock, [D] knockin' on heaven's [C] door\n[G] Knock, knock, [D] knockin' on heaven's [Am] door\n[G] Knock, knock, [D] knockin' on heaven's [C] door... [G]\n"
+  },
+  {
+    "id": "l-altra-dimensione",
+    "title": "L'altra dimensione",
+    "artist": "Måneskin",
+    "key": "Em",
+    "capo": 1,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "rock",
+      "2010s"
+    ],
+    "file": "canciones/l-altra-dimensione.md",
+    "content": "---\ntitle: \"L'altra dimensione\"\nartist: \"Måneskin\"\nkey: \"Em\"\ncapo: 1\ntempo: 100\ntags: [\"italiano\", \"rock\", \"2010s\"]\n---\n\n## Verso 1\n[Em] [Am7] [B7] [Em](3) [Em] [Am7] [B7]\nE adesso giuro faccio le valigie.         Arpegio\nE scappo via in un'altra dimensione\nSon stanco delle vostre facce grigie\nVoglio un mondo rosa pieno di colore.\nVoi comprate amore con le carte Visa\nCon l  facce intrise, sì ma di sudore\nE adesso giuro faccio le valigie\nE scappo via dalla dolce\n\n[Em]                  [C]               [B7]\nMarlena (2) sì portami a ballare stasera (3)\n[Em]                             [C]               [B7]\nMarlena, Marlena, sì portami a bailar\n\n[Em] [Am7] [B7] [Em](3) [Em] [Am7] [B7]\nAmico mio devi essere felice\nPerché il nuovo mondo sta per arrivare\nE non c'è taglio, non c'è cicatrice\nChe questa passione non possa curare\nTi elevi dalla polvere come fenice\nSon risorto ed ho imparato anche a volare\nSoltanto perché ho fatto le valigie\nEd ho baciato la dolce\n\n[Em]                  [C]               [B7]\nMarlena (2) sì portami a ballare stasera (3)\nMarlena, Marlena, sì portami a bailar\n\n[Em]_[C] [B7]\nIl ballo della vita (4)                Il ballo di\n\n[Em]                  [C]               [B7]\nMarlena (2) sì vienimi a parlare ti prego\nMarlena (2) io ti starò a ascoltare, ti prego\nMarlena (2) insegnami a lottare, ti prego\nMarlena, Marlena, sì portami a bailar\n\n[Em]_[C] [B7]\nIl ballo della vita (4)\n"
+  },
+  {
+    "id": "l-estaca",
+    "title": "L'estaca",
+    "artist": "Lluís Llach",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "catalán",
+      "canción de autor",
+      "himno"
+    ],
+    "file": "canciones/l-estaca.md",
+    "content": "---\ntitle: \"L'estaca\"\nartist: \"Lluís Llach\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"catalán\", \"canción de autor\", \"himno\"]\n---\n\n## Verso 1\n[Am] [E] (2) [Dm] [E] [Am] [F] [E] [Am] (2)\nL'avi Siset em parlava\nDe bon matí al portal\nMentre el sol esperàvem\nI els carros vèiem passar\nSiset, que no veus l'estaca\nOn estem tots lligats?\nSi no podem desfer-nos-en\nMai no podrem caminar!\n\n[Am] [E] [E7] [Am] [E] [E7] [Am] [Dm] [Am] [E] [E7] [Am] (2)\nSi estirem tots, ella caurà\nI molt de temps no pot durar\nSegur que tomba, tomba, tomba\nBen corcada deu ser ja\nSi tu l'estires fort per aquí\nI jo l'estiro fort per ‘llà\nSegur que tomba, tomba, tomba\nI ens podrem alliberar\n\n[Am] [E] (2) [Dm] [E] [Am] [F] [E] [Am]\nPerò Siset, fa molt temps ja\nLes mans se'm van escorxant\nI quan la força se me'n va\nElla és més ampla i més gran\nBen cert sé que està podrida\nPerò és que, Siset, pesa tant\nQue a cops la força m'oblida\nTorna'm a dir el teu cant\n\nSi estirem tots, ella caurà …\n\nL'avi Siset ja no diu res\nMal vent que se l'emporta\nEll qui sap, cap a quin indret\nI jo a sota el portal\nI mentre passen els nous vailets\nEstiro el coll per cantar\nEl darrer cant d'en Siset\nEl cant que em va ensenyar\nSi estirem tots ella caurà\n"
+  },
+  {
+    "id": "l-italiano",
+    "title": "L'italiano",
+    "artist": "Toto Cutugno",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "pop",
+      "clásico",
+      "80s"
+    ],
+    "file": "canciones/l-italiano.md",
+    "content": "---\ntitle: \"L'italiano\"\nartist: \"Toto Cutugno\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"pop\", \"clásico\", \"80s\"]\n---\n\n## Verso 1\n[Am] [Dm] [Am] [E7] [Am]\nLasciatemi cantare, con la chitarra in mano.\nLasciatemi cantare, sono un italiano.\n\n[Am] [E] [Am] (2)\nBuongiorno Italia, gli spaghetti al dente\nE un partigiano come presidente\nCon l’autoradio sempre nella mano destra\nUn canarino sopra la finestra\nBuongiorno Italia con i tuoi artisti\nCon troppa America sui manifesti\nCon le canzoni, con amore, con il cuore\nCon più donne e sempre meno suore\n\n[C] [Em] [Am] [E] [Am]/ -[Dm] [Am] [E7] [Am](2)\nBuongiorno Italia, buongiorno Maria\nCon gli occhi pieni di malinconia\nBuon giorno dio, lo sai che ci sono anch’io\nLasciatemi cantare con la chitarra in mano\nLasciatemi cantare una canzone piano, piano\nLasciatemi cantare, perché ne sono fiero,\nSono un italiano, un italiano vero\n\nBuongiorno Italia che non si spaventa\nCon la crema da barba alla menta\nCon un vestito gessato sul blu\nE la moviola la domenica in t.v.\nbuon giorno italia col caffè ristretto\nLe calze nuove nel primo cassetto\nCon la bandiera in tintoria\nE una seicento giù in carrozzeria\n\n[C] [Em] [Am] [E] [Am]/ -[Dm] [Am] [E7] [Am](2)\nBuongiorno Italia, buongiorno Maria\nCon gli occhi pieni di malinconia\nBuon giorno dio, lo sai che ci sono anch’io\nLasciatemi cantare con la chitarra in mano\nLasciatemi cantare una canzone piano, piano\nLasciatemi cantare, perché ne sono fiero,\nSono un italiano, un italiano vero\nTananananananà….\n"
+  },
+  {
+    "id": "l-oroscopo",
+    "title": "L'oroscopo",
+    "artist": "Calcutta & Takagi & Ketra",
+    "key": "Bm",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "indie",
+      "pop",
+      "2010s"
+    ],
+    "file": "canciones/l-oroscopo.md",
+    "content": "---\ntitle: \"L'oroscopo\"\nartist: \"Calcutta & Takagi & Ketra\"\nkey: \"Bm\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"indie\", \"pop\", \"2010s\"]\n---\n\n## Verso 1\n[Bm] [Em] (2)\n[Bm]                    [A]               [G]\nSono uscito stasera, ma non ho letto l'oroscopo\n[Bm]               [A]                   [G]\nNon è Rio de Janeiro, ma c'è un clima fantastico.\n[Bm]            [A]                    [G]\nIo ti giuro stasera che ti cerco nel traffico\n[Bm]                   [A]             [G]\nSotto le unghie, nei bar, fino al mare del Baltico\n\n[Bm]                 [F#m]                      [Em]\nPerché, non mi ricordi nessuna guagliona\n[Bm]                   [F#m]                 [Em]\nUna cassa che suona, una casa che brucia, tutta la notte, tutta la notte\n[Bm]             [F#m]                           [Em]\nMa io mi ricordo una scritta sul muro,\n[Bm]                    [F#m]                 [G]\nUn rullo, un tamburo, una Danza Kuduro, tutta la notte, tutta la notte\n\n[F#m]                    [Em]                                [F#m]                       [Em]\nTu, sei venuta a cercarmi, come un lago mi guardi e ti specchi, non mi capirai mai   piano\n[D]                [F#m]                               [Em]\nSi muovono i gatti fra secchioni e vetri rotti\n[D]                  [F#m]              [Em]\nE la gente prende i mezzi fra i batteri e fra i ritardi\n[D]             [F#m]               [Em]\nProvi a prendermi la mano, ma non sono lì vicino\n[D]                [F#m]                [Em]\nPuoi specchiarti nel mio lago mentre osservi il mio respiro\n\n[Bm] [F#m] [Em]__/ [Bm] [F#m] [G] (2)\nMa tu, non mi ricordi nessuna guagliona\nUna cassa che suona, una casa che brucia, tutta la notte, tutta la notte\nMa io mi ricordo una scritta sul muro,\nUn rullo, un tamburo, una Danza Kuduro, tutta la notte, tutta la notte\n\n[Bm]                         [A]                            [G]           [Bm] [A]      [G]\nHai qualcosa di brutto alle spalle lasciato in un film, certamente, fai così\nHai qualcosa di brutto alle spalle lasciato in un film (2)\n\nMa non mi ricordi nessuna guagliona…\n"
   },
   {
     "id": "la-bachata",
@@ -2733,6 +3621,22 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"La bien pagá\"\nartist: \"Miguel de Molina\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"copla\", \"clásico\", \"español\"]\n---\n## Intro\n[Am] [E7] [Am] / [Am] [Dm] [E7] [Am] / [E7] [Am]\n\n[Am] Na' te debo, na' te pido,\n[E7] Me voy de tu vera, [Am] olvídame ya\nQue he pagao con [Dm] oro tus carnes morenas,\n[E7] No maldigas paya, que estamos [Am] en paz\n[Am] No te quiero, no me quieras,\n[E7] Si to' me lo diste, yo [Am] na' te pedí\nNo me eches en [Dm] cara que to' lo perdiste,\n[E7] También a tu vera yo [Am] to' lo perdí\n\n[Am] [E7] [Am] / [Dm] [Am] [E7] [Am]\n[Am] Bien paga, si tú eres la bien pagá\n[E7] Porque tus besos compré,\n[Am] Y a mí te supiste dar\n[Dm] Por un puñado de parné,\n[Am] Bien pagá, bien pagá,\n[E7] Bien pagá fuiste [Am] mujer\n\n[Am] No te engaño, quiero a otra,\n[E7] No creas por eso que te [Am] traicioné.\nNo cayó en mis [Dm] brazos,\nMe dio solo un [Am] beso,\n[E7] El único beso que yo no [Am] pagué.\n[Am] Na te pío, na me llevo,\n[E7] Entre estas paredes dejo [Am] sepultá\n[Dm] Penas y alegrías que te he dao y me diste\n[E7] Y esas joyas que ahora pa' otro [Am] lucirás.\n\n[Am] Bien paga, si tú eres la bien pagá\n[E7] Porque tus besos compré,\n[Am] Y a mí te supiste dar\n[Dm] Por un puñado de parné,\n[Am] Bien pagá, bien pagá,\n[E7] Bien pagá fuiste [Am] mujer.\n\n,\nPorque te quiero mi\n\nvía\n\n,\nComo nadie te ha\n\nquerío\n\n¡Ay Rocío, ay mi Rocío!\n"
   },
   {
+    "id": "la-boheme",
+    "title": "La Bohème",
+    "artist": "Charles Aznavour",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "chanson",
+      "clásico",
+      "60s"
+    ],
+    "file": "canciones/la-boheme.md",
+    "content": "---\ntitle: \"La Bohème\"\nartist: \"Charles Aznavour\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"chanson\", \"clásico\", \"60s\"]\n---\n\n## Verso 1\n[Am] [Em] (3) [Am] [B7] [Em]\nJe vous parle d'un temps que les moins de vingt ans ne peuvent pas connaître\nMontmartre en ce temps-là accrochait ses lilas jusque sous nos fenêtres\nEt si l'humble garni qui nous servait de nid, ne payait pas de mine\nC'est là qu'on s'est connu, moi qui criais famine et toi qui posais nue\n\n[Am] [Em] [Am] [B7] [Em] (2)\nLa bohème, la bohème, ça voulait dire, on est heureux\nLa bohème, la bohème, nous ne mangions qu'un jour sur deux\n\nDans les cafés voisins nous étions quelques-uns qui attendions la gloire\nEt bien que miséreux, avec le ventre creux, nous ne cessions d'y croire\nEt quand quelque bistro contre un bon repas chaud nous prenait une toile.\nNous récitions des vers, groupés autour du poêle en oubliant l'hiver\n\nLa bohème, la bohème, ça voulait dire tu es jolie\nLa bohème, la bohème et nous avions tous du génie\n\nSouvent il m'arrivait, devant mon chevalet de passer des nuits blanches\nRetouchant le dessin de la ligne d'un sein du galbe d'une hanche\nEt ce n'est qu'au matin, qu'on s'asseyait enfin devant un café-crème\nÉpuisés mais ravis, fallait-il que l'on s'aime et qu'on aime la vie\n\nLa bohème, la bohème, ça voulait dire, on a vingt ans\nLa bohème, la bohème et nous vivions de l'air du temps\n\nQuand au hasard des jours, je m'en vais faire un tour à mon ancienne adresse\nJe ne reconnais plus, ni les murs, ni les rues qui ont vu ma jeunesse\nEn haut d'un escalier, je cherche l'atelier, dont plus rien ne subsiste\nDans son nouveau décor Montmartre semble triste et les lilas sont morts\n\nLa bohème, la bohème, on était jeunes, on était fous\nLa bohème, la bohème, ça ne veut plus rien dire du tout\n\n[Dm] [Am] (3) [Dm] [E7] [Am]\n"
+  },
+  {
     "id": "la-bombona-de-butano",
     "title": "La bombona de butano",
     "artist": "Popular",
@@ -2760,6 +3664,22 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/la-calesera.md",
     "content": "---\ntitle: \"La calesera\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"E\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n> [!NOTE]\n> En el cancionero original de la Tuna de Filosofía y Letras de Málaga este tema venía recogido únicamente con la letra (sin cifrado de acordes).\n\n## Verso 1\nDi mujer, si te debo esperar pero yo, ya me muero por ti\n¡ay paloma gentil que me vas a matar  y te vas a quedar tu desprecio sin mi!\nDi mujer, si te debo esperar pero yo, ya me muero por ti\n¡ay paloma gentil que me vas a matar  y te vas a quedar tu desprecio sin mi!\nDetrás de las guitarras, se esconden los anhelos\nque brillan como rayos cuando están en los ojos de un hombre sincero\nTú; no quieres querer al chispero que dice embustero palabras de amor,\nni te gustan los hombres de plante  que s'echan p'alante fingiendo valor.\nTu desprecio tampoco me gusta y a veces me asusta como un espadín\ntu sonrisa tampoco la quiero, porque entre tus labios se tiene mal fin.\nInterludio musical.\nTú; no quieres querer al chispero que dice embustero palabras de amor,\nni te gustan los hombres de plante  que s'echan p'alante fingiendo valor\n.\nYo te pido mujer mi cariño que mires de frente mi desilusión\ny si puedes derrames un beso que vuele a lo alto donde mi canción\ny si puedes derrames un beso que vuele a lo alto donde mi canción.\nCALLES SIN RUMBO\n"
+  },
+  {
+    "id": "la-canzone-del-sole",
+    "title": "La canzone del sole",
+    "artist": "Lucio Battisti",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "pop",
+      "clásico",
+      "70s"
+    ],
+    "file": "canciones/la-canzone-del-sole.md",
+    "content": "---\ntitle: \"La canzone del sole\"\nartist: \"Lucio Battisti\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"pop\", \"clásico\", \"70s\"]\n---\n\n> arpegio\n\n## Verso 1\n[C] [G] [F] [G7]              ( [G] [D] [C] [D])\n> Piano\nLe bionde trecce, gli occhi azzurri e poi,\nLe tue calzette rosse. E l’innocenza sulle gote tue,\nDue arance ancor più rosse.\nE la cantina buia dove noi, respiravamo piano\nE le tue corse, l’eco dei tuoi no, oh no.\nMi stai facendo paura.\n\nDove sei stata, cos’hai fatto mai?\nUna donna, donna, dimmi\nCosa vuol dir sono una donna ormai?\n\nMa quante braccia ti hanno stretto,\nTu lo sai, per diventar quel che sei\nChe importa tanto tu non me lo dirai, purtroppo\nMa ti ricordi l’acqua verde e noi?\nLe rocce, bianco il fondo\nDi che colore sono gli occhi tuoi\nSe me lo chiedi non rispondo.\n\nOh mare nero, oh mare nero oh mare ne,\nTu eri chiaro e trasparente come me (bis) Eh…\n\nLe biciclette abbandonate sopra il prato e poi,\nNoi due distesi all’ombra. Un fiore in bocca\nPuò servire sai? Più allegro tutto sembra\nE d’improvviso quel silenzio fra noi,\nE quel tuo sguardo strano, ti cade il fiore dalla bocca\nE poi, oh no ferma, ti prego, la mano.\n\nDove sei stata, cos’hai fatto mai?\nUna donna, donna-donna, dimmi\nCosa vuol dir sono una donna ormai?\n\nIo non conosco quel sorriso sicuro che hai,\nNon so chi sei, non so più chi sei,\nMi fai paura ora mai, purtroppo,\nM ti ricordi le onde grandi e noi?\nGli spruzzi, e le tue risa?\nCos’è rimasto in fondo agli occhi tuoi\nLa fiamma è spenta o è accesa?\n\nOh mare nero, oh mare nero oh mare ne,    1ª no, no\n[D]\nTu eri chiaro e trasparente come mee.. (4)\n> 2ª noo\nIl sole quando sorge, sorge piano, e poi\nLa luce si diffonde e tutto intorno a noi\nLe ombre ed di fantasmi della notte\n[A]//[E] [D]\nSono alberi e cespugli ancora in fiore,\nSono gli occhi di una donna ancora pieni d’amore. Noo\n"
   },
   {
     "id": "la-casa-por-el-tejado",
@@ -2836,6 +3756,21 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"La Dolores\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"A\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\nLA FLOR DE [Am] CALATAYUD.\nY UNA JOTICA [G7] RECORRIO [C] ESPAÑA\n[G7]\n[C] PREGON DE INFAMIA DE UNA MUJER\n## Verso 1\nM\n[Am] MAS EL BUEN NOMBRE DE AQUELLA\nMAÑA\n[Dm] YO TENGO QUE [E] DEFENDER.\nRecitado:\n[Am]\n[E] LA DOLORES DE LA COPLA, ME DIJO\nUN DIA MI PADRE,\n[F]\n[G] FUE [F] ALEGRE [E] PERO FUE BUENA, FUE\nMI MUJER, FUE MI MADRE\nSI VAS A CALATAYUD  (SOLISTA)\nSI VAS A [E7] CALATAYUD\nPREGUNTA POR LA [A] DOLORES\nQUE UNA COPLA LA [E7] MATO\nDE VERGUENZA Y [A] SINSABORES\nLORES\nDI QUE TE LO DIGO YO [E] (SOLISTA)\nEL HIJO DE LA [A] [E] [A] DOLORES.\n[A]-[E]-[A]  (bis)\n[A]\n[E7] CUENTA LA GENTE DE MALA LENGUA\nI [A] QUE POR LA CALLE ME VEN PASAR\n[Am]\n[E7] NO SABES TU MADRE QUIEN ERA\nDOLORES LA DEL [Am] CANTAR\n[G7] YO LA QUERIA, CON AMOR [C] BUENO\n[G7]\nMAS [C] LA CALUMNIA LA DIFAMO.\n[E]                           [Am]\n[Dm] Y NO SUPO, [F] AQUELLA MAÑA, [E] QUE LA\nMALDAD LA MATO\nRECITADO:\n[Am]\n[E] SI VAS A CALATAYUD, PREGUNTA POR\nLA JOAQUINA,\n[F]\n[E] QUE HACE DOS DE LA DOLORES, Y\nADEMAS TE DA PROPINA.\nSI VAS A CALATAYUD...\n"
   },
   {
+    "id": "la-fameja-dei-gobon",
+    "title": "La fameja dei gobòn",
+    "artist": "Popular",
+    "key": "D",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "popular",
+      "tradicional"
+    ],
+    "file": "canciones/la-fameja-dei-gobon.md",
+    "content": "---\ntitle: \"La fameja dei gobòn\"\nartist: \"Popular\"\nkey: \"D\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"popular\", \"tradicional\"]\n---\n\n## Verso 1\n[D] [A7] [D]/ [D] [G] [A7] [D]\nUn gobo ed una goba a l'età di novant'anni\nPer por fine ai loro affanni (2)\nUn gobo ed una goba a l'età di novant'anni\nper por fine ai loro affanni\nSi decisero a sposar.\n\nGobo so pare, goba sa mare,\nGoba la fja de so sorea,\nEra goba anche quea (2)\nGobo so pare, goba so mare,\nGoba la fja de so sorea,\nEra goba anche quea, la fameja dei gobòn\n\nE celebrò le nozze, il canonico Don Piero\nCoa goba fatta a pero (2)\nE celebrò le nozze il canonico Don Piero\nCoa goba fatta a pero, la fameja dei gobòn\n\nEl dì del matrimonio c'eran pure i suonatori\nCo la goba anche lori (2)\nEl dì del matrimonio c'eran pure i suonatori\nCo la goba anche lori, la fameja dei gobòn\n\nPer rallegrar la festa c'eran pure i musicanti,\nCo la goba da giganti (2)\nPer rallegrar la festa c'eran pure i musicanti,\nCo la goba da giganti, la fameja dei gobòn\n\nE dopo nove mesi è nato un bel bambino,\nAnche lui col suo gobino (2)\nE dopo nove mesi è nato un bel bambino,\nAnche lui col suo gobino, la fameja dei gobòn\n"
+  },
+  {
     "id": "la-feria",
     "title": "La feria",
     "artist": "Tuna de Filosofía y Letras de Málaga",
@@ -2881,6 +3816,21 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/la-flor-de-la-canela.md",
     "content": "---\ntitle: \"La flor de la canela\"\nartist: \"Chabuca Granda\"\nkey: \"D\"\ncapo: 0\ntempo: 100\ntags: [\"vals peruano\", \"clásico\", \"latino\", \"tuna\", \"español\"]\n---\n\n## Intro\n[D7] [G] [G7] [C] [E7] [Am]\n\n[E7] Déjame que te cuente, li[Am]meña,\n[A7] ¡Ay!, déjame que te diga la [Dm] gloria\nDel en[G7]sueño que evoca la me[C]moria\nDel [E7] viejo puente, del río y la ala[Am]meda.\n\n[E7] Déjame que te cuente, li[Am]meña,\n[A7] Ahora que aún perdura el re[Dm]cuerdo,\nAhora [G7] que aún se mece en un [C] sueño\nEl [E7] viejo puente, el río y la ala[Am]meda.\n\n[G7] Jazmines en el pelo y [C] rosas en la cara,\nAi[G7]rosa caminaba la [C] Flor de la canela,\nDe[A7]rramaba lisura y a su [Dm] paso dejaba\nA[G7]romas de mixtura que en el [C] pecho llevaba.\n\nDel [G7] puente a la ala[C]meda,\nMenudo pie la [G7] lleva\nPor la vereda que se estre[C]mece\nAl ritmo de su ca[G7]dera,\nRecogía la risa de la [C] brisa del río,\nY al [G7] viento la lanzaba\nDel puente a la ala[C]meda.\n\n[E7] Déjame que te cuente, li[Am]meña,\n[A7] ¡Ay! Deja que te diga, mo[Dm]rena, mi pensamiento,\nA [G7] ver si así despiertas del [C] sueño,\nDel [E7] sueño que entretiene, morena, tu senti[Am]miento.\n\nAspira de la lisura que da la flor de canela,\nAdórnala con jazmines, matizando su hermosura,\nAlfombra de nuevo el puente y engalana la alameda\nQue el río acompasará su paso por la vereda.\nY recuerda que...\n\n[G7] [C]\n"
+  },
+  {
+    "id": "la-foule",
+    "title": "La foule",
+    "artist": "Édith Piaf",
+    "key": "Dm",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "chanson",
+      "clásico"
+    ],
+    "file": "canciones/la-foule.md",
+    "content": "---\ntitle: \"La foule\"\nartist: \"Édith Piaf\"\nkey: \"Dm\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"chanson\", \"clásico\"]\n---\n\n## Verso 1\nINTR: [Dm]-[Am]-[E7]-[Am] (bis)\n\n[Am] [A]/ [Dm]/ [G7] [C]/ [E7] [Am]/[Dm] [E7](2) [Am]\nJe revois la ville en fête et en délire\nSuffoquant sous le soleil et sous la joie\nEt j'entends dans la musique les cris, les rires\nQui éclatent et rebondissent autour de moi\nEt perdue parmi ces gens qui me bousculent\nÉtourdie, désemparée, je reste là\nQuand soudain, je me retourne, il se recule\nEt la foule vient me jeter entre ses bras\n\n[G7] [C](2) [E7] [Am] [Dm] [E] (2) [Am]\nEmportés par la foule qui nous traîne, nous entraîne,\nÉcrasés l'un contre l'autre, nous ne formons qu'un seul corps\nEt le flot sans effort nous pousse, enchaînés l'un et l'autre\nEt nous laisse tous deux épanouis enivrés et heureux\nEntraînés par la foule qui s'élance et qui danse\nUne folle farandole, nos deux mains restent soudées\nEt parfois soulevés, nos deux corps enlacés s'envolent\nEt retombent, tous deux épanouis enivrés et heureux\n\n[Dm]-[Am]-[E7]-[Am] (bis)\n[Am] [Dm]/ [G7] [C]/ [E7] [Am]/[Dm] [E7](2) [Am]\nEt la joie éclaboussée par son sourire\nMe transperce et rejaillit au fond de moi\nMais soudain je pousse un cri parmi les rires\nQuand la foule vient l'arracher d'entre mes bras\n\n[G7] [C](2) [E7] [Am] [Dm] [E] (2) [Am]\nEmportés par la foule qui nous traîne, nous entraîne,\nNous éloigne l'un de l'autre, je lutte et je me débats\nMais le son de ma voix s'étouffe dans les rires des autres\nEt je crie de douleur, de fureur et de rage et je pleure\nEt traînée par la foule qui s'élance et qui danse,\nUne folle farandole, je suis emportée au loin\nEt je crispe mes poings, maudissant la foule qui me vole\nL'homme qu'elle m'avait donné et que je n'ai jamais retrouvé\n"
   },
   {
     "id": "la-fruta-fresca",
@@ -2940,6 +3890,36 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/la-hiedra.md",
     "content": "---\ntitle: \"La hiedra\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"D\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\nPASARON DESDE AQUEL [A7] AYER\nYA TANTOS [Dm] AÑOS\nDEJARON EN SU GRIS [A7] CORRER\nMIL [C7] [D] DESENGAÑOS\nMAS [F] CUANDO QUIERO [C7] RECORDAR\nNUESTRO [F] PASADO\nTE SIENTO CUAL LA [E7] HIEDRA LIGADO A [A7] TI\n[Dm] Y ASI HASTA LA ETERNIDAD [A7] TE [D] SENTIRE\nYA SE QUE ESTOY LIGADO A [F#m] TI\nMAS FUERTE QUE LA [A7] [Em] HIEDRA\nPORQUE [D] TUS OJOS DE MIS [F#m] OJOS\nNO PUEDEN [Em] SEPARARSE [A7] JAMAS\nDONDE QUIERA QUE ESTES [D] MI VOZ [D7] ESCUCHARAS\nLLAMANDOTE CON [G] ANSIEDAD\nPOR LA PENA [B7] YA SIN [A7] [Em] FINAL DE SENTIRTE EN [D] MI SOLEDAD\nJAMAS LA HIEDRA Y [F#m] LA PARED PODRIAN [Em] APRETARSE [A7] MAS\n[D] IGUAL TUS OJOS DE MIS [F#m] SUEÑOS NO PUEDEN SEPARARSE [B7] [Em] JAMAS\nDONDE QUIERA QUE [D] ESTES MI VOZ [D7] ESCUCHARAS\nLLAMANDOTE CON [G] MI [Gm] CANCION\n[D]         [B7]                            [Em]   [A7]\nMAS FUERTE QUE EL DOLOR SE [D] AFERRA NUESTRO AMOR COMO LA\n## Verso 1\nHIEDRA.\n"
+  },
+  {
+    "id": "la-maladie-d-amour",
+    "title": "La maladie d'amour",
+    "artist": "Michel Sardou",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "chanson",
+      "70s"
+    ],
+    "file": "canciones/la-maladie-d-amour.md",
+    "content": "---\ntitle: \"La maladie d'amour\"\nartist: \"Michel Sardou\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"chanson\", \"70s\"]\n---\n\n## Verso 1\n[C] [G] [Am] [Em] [F] [C] ([D]-[G]/ [G] [F])\nElle court, elle court, la maladie d’amour, dans le coeur des enfants de 7 à 77 ans,\nElle chante, elle chante, la rivière insolante\nQui unit dans son lit les cheveux blonds, les cheveux gris\n\n[C] [G] [Am] [Em] [F] [C] [D]-[G]  (2)\nElle fait chanter les hommes et s’agrandir le monde\nElle fait parfois souffrir tout le long d’une vie.\nElle fait pleurer les femmes, elle fait crier dans l’ombre\nEt le plus douloureux c’est quand on en guérit\n\nElle surprend l’écolière sur le banc d’une classe\nPar le charme innocent d’un professeur d’anglais.\nElle foudroie dans la rue, cet inconnu qui passe\nEt qui n’oubliera plus ce parfum qui volait.\n"
+  },
+  {
+    "id": "la-manta-al-cor",
+    "title": "La manta al cor",
+    "artist": "Popular",
+    "key": "D",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "catalán",
+      "popular",
+      "tradicional"
+    ],
+    "file": "canciones/la-manta-al-cor.md",
+    "content": "---\ntitle: \"La manta al cor\"\nartist: \"Popular\"\nkey: \"D\"\ncapo: 0\ntempo: 100\ntags: [\"catalán\", \"popular\", \"tradicional\"]\n---\n\n## Verso 1\n[D] [A7] [D]/ [D7] [G] [D] [A7] [D]\nLa manta al cor i el cabaçet\nMos anirem al Postiguet (2) arreando…\n"
   },
   {
     "id": "la-maricarmen",
@@ -3103,6 +4083,21 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"La Raja de Tu Falda\"\nartist: \"Estopa\"\nkey: \"Am\"\ncapo: 0\ntempo: 130\ntags: [\"rumba\", \"rock\", \"español\", \"90s\"]\n---\n\n## Intro\n[Am] [E7] [Am] [E7]\n\n## Verso 1\n[Am] Era una tarde tonta y caliente de esas que te queman el [E7] sol la frente,\nY era el verano del 97 y yo me moría por [Am] verte.\n[G] Mi única i[Am]dea era came[G]larte, era lle[Am]varte a cualquier parte,\n[G] Yo ese día to[Am]caba en el bar sin nombre y al[E7]lí esperaba encon[Am]trarte.\n\n[Am] Me puse un pantaloncito estrecho, la camiseta de los con[E7]ciertos,\nVamos Josele, tira pal coche porque esta noche nos la co[Am]memos.\n[G] Y al pasar por tu [Am] calle allí estabas tú esperando en la pa[G]rada del auto[Am]bús,\nComiéndote con gracia aquel chupa-chup, ¡qué [E7] vicio, qué vicio!\n[Am] No sé qué me dio por la espalda cuando vi la raja de [G] tu falda,\nQue un Seat [Am] Panda se me cruzó y se comió el parachoques de mi [E7] Ford Es[Am]cort.\n\n## Coro\n[Am] Por la raja de tu [G] falda yo tuve un pi[F]ñazo con un Seat [E7] Panda,\n[Dm] Por la raja de tu [Am] falda yo tuve un pi[E7]ñazo con un Seat [Am] Panda.\n\n## Verso 2\n[Am] 10:40 post meridiem, llegamos tarde para no va[E7]riar,\nY el del garito está mosqueao porque aún no hay nada mon[Am]tao.\n[G] Y la gente [Am] entra que te entra y [G] yo enchufa [Am] que te enchufa,\n[G] Mi hermano [Am] prueba que te prueba y esto se [E7] escucha o no se es[Am]cucha.\n[Am] El calor de la gente, alma del ambiente, los focos deslumbrantes son [G] muy po[Am]tentes,\nEl público delante muy expectante, caliente, ca[E7]liente...\n[Am] De repente se abrió la puerta cuando yo cogía la gui[G]tarra,\nY me tem[Am]blaron las piernas al ver de nuevo la raja de [E7] tu [Am] falda.\n\n## Coro\n[Am] Por la raja de tu [G] falda yo rompí tres [F] cuerdas de esta gui[E7]tarra,\n[Dm] Por la raja de tu [Am] falda yo rompí tres [E7] cuerdas de esta gui[Am]tarra.\n\n## Outro\n[Am] Y ahora ya ha pasado el tiempo, parece que fuera ayer desde que desapa[E7]reciste del concierto,\nYo no te he vuelto a ver, ya no recuerdo tu [Am] cara ni siquiera tu mirada,\nTan [F] sólo puedo a[Dm]cordarme de la [Am] raja de [E7] tu [Am] falda.\n[Am] Por la raja de tu [G] falda yo me he obse[F]sionao y voy de barra en [E7] barra... [Am]\n"
   },
   {
+    "id": "la-riva-bianca-la-riva-nera",
+    "title": "La riva bianca, la riva nera",
+    "artist": "Iva Zanicchi",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "clásico",
+      "70s"
+    ],
+    "file": "canciones/la-riva-bianca-la-riva-nera.md",
+    "content": "---\ntitle: \"La riva bianca, la riva nera\"\nartist: \"Iva Zanicchi\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"clásico\", \"70s\"]\n---\n\n## Verso 1\n[Am] [G] [Am] (2)/ [C] [Dm] [G7] [E]\nSignor capitano, si fermi qui,\nSono tanto stanco, mi fermo sì\nAttento sparano, si butti giù,\nSto attento ma riparati anche tu\n\n[Am] [G] [Am] [A7] [Dm] [G7] [C] [E] [Am] (2)\nDimmi un po’ soldato di dove sei\nSono di un paese vicino a lei\nPerò sul fiume passa la frontiera\nLa riva bianca, la riva nera\nE sopra il ponte vedo una bandiera\nMa non è quella che c’è dentro il mio cuor\n\n[Am] [G] [Am] (2)/ [C] [Dm] [G7] [E]\nTu soldato, allora non sei dei miei\nHo un’altra divisa lo sa anche lei,\nNo,non lo so perchè non vedo più\nMi han colpito e forse sei stato tu\n\n[Am] [G] [Am] [A7] [Dm] [G7] [C] [E] [Am] (2)\nSignor capitano che ci vuoi far?\nQuesta qui è la guerra, non può cambiar\nSulla collina canta la mitraglia\nE l’erba verde diventa paglia\nE lungo il fiume continua la battaglia\nMa per noi due è già finita ormai\n\nSignor capitano io devo andar\nVengo anch’io con te, non mi puoi lasciar\nNo, non ti lascerò, io lo so già\nStarò vicino a te per l’eternità\n\n[Dm] [G7] [C] [E] [Am] (2)\nTutto e finito, là c’è la frontiera,\nLa riva bianca, la riva nera\nMentre una donna piange nella sera\nE chiama un nome e mai risponderà\n\n[Am] [G] [Am] (2)/\nSignor capitano, si fermi qui,\nSono tanto stanco, mi fermo si\n"
+  },
+  {
     "id": "la-ronda-del-firuli",
     "title": "La ronda del firulí",
     "artist": "Tuna de Filosofía y Letras de Málaga",
@@ -3188,6 +4183,21 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/la-vereda-de-la-puerta-de-atras.md",
     "content": "---\ntitle: \"La Vereda de la Puerta de Atrás\"\nartist: \"Extremoduro\"\nkey: \"Am\"\ncapo: 1\ntempo: 110\ntags: [\"rock\", \"español\", \"poesía\", \"2000s\"]\n---\n\n// Cejilla en traste 1 para tono original de disco\n## Intro\n[Am] [G] [F] [G] (x4)\n\n## Verso 1\n[Am] Si no fuera porque hice colo[G]cado [F]\nEl ca[G]mino de tu es[Am]pera\nMe ha[G]bría desco[F]nectado, [G]\n[Am] Condenado a mirarte desde [G] fuera [F]\nY de[G]jar que te to[Am]cara el [G] sol. [F] [G]\n\n[Am] Y si fuera mi vida una esca[G]lera [F]\nMe la he pa[G]sado en[Am]tera\nBus[G]cando el si[F]guiente esca[G]lón,\n[Am] Convencido que estás en el te[G]jado [F]\nEspe[G]rando a ver si [Am] llego [G] yo. [F] [G]\n\n## Coro\n[C] Y dejar de lado la ve[Am]reda de la puerta de a[Em]trás\nPor donde te vi pa[F]sar.\n[C] Como una regadera que la [Am] hierba hace que vuelva a bro[Em]tar\nY ahora todo es [F] campo ya.\n\n## Verso 2\n[Am] Sus soldados son flores de ma[G]dera [F]\nY mi ejér[G]cito no tiene ban[Am]dera,\nEs [G] sólo un cora[F]zón, [G]\n[Am] Condenado a vivir entre ma[G]lezas [F]\nSem[G]brando flores [Am] de algo[G]dón. [F] [G]\n\n[Am] Si me espera la muerte traicio[G]nera [F]\nY antes [G] de repartirme del [Am] todo\nMe [G] veo en un ca[F]jón, [G]\n[Am] Que me entierren con la picha por [G] fuera [F]\nPa' [G] que se la coma un ra[Am]tón. [G] [F] [G]\n\n## Coro\n[C] Y muere a todas horas gente [Am] dentro de mi televi[Em]sor,\nQuiero oír alguna can[F]ción\n[C] Que no hable de sandeces y que [Am] diga que no sobra el a[Em]mor\nY que empiece en sí, [F] no en no.\n\n[C] Y dejar de lado la ve[Am]reda de la puerta de a[Em]trás\nPor donde te vi mar[F]char.\n[C] Como una regadera que la [Am] hierba hace que vuelva a bro[Em]tar\nY ahora todo es [F] campo ya.\n"
+  },
+  {
+    "id": "la-vie-en-rose",
+    "title": "La vie en rose",
+    "artist": "Édith Piaf",
+    "key": "G",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "chanson",
+      "clásico"
+    ],
+    "file": "canciones/la-vie-en-rose.md",
+    "content": "---\ntitle: \"La vie en rose\"\nartist: \"Édith Piaf\"\nkey: \"G\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"chanson\", \"clásico\"]\n---\n\n## Verso 1\n[G]                         [E]         [Am]                                       [D7]\nDes yeux qui font baisser les miens, un rire qui se perd sur sa bouche\n[Bm]                               [E]               [Am]                              [D7]\nVoilà le portrait sans retouches, de l'homme auquel j'appartiens\n\n[G]                      [Bm]                                  [Em]                               [Am]-[D7]\nQuand il me prend dans ses bras, il me parle tout bas, je vois la vie en rose,\n[Am]                [D]                                        [Am]        [D]                [G]-[D]\nIl me dit des mots d'amour, des mots de tous les jours et ça m’fait quelque chose\n[G]                            [Bm]                                 [Em]        [G]                        [C]\nIl est entré dans mon cœur, une part de bonheur dont je connais la cause\n[Am]/[Cm]                                                   [G] [Am]                     [C]            [Am]-[D]\nC'est lui pour moi, moi pour lui dans la vie, il me l'a dit, l'a juré pour la vie\n[G]                               [Bm]    [Am]                          [D]                [Am]   [D] [G]\nEt dès que je l'aperçois, alors, je sens en moi, mon cœur qui bat\n\n[G]                         [E]         [Am]                                       [D7]\nDes nuits d'amour à plus finir, un grand bonheur qui prend sa place\n[Bm]                                        [E]             [Am]                             [D7]\nDes ennuis, des chagrins s'effacent, heureux, heureux à en mourir\n\n[G]                          [Bm]                                 [Em]                               [Am]-[D7]\nQuand il me prend dans ses bras, il me parle tout bas, je vois la vie en rose,\n[Am]                     [D]                                              [Am]        [D]                              [Am] [G]\nIl me dit des mots d'amour, des mots de tous les jours et ça m’fait quelque chose\n[G]                            [Bm]                                 [Em]        [G]                               [C]\nIl est entré dans mon cœur, une part de bonheur dont je connais la cause\n[Am]                                                           [G] [Am]      [C]        [Am]           [D]\nC'est lui pour moi, moi pour lui dans la vie, il me l'a dit, l'a juré pour la vie\n[G]                              [Bm]                                       [Am]             [D]           [G]\nEt dès que je l'aperçois, alors, je sens en moi, mon cœur qui bat\n"
   },
   {
     "id": "lady-madrid",
@@ -3294,6 +4304,98 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Las plazas de mi Sevilla\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"E\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n## Verso 1\nLa Sevilla del pasado de Rincon y de Cortado es la que te va a rondar la del viejo\nMonipodio la Sevilla del Tenorio la del pícaro Guzmán la de Figaro, Rivera, Carabonzo,\nregaera, taburete y Barrabas, la del Chuti y Malaespina, la de Candido y Justina, la del\ncapitán Centella, la que mira a las estrellas cuando se pone a cantar.\n[Am] SEVILLA MIA QUE ME GUSTAN TUS PLAZAS DE [E] TOROS\n[Dm] LAS [E] JUDERIAS LAS [Dm] ESQUINAS CON [E] RECUERDOS [Am] MOROS\nLA PLAZA NUEVA Y LA [A7] PLAZA DEL DUQUE TAN [Dm] FRIA\n[G7] PLAZAS QUE TIENEN LA HUELLA [C] DE UN [E] PASADO\nQUE NUNCA SE [Am] OLVIDA\n[Am] SE DUERME EL SOL EN LA PLACITA DEL [E] ALTOZANO\nY [Dm] EL CORAZON [E] SE [Dm] CONVIERTE EN DUENDE [Am] [E] SEVILLANO\nLA ENCARNACION, SAN [A7] FRANCISCO Y LA DE DOÑA [Dm] ELVIRA\n[G7] PLAZAS QUE TIENEN LA [C] HUELLA DE UN PASADO [E] QUE NUNCA SE [Am] OLVIDA.\nME GUSTA SEVILLA [E] DE [Am] MADRUGADA\nPLAZA DE LAS PALOMAS [E] PLAZA DE [Am] ESPAÑA\nTRIUNFO Y SANTA [A7] CRUZ DE SANTA [Dm] MARTA\nLA PLAZA DE [G7] PILATOS LA [C] INMACULADA\nSON PLAZAS [E] DE MI [Am] SEVILLA SON PLAZAS DE [E] MI [Am] [E] [Am] SEVILLA.\n[Am]-[E]-[Dm]-[E]-[Dm]-[E]-[Am]-[A7]-[Dm]-[G7]-[C]-[E]-[Am]\nSE DUERME EL SOL ...\nME GUSTA SEVILLA...\nLA PLAZA DEL [E] MUSEO LA DE SANTA [Am] ANA\nLA PUERTA DE [E] JEREZ LA DEL [Am] ALCAZAR\nPLAZA DE SAN LORENZO [A7] Y LA [Dm] CAMPANA\nEL PATIO DE [G7] BANDERAS PLAZA DE [C] ARMAS\nSON PLAZAS [E] DE MI [Am] SEVILLA, SON PLAZAS DE MI [E] SEVILLA [Am] [E] [Am] OLE!\n"
   },
   {
+    "id": "laura-non-c-e",
+    "title": "Laura non c'è",
+    "artist": "Nek",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "pop rock",
+      "90s"
+    ],
+    "file": "canciones/laura-non-c-e.md",
+    "content": "---\ntitle: \"Laura non c'è\"\nartist: \"Nek\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"pop rock\", \"90s\"]\n---\n\n## Verso 1\n[Am]              [F7]+               [G]          [Em7]\nLaura non c'è, è andata via, Laura non è più cosa mia.\n[Am]                        [F7]+            [G]              [Em7]\nE te che sei qua, e mi chiedi perché, l'amo se niente più mi dà\n[F7]+             [G]                 [Am]              [Em7]     [F7]+               [G]\nMi manca, da spezzare il fiato, fa male e non lo sa,  che non mi è mai passata.\n[Am]              [F7]+        [G]              [Em7]\nLaura non c'è, capisco che, è stupido cercarla in te\n[Am]                              [F7]+              [G]              [Em7]\nIo sto da schifo, credi, e non lo vorrei, stare con te e pensare a lei\n[F7]+          [G]                [Am]              [Em7] [F7]+                [G]\nStasera voglio stare acceso andiamocene di là, a forza di pensare ho fuso\n\n[Am]          [C]                          [D9]              [F7]+\nSe vuoi, ci amiamo adesso, se vuoi, però non è lo stesso, tra di noi\n[Am]                  [C]                                        [D9]           [F7]+ [Am]-[C] [D] [F]\nDa solo non mi basto, stai con me, solo è strano che al suo posto, ci sei te, ci sei te oh\n[Am]                 [F7]+                  [G]                 [Em7]\nLaura dov'è? Mi manca sai, magari c'è un altro accanto a lei\n[Am]               [F7]+               [G]                 [Em7]\nE giuro non ci ho, pensato mai, che succedesse proprio a noi\n[F7]+                  [G]                                  [Am]                           [Em7]\nLei si muove dentro a un altro abbraccio, su di un corpo che non è più il mio\n[F7]+         [G]\nE io così non ce la faccio\n[Am]          [C]                          [D9]              [F7]+\nSe vuoi, ci amiamo adesso, se vuoi, però non è lo stesso, tra di noi\n[Am]                  [C]                                         [D9]            [F7]+    [Am]\nDa solo non mi basto, stai con me, solo è strano che al suo posto, ci sei te, ci sei te\n[Dm] [G] [C]       [F] [Dm]    [G]           [Am]    [Dm]   [E]     [Am]\nForse è difficile così, ma non so che cosa fare,  credo che sia logico,\n[F]                                          [E]               [C#m] [A] [B] [G#m] (2)\nper quanto, io provi a scappare, lei c'è,\n[A9]                        [B]\nnon vorrei che tu fossi un'emergenza\n[C#m7]             [G#m]        [A]                       [B]\nMa tra bene ed amore c'è, solo Laura e la mia coscienza         FA7+ 003210  RE9 000320\n[C#m]        [E]                         [F#]          [Amaj7]\nSe vuoi, ci amiamo adesso, oh no, però non è lo stesso, ora so\nC'è ancora il suo riflesso tra me e te, mi dispiace ma non posso, Laura c'è,\nSe vuoi, ci amiamo adesso, oh no, mi casca il mondo addosso, ora so\nC'è ancora il suo riflesso tra me e te, mi dispiace ma non posso, Laura c'è, Laura c'è     )\n"
+  },
+  {
+    "id": "le-cafe-des-trois-colombes",
+    "title": "Le café des trois colombes",
+    "artist": "Joe Dassin",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "chanson",
+      "clásico",
+      "70s"
+    ],
+    "file": "canciones/le-cafe-des-trois-colombes.md",
+    "content": "---\ntitle: \"Le café des trois colombes\"\nartist: \"Joe Dassin\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"chanson\", \"clásico\", \"70s\"]\n---\n\n## Verso 1\n[Am] Nancy en hiver, une neige mouillée\nUne fille entre dans un ca[E]fé\nMoi, je bois mon verre, elle s'installe à côté\nJe ne sais pas com[E7]ment l'abor[Am]der\nLa pluie, le beau temps, ça n'a rien de génial\nMais c'est [Am7] bien pour forcer son é[Dm]toile.\nPuis vient le mo[Am]ment où l'on parle de soi\nEt la [E7] neige a fondu sous nos [A] pas.\n\n## Coro\nOn s'est con[A]nus au café des trois colombes\nAu rendez-vous des amours sans a[E]bri\nOn était [D] bien, on se sentait seuls au [A] monde\nOn n'avait [E] rien, mais on a[E7]vait toute la [Am] vie\n"
+  },
+  {
+    "id": "le-diner",
+    "title": "Le dîner",
+    "artist": "Bénabar",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "chanson",
+      "pop",
+      "2000s"
+    ],
+    "file": "canciones/le-diner.md",
+    "content": "---\ntitle: \"Le dîner\"\nartist: \"Bénabar\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"chanson\", \"pop\", \"2000s\"]\n---\n\n## Verso 1\n[Am]                                         [F]\nJ'veux pas y aller, à ce dîner, j'ai pas l'moral, j'suis fatigué\n[E]                [Am]\nIls nous en voudront pas, allez on n'y va pas.\n[F]\nEn plus, faut qu'j'fasse un régime, ma chemise me boudine,\n[E]                             [Am]\nJ'ai l'air d'une chipolata, je peux pas sortir comme ça.\n[A]          [Dm]        [B7]         [Em]\nÇa n'a rien à voir, j'les aime bien, tes amis,\n[Dm]           [C]               [G]\nMais je veux pas les voir, parce que j'ai pas envie.\n\n[C]                          [Em]\nOn s'en fout, on n'y va pas, on a qu'à s'cacher sous les draps\n[Am]                 [G]\nOn commandera des pizzas toi, la télé et moi.\n[C]                               [Em]\nOn appelle, on s'excuse, on improvise, on trouve quelqu'chose\n[F]        [E]             [Am]\nOn n'a qu'à dire à tes amis qu’on les aime pas et puis tant pis.\n\n[Am]                                                      [F]\nJ'suis pas d'humeur, tout me déprime et il se trouve que par hasard\n[E]           [Am]\nY a un super bon film, à la télé ce soir.\n[F]\nUn chef-d'oeuvre du septième art que je voudrais revoir,\n[E]                      [Am]\nUn drame très engagé, sur la police de Saint-Tropez\n[A]             [Dm]                [B7]            [Em]\nC'est une satire sociale, dont le personnage central,\n[Dm]        [C]                   [G]\nEst joué par De Funès, en plus y a des extraterrestres\n\n[C]                                                       [Em]\nOn s'en fout, on n'y va pas, on a qu'à s'cacher sous les draps…\n[C]               [Em]                [Am]                 [G]\nOn s'en fout, on n'y va pas, on n'a qu'à se cacher sous les draps\n[C]        [Em]                [F]        [E]    [Am]\nOn commandera des pizzas toi, la télé et moi\n"
+  },
+  {
+    "id": "le-vent-nous-portera",
+    "title": "Le vent nous portera",
+    "artist": "Noir Désir",
+    "key": "Em",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "rock",
+      "2000s"
+    ],
+    "file": "canciones/le-vent-nous-portera.md",
+    "content": "---\ntitle: \"Le vent nous portera\"\nartist: \"Noir Désir\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"rock\", \"2000s\"]\n---\n\n## Verso 1\n[Em]\nJe n'ai pas peur de la route, faudrait voir, faut qu'on y goûte\n[D]                              [Em]\nDes méandres au creux des reins, et tout ira bien là, le vent nous portera\n\n[Em]\nTon message à la Grande Ourse, et la trajectoire de la course, un instantané de velours\n[D]                             [Em]\nMême s'il ne sert à rien va, le vent l'emportera\n[D]                             [Em]\nTout disparaîtra mais, le vent nous portera\n\n[Em]\nLa caresse et la mitraille et cette plaie qui nous tiraille, le palais des autres jours\n[D]                             [Em]\nD'hier et demain, le vent les portera\n\n[Em]\nGénétique en bandoulière, des chromosomes dans l'atmosphère\n[D]                                 [Em]\nDes taxis pour les galaxies, et mon tapis volant, dis? Le vent l'emportera\n[D]                                  [Em]\nTout disparaîtra mais, le vent nous portera\n\n[Em]\nCe parfum de nos années mortes, ce qui peut frapper à ta porte\n[D]                            [Em]\nInfinité de destins, on en pose un et qu'est-ce qu'on en retient? Le vent l'emportera\n\n[Em]\nPendant que la marée monte, et que chacun refait ses comptes\n[D]                           [Em]\nJ'emmène au creux de mon ombre, des poussières de toi, le vent les portera\n[D]                                  [Em]\nTout disparaîtra mais, le vent nous portera\n"
+  },
+  {
+    "id": "legata-a-un-granello-di-sabbia",
+    "title": "Legata a un granello di sabbia",
+    "artist": "Nico Fidenco",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "clásico",
+      "60s"
+    ],
+    "file": "canciones/legata-a-un-granello-di-sabbia.md",
+    "content": "---\ntitle: \"Legata a un granello di sabbia\"\nartist: \"Nico Fidenco\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"clásico\", \"60s\"]\n---\n\n## Verso 1\n[C] [Am] /[Dm7] [G7] [C] -[Em]  [Dm7] [G7]\nMi vuoi lasciare, e-e tu vuoi fuggire\nMa sola al buio, tu puoi mi chiamerai-ai-ai-ai.\n\n[C] [Am] [Dm7] [G7] (4) [C] [Em] [Dm7] [G7]\nTi voglio cullare, cullare\nPosandoti su un’onda del mare, del mare\nLegandoti a un granello di sabbia, così tu\nNella nebbia più fuggir non potrai\nE accanto a me tu resterai-ai-ai-ai-ai\n\n[C] [Am] [Dm7] [G7] (4) [C] [Em] [Dm7] [G7]\nTi voglio tenere, tenere\nLegata con un raggio di sole, di sole\nCosì col suo calore, la nebbia svanirà,\nE il tuo cuore riscaldarsi potrà\nE mai più freddo sentirai\n\n[C] [F](2) [C] [G] [C] --[Em] [Dm7] [G7]\nMa tu, tu fuggirai, e nella notte ti perderai\nE sola, sola,\nSola nel buio mi chiamerai-ai-ai-ai.\n\n[C] [Am] [Dm7] [G7] (4) [C] [Em] [Dm7] [G7]\nTi voglio cullare, cullare\nPosandoti su un’onda del mare, del mare\nLegandoti a un granello di sabbia, così tu\nNella nebbia più fuggir non potrai\nE accanto a me tu resterai-ai-ai-ai-ai\n\n[C] [Am] [Dm7] [G7] (4) [C] [Em] [Dm7] [G7]\nTi voglio tenere, tenere\nLegata con un raggio di sole, di sole\nCosì col suo calore, la nebbia svanirà,\nE il tuo cuore riscaldarsi potrà\nE mai più freddo sentirai\n\n[C] [F](2) [C] [G] [C] --[Em] [Dm7] [G7]\nMa tu, tu fuggirai, e nella notte ti perderai\nE sola, sola,\nSola nel buio mi chiamerai-ai-ai-ai.\n"
+  },
+  {
+    "id": "leja-eli",
+    "title": "Lejá Elí (לך אלי)",
+    "artist": "Abraham ibn Ezra",
+    "key": "A",
+    "capo": 1,
+    "tempo": 100,
+    "tags": [
+      "hebreo",
+      "tradicional",
+      "sefardí"
+    ],
+    "file": "canciones/leja-eli.md",
+    "content": "---\ntitle: \"Lejá Elí (לך אלי)\"\nartist: \"Abraham ibn Ezra\"\nkey: \"A\"\ncapo: 1\ntempo: 100\ntags: [\"hebreo\", \"tradicional\", \"sefardí\"]\n---\n\n## Transliteración\n[A] [C] [G] [F/C]\nAC [G] [F/C] [E] [F/C] [E] [F/C]\nLejá elí, teshukatí, bejá jeshkí, ve ahavatí\nlejá libí, ve jiliotay, lejá rují, ve nishmati\nLejá yaday, lejá raglay, umímaj hi, tejunati\nLejá atsmí, lejá dami, veorí im gueviati\n\n[A] [C] [G] [F/C]\nah..\n\n[A] [E] [Dm7] [E]/ [A] [E] [Dm7]\nLejá einay verayonay, vetsurati vetavniti\nlejá rují, lejá kojí umivtají vetikvatí\n[A] [C] [G] [F/C]\n\n[A] [C] [G] [F/C] [E] [F/C] [E] [F/C]\nLejá ehemé, velo edmé, adey ta’ir, et afelati\nbejá ez’ak, bejá edbak, adey shuví, le’admati\n\n[A] [C] [G] [F/C]\nah..\n\n[A] [E] [Dm7] [E]/ [A] [E] [Dm7]\nLejá maljut, lejá gue’ut, lejá te’ot, tehilatí\nlejá ezrá be’et tsará, heyé ezri betsaratí\n\n[A] [C] [G] [F/C]\n\n[A] [C] [G] [F/C] [E] [F/C] [E] [F/C]\nU’ma ani, u’ma jaiyay, u’ma kojí, ve’otsmati\nkekash nidaf,\nMeod nehedaf ve’ej tizkor meshugati\n\n[A] [C] [G] [F/C]\nah..\n\n[A] [E] [Dm7] [E]/ [A] [E] [Dm7]_ [A]\nVeor ganuz lefanejá, yehi sitrí vesukatí\nvetajat tsel, kenafejá tená na et mejitza.\n\n## Original\n[A] [C] [G] [F/C]\n\n[A] [C] [G] [F/C] [E] [F/C] [E] [F/C]\nלך אלי תשוקתי, בך חשקי ואהבתי\nלך לבי וכליותי, לך רוחי ונשמתי\nלך ידיי לך רגליי וממך היא תכונתי\nלך עצמי לך דמי ועורי עם גוויתי\n[A] [C] [G] [F/C]\nא\n[A] [E] [Dm7] [E]/ [A] [E] [Dm7]\nלך עיניי ורעיוניי וצורתי ותבניתי\nלך רוחי לך כוחי ומבטחי ותקוותי\n[A] [C] [G] [F/C]\n[A] [C] [G] [F/C] [E] [F/C] [E] [F/C]\nלך אהמה ולא אדמה עדי תאיר את אפלתי\nלך אזעק בך אדבק עדי שובי לאדמתי\n[A] [C] [G] [F/C]\nא\n\n[A] [E] [Dm7] [E]/ [A] [E] [Dm7]\nלך מלכות לך גאות, לך תאות תהילתי\nלך עזרה בעת צרה, היה עזרי בצרתי\n[A] [C] [G] [F/C]\n\n[A] [C] [G] [F/C] [E] [F/C] [E] [F/C]\nומה אני ומה חיי ומה כוחי ועוצמתי\nכקש נדף מאוד נהדף ואיך תזכור משוגתי\n[A] [C] [G] [F/C]\nא\nואור גנוז לפניך יהי סתרי וסוכתי\nותחת צל כנפיך תנה נא את מחיצתי\n"
+  },
+  {
     "id": "lejos-de-ti",
     "title": "Lejos de ti",
     "artist": "Cantoral",
@@ -3307,6 +4409,22 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/lejos-de-ti.md",
     "content": "---\ntitle: \"Lejos de ti\"\nartist: \"Cantoral\"\nkey: \"G\"\ncapo: 0\ntempo: 100\ntags: [\"folklore\", \"latino\", \"acústico\"]\n---\n\n## Verso 1\n[G] Blanca mariposa y rojo el clavel\n[F] Rojo como los [E] labios de [E7] quien yo [Am] sé\n\n[Am] Si la distancia es el [C] olvido, [G] nunca te olvida[Am]ré (2)\n[Am] Hoy estoy lejos, te re[C]cuerdo, y [G] siempre te ama[Am]ré (2)\n[G] Y con el tiempo bo[C]rrar las huellas de [G] tu amor no po[Am]dré\n[G] Ayer te quise, hoy [C] te recuerdo, [G] nunca te olvida[Am]ré (2)\n"
+  },
+  {
+    "id": "les-champs-elysees",
+    "title": "Les Champs-Élysées",
+    "artist": "Joe Dassin",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "chanson",
+      "clásico",
+      "60s"
+    ],
+    "file": "canciones/les-champs-elysees.md",
+    "content": "---\ntitle: \"Les Champs-Élysées\"\nartist: \"Joe Dassin\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"chanson\", \"clásico\", \"60s\"]\n---\n\n## Verso 1\n[C]                        [E7]                 [Am]            [C7]\nJe m’baladais sur l'Avenue, le cœur ouvert à l'inconnu\n[F]                [C]                                 [D7] [G7]\nJ'avais envie de dire \"bonjour\" à n'importe qui.\n[C]              [E7]        [Am]               [C7]\nN'importe qui et ce fut toi, je t'ai dit n'importe quoi,\n[F]             [C]                [Dm] [G7] [C]\nIl suffisait de te parler pour t'apprivoiser.\n\n[C]     [E7]           [Am] [C7] [F]     [C]            [D7]    -[G7]\nAux Champs-Élysées…    Aux Champs-Élysées\n[C]            [E7]             [Am]           [C7]\nAu soleil, sous la pluie, à midi ou à minuit,\n[F]                         [C]                          [Dm] [G7] [C]\nIl y a tout ce que vous voulez, aux Champs-Élysées.\n[C]                         [E7]                    [Am]             [C7]\nTu m'as dit : « J'ai rendez-vous dans un sous-sol avec des fous\n[F]                      [C]                          [D7]       [G7]\nQui vivent la guitare a  la main, du soir au matin. »\n[C]                     [E7]              [Am]             [C7]\nAlors je t'ai accompagnée on a chanté, on a dansé,\n[F]                       [C]           [Dm] [G7] [C]\nEt l'on n'a même pas pensé à s'embrasser.\n[C]     [E7]           [Am]\nAux Champs-Élysées…    Aux Champs-Élysées…\n[F]                [C]                 [Dm]        [G7]      [C]\nHier soir, deux inconnus, et ce matin, sur l'Avenue,\n[F]                            [C]                [D7]         [G7]\nDeux amoureux tout étourdis par la longue nuit.\n[C]              [E7]               [Am]            [C7]\nEt de l'Étoile à la Concorde, un orchestre à mille cordes,\n[F]                             [C]               [Dm] [G7]  [C]\nTous-les-oiseaux du point du jour chantent l'amour.\n\nAux Champs-Élysées, Aux Champs-Élysées…(BIS)\n"
   },
   {
     "id": "let-it-be",
@@ -3370,6 +4488,21 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Lo duro\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"A\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n[Dm]-[A]  (ter)  [Gm]-[Dm]-[A]-[Dm]\n[Dm] AQUELLOS DUROS [C] ANTIGUOS\n[A#]\nQUE TANTO EN [A7] CADI DIERON QUE\n## Verso 1\nHABLAR\nSE LO ENCONTRABA LA GENTE\nEN LA ORILLITA DEL [Dm] MAR\nE LA COSA MAS [A7] GRACIOSA\nQUE EN MI VIDA E VISTO [D] YO\nALLI FUE MEDIO CADI CON ESPIOCHA\nALLI ESTABA MI SUEGRA\nY ESO QUE ESTABA YA MEDIO CHOC\nCON LA UÑA Y EL [D7] PELO\nLA VI [G] ESCARBAR\nA7\nSIETE DIAS SEGUIDOS SIN DESCANS\nESTABA LA PLAYA [Dm] IGUAL QUE UNA FER\nLO DURO\nVALGAME [A7] SAN PEDRO LO [C] QUE ES LA\nMISERIA\nALGUNOS COJIERON [Dm] MAS DE OCHENTA\nDURO\n[C]                 [A#]\nSIN EMBARGO [A7] OTROS NO VIERON\nNINGUNO\nMI SUEGRA [D] COMO YA DIJE\n[A7] ESTUVO ALLI UNA [A7] SEMANA\nESCARBANDO POR LA NOCHE\n[D] HADE DIA Y POR LA [D] MAÑANA\nPERDIO LAS UÑAS Y EL PELO\n[D7] AUNQUE BIEN POCO [G] TENIA\nL                                              RE\nY EN VEZ DE COGER LOS DUROS\n[D] [A7] AR\nLO QUE COGIO FUE UNA PULMONIA\nY [G] EN EL PATIO DE LAS [D] MALBAS\n[A7] IARE\nESTA ESCARBANDO DESDE AQUEL DIA\n"
   },
   {
+    "id": "lo-iodea-ma-over-laj-barosh",
+    "title": "Lo Iodea Ma Over Laj Barosh (לא יודע מה עובר לה בראש)",
+    "artist": "Shlomo Artzi",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "hebreo",
+      "pop",
+      "rock"
+    ],
+    "file": "canciones/lo-iodea-ma-over-laj-barosh.md",
+    "content": "---\ntitle: \"Lo Iodea Ma Over Laj Barosh (לא יודע מה עובר לה בראש)\"\nartist: \"Shlomo Artzi\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"hebreo\", \"pop\", \"rock\"]\n---\n\n## Transliteración\n(Sh. Atzi y Yael Dekelbaum)\n\n[C] [Am] [F] [Am] [F] [Em] [F] [Em] [F] [G] [C]\nLo iodea, ma over laj barosh\nLo iodea ma over beemet\nNasiti hakol, afilu lish’ol\nLo iodea ma over laj barosh\n--Lo iodea, ma koré beemet\nLo iodea ej natjil ledaber\nNisiti hakol, afilu lij’os\nLo iodea ma koré beemet\n\n[F] [G] [Am], [F] [Em] (2) [F] [G] [C]\nLo bojá ein kvar dmaot lehartiv\nMedaberet im mi,\nShemaskim lehakshiv\nHolej li bagueshem,\nBejatsot leshalosh\nVe lo iodea ma over laj barosh\n\nLo iodim, ma ihiié beemet\nAhuví, tistakel bi ka’et\nTaguidi li ken, taguidi li o lo\nLo iodim ma ihiié beemet\n\nLo bojim ein kvar dmaot lehartiv\nMedabrim rak im mi,\nShemaskin lehakshiv\nHoljim betoj gueshem,\nBehatsot leshalosh\nLo iodat ma over lejá barosh\n\nHoljim betoj gueshem,\nBehatsot leshalosh\nLo iodea ma over laj barosh\n\n## Original\n[C] [Em]/ [F] [Am]// [F] [G] (3) [C]\nלא יודע מה עובר לך בראש\nלא יודע מה עובר באמת\nניסיתי הכל אפילו לשאול\nלא יודע מה עובר לך בראש\n\n[C] [Em]/ [F] [Am]// [F] [G] (3) [C]\nלא יודע מה קורה באמת\nלא יודע איך נתחיל לדבר\nניסיתי הכל אפילו לכעוס\nלא יודע מה קורה באמת\n\n[Am] [Dm] [E7] [Am]/ [F] [G] (3) [C]\nלא בוכה, אין כבר דמעות להרטיב\nמדברת רק עם מי שמסכים להקשיב\nהולך לי בגשם, בין חצות לשלוש\nלא יודע מה עובר לך בראש\n\n[C] [Em]/ [F] [Am]// [F] [G] (3) [C]\nלא יודעים מה יהיה באמת\nאהובי תסתכל בי כעת\nתגידי לי כן, תגידי לי לא\nלא יודעים מה יהיה באמת\n\n[Am] [Dm] [E7] [Am]/ [F] [G] (3) [C]\nלא בוכים, אין כבר דמעות להרטי\nמדברים רק עם מי שמסכים להקשיב\nהולכים בתוך גשם, בין חצות לשלוש\nלא יודע(ת) מה עובר לך בראש\n"
+  },
+  {
     "id": "lobo-hombre-en-paris",
     "title": "Lobo-hombre en París",
     "artist": "La Unión",
@@ -3429,6 +4562,21 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/losing-my-religion.md",
     "content": "---\ntitle: \"Losing My Religion\"\nartist: \"R.E.M.\"\nkey: \"Am\"\ncapo: 0\ntempo: 125\ntags: [\"alt rock\", \"90s\", \"classic\", \"inglés\"]\n---\n\n## Intro\n[F] [Dm] [G] [Am] (2)\n\n## Verso 1\nOh, [Am] life is bigger, [Em] it's bigger than you\nAnd you are [Am] not me, the lengths that I will [Em] go to\nThe distance in your [Am] eyes\n[Em] Oh no, I've said too [Dm] much, I set it [G] up\n\n## Coro\nThat's me in the [Am] corner, that's me in the [Em] spotlight\nLosing my re[Am]ligion, trying to [Em] keep up with you\nAnd [Am] I don't know if I can do it\n[Em] Oh no, I've said too [Dm] much, I haven't said e[G]nough\n\n## Hook\nI thought that I heard you [F] laughing\nI [G] thought that I heard you [Am] sing\nI [F] think I thought I saw you [G] try [Am] [G]\n\n## Verso 2\nEvery [Am] whisper of every waking [Em] hour\nI'm choosing my con[Am]fessions, trying to keep an [Em] eye on you\nLike a [Am] hurt, lost and blinded fool, fool\n[Em] Oh no, I've said too [Dm] much, I set it [G] up\n\n## Verso 3\nConsider [Am] this, consider this, the [Em] hint of the century\nConsider [Am] this, the slip that brought me [Em] to my knees, failed\n[Am] What if all these fantasies come [Em] flailing around?\nNow I've [Dm] said too [G] much\n\n## Hook\nI thought that I heard you [F] laughing\nI [G] thought that I heard you [Am] sing\nI [F] think I thought I saw you [G] try [Am] [G]\n\n## Puente\n[C] But that was just a [D] dream\n[C] That was just a [D] dream\n\n## Coro\nThat's me in the [Am] corner, that's me in the [Em] spotlight\nLosing my re[Am]ligion, trying to [Em] keep up with you\nAnd [Am] I don't know if I can do it\n[Em] Oh no, I've said too [Dm] much, I haven't said e[G]nough\n\n## Hook\nI thought that I heard you [F] laughing\nI [G] thought that I heard you [Am] sing\nI [F] think I thought I saw you [G] try [Am] [G]\n"
+  },
+  {
+    "id": "louanges",
+    "title": "Louanges",
+    "artist": "Stephan Eicher",
+    "key": "Em",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "chanson",
+      "90s"
+    ],
+    "file": "canciones/louanges.md",
+    "content": "---\ntitle: \"Louanges\"\nartist: \"Stephan Eicher\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"chanson\", \"90s\"]\n---\n\n## Verso 1\nIntro: [Em] [Am] [Dsus2] [C] [Am]\n[Em] [Am] [Dsus2] [C] [Em]     (2)\n> Dsus2 2200/ xx0230\nCes quelques mots avant le soir:\nJe ne voudrais pas partir trop tard\nCette fois c'est moi qui cherche une rime\nAvec so long ou ciao bambina\nNous avons tenté l'impossible\nAvons fouillé ce qui était vide\nDommage qu'on n'ait pas le coeur tendre\nCar nous allions si bien ensemble\n\n[Am] [Em] [Dsus2] [Em]\nMais je tiens, à louer, tous nos vains efforts, pour durer\nEt je tiens à louer tous nos vains efforts, pour durer\n\n[Em] [Am] [Dsus2] [C] [Em]\nLa maison te paraîtra grande\nQuand tu ne m'auras plus, dans les jambes\nEt tu verras ce n'est pas si drôle\nOn se cogne toujours à des fantômes\nN'avions pas besoin l'un de l'autre\nAu point de nous passer nos fautes\nNotre aventure arrive au bout\nLe souffle court, le ventre mou\n\n[Am] [Em] [Dsus2] [Em]\nMais je tiens, à louer, tous nos vains efforts, pour durer\nEt je tiens, à louer, tous nos vains efforts, pour durer, oui (bis)\n\n[Em] [Am] [Dsus2] [C] [Em]\nLe vent qui nous soulevait de terre n'est plus qu'un simple courant d'air\nNi rage au coeur ni vague à l'âme rien à demander à soeur Anne\nSuis arrivé en bas de page, inutile d'en dire davantage\nChacun reprend sa couverture, et son caillou dans sa chaussure.\n\n[Am] [Em] [Dsus2] [Em]\nMais je tiens, à louer, tous nos vains efforts, pour durer\nEt je tiens, à louer, tous nos vains efforts, pour durer, oui (bis)\n"
   },
   {
     "id": "love-me-do",
@@ -3507,6 +4655,36 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Luna tucumana\"\nartist: \"Atahualpa Yupanqui\"\nkey: \"Dm\"\ncapo: 0\ntempo: 100\ntags: [\"zamba\", \"folklore\", \"argentino\"]\n---\n## Intro\n[Dm]-[A7] [Dm] (2) [D7] / [Gm] [Dm] [A7] [Dm]\n\n[Dm] Yo no le canto a la luna\n[A7] Porque alumbra y nada más\n/:[Dm] Le canto porque ella sabe,\n[A7] De mi largo caminar:/\n\n[Dm] Ay, lunita tucumana,\n[A7] Tamborcito calchaquí\n\n\n/:[Gm] Compañera de los gauchos,\n[Dm] En las sendas de [A7] Tafí\n\n[C7] [F] (2) [Gm] [Dm] [A7] [Dm]\n:/\n\n[Dm] Perdido en las cerrazones,\nQuién sabe, [A7] vidita,\nPor dónde andaré\n[Dm] Mas cuando salga la luna,\nCantaré, [A7] cantaré\n[Dm] A mi Tucumán querido,\nCantaré, [A7] cantaré\n\n(2) [Dm]- [A7] [Dm] (2) [D7] / [Gm] [Dm] [A7] [Dm]\n[Dm] Con esperanza o con pena\nEn los campos de [A7] Acheral\n\n/:[Dm] Yo he visto a la luna buena,\n[A7] Besando el cañaveral:/\n[Gm] En algo nos parecemos,\n[Dm] Luna de la soledad\n/:[A7] Yo voy andando y cantando,\n[Dm] Que es mi modo de alumbrar :/\n\n[C7] [F] (2) [Gm] [Dm] [A7] [Dm] (2)\n[Dm] Perdido en las cerrazones,\nQuién sabe, [A7] vidita, por dónde andaré\n[Dm] Mas cuando salga la luna,\nCantaré, [A7] cantaré\n[Dm] A mi Tucumán querido,\nCantaré, [A7] cantaré\n\n\n> https://es.wikipedia.org/wiki/Provincia de Tucumán\n> https://es.wikipedia.org/wiki/Calchaqu%C3%ADes\n> https://es.wikipedia.org/wiki/Taf%C3%AD del Valle\n> https://es.wikipedia.org/wiki/Acheral\nhttps://youtu.be/0k6kG1WFIA4 (entrevista imperdible)\nhttps://youtu.be/fMGwTBHx6h0\n"
   },
   {
+    "id": "maavir-daf",
+    "title": "Maavir Daf (מעביר דף)",
+    "artist": "Shlomo Artzi & Nurit Galron",
+    "key": "Dm",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "hebreo",
+      "folk",
+      "pop"
+    ],
+    "file": "canciones/maavir-daf.md",
+    "content": "---\ntitle: \"Maavir Daf (מעביר דף)\"\nartist: \"Shlomo Artzi & Nurit Galron\"\nkey: \"Dm\"\ncapo: 0\ntempo: 100\ntags: [\"hebreo\", \"folk\", \"pop\"]\n---\n\n## Transliteración\n[Dm] [A#] [C] [A#] (2)\n\n[Dm]\nVeajshav ze hazmán, ladaat kvar ma\n[Gm]                         [Dm]\nTsafui lanu mehashamaim\nHaim at iodaat, lema hitkavná\n[Gm]                     [Dm]\nZot shamrá shajojma hi kmo maim\n[A#]\nVenidmé shenienu, belet breirá\n[C]               [A#]\nIoter veioter jrovim\n[Dm]            [A#]\nAnajnu kmo zug, leorej shderá\n[C]                        [Dm]\nPashut oljim veholjim\n\n[Dm]\nUleor hadvarim hapshutim beemet\n[Gm]                    [Dm]\nAnajnu jaim et jaienu\nLemashal bli hesberim rak lekabel velatet,\n[Gm]                                [Dm]\nZe lo kal, aval ma iesh od beneinu?\n[A#]\nAní nizkar liufamim, baialdut shaitá\n[C]                                    [A#]\nLifnei zmán, hamajshev vehahai-tek\n[Dm]                      [A#]\nAl pasei harakevet mejaké lakatar\n[C]                       [Dm]\nUksheu ba, aní tsoek.\n\n[Dm]           [A#]\nKen hayú ele jaim tovim\n[C]                         [Dm]\nKmo sheomrim haoptímim\n[A#]\nVelifamim jaim muzarim kaj omrim\n[C]                     [Gm]\nHamistikanim hasinim\n[Dm]       [A#]\nVeulai ele jaim gdolim\n[C]         LA#MAJ7\nHarei jainu otam beteruf\n[C]\nTistaklí alai, veterí,\n[A#]          [C]             [Dm]\nKtsat sameaj, ktsat atsuv\n\n[Dm]\nUksheaní shuv loveshet simlá levaná\n[Gm]                         [Dm]\nAtá shoel, ma kará laj velanu\nHarei paam, lavasht et ota hasimla\n[Gm]                    [Dm]\nBenovember ksheitjatanu\n[A#]\nKen barur li shat, rotsá lifamim\n[C]                          [A#]\nLajzor el hadvarim shehaiú\n[Dm]                     [A#]\nGam aní rotsé et otam hadvarim\n[C]                              [Dm]\nBiglal otó, hadavar, bediyuk\n\nKen hayú ele jaim tovim...\n\nKtsat sameaj, ktsat atsuv (2)\n\n## Original\n[Dm] [A#] [C] [A#] (2)\nועכשיו זה הזמן לדעת כבר מה צפוי לנו מהשמיים\nגם יודעת יותר טוב למה התכוונה\nזאת שאמרה שהחכמה היא כמו מים\nונדמה שנהיינו, בלית ברירה\nיותר ויותר קרובים\nאנחנו כמו זוג לאורך שדרה\nפשוט הולכים והולכים\n\nולאור הדברים הפשוטים באמת אנחנו חיים את חיינו\nלמשל בלי הסברים רק לקבל ולתת\nזה לא קל אבל מה יש עוד בינינו?\nאני נזכרת לפעמים הילדות שהייתה\nלפני זמן המחשב וההיי טק\nעל פסי הרכבת מחכה לקטר\nוכשהוא בא הכל צועק\n\nכן, היו אלה חיים טובים\nכמו שאומרים האופטימים\nולפעמים חיים מוזרים כך אומרים\nהמיסטיקנים הסינים\nואולי אלה חיים גדולים\nהרי חיינו אותם בטירוף\nתסתכל עלינו ותראה\nקצת שמח, קצת עצוב\n\nוכשאני שוב לובשת שמלה לבנה\nאתה שואל מה קרה לך ולנו\nהרי פעם לבשת את אותה השמלה\nבנובמבר כשהתחתנו\nכן ברור לי שאתה רוצה לפעמים\nלחזור אל הדברים שהיו\nגם אני רוצה אל אותם הימים\nבגלל אותו הדבר בדיוק\n\nכן, היו אלה חיים...\n\nועכשיו אל תדבר רק תבוא אלי בשקט בשקט בחדר\nכמו שני חברים שאבדו בחלל\nשים לב כבר שוב אמצע נובמבר\nשוב נופלים העלים - זה הזמן השקט\nמה צפוי לנו מחר לא נדע\nאתה עוטף אותי בחום ורוקד\nומעביר לנו עוד דף\n\nכן, היו אלה חיים... קצת שמח, קצת עצוב\n"
+  },
+  {
+    "id": "madalena",
+    "title": "Madalena",
+    "artist": "Ivan Lins / Milton Nascimento",
+    "key": "Gm",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "portugués",
+      "mpb",
+      "clásico"
+    ],
+    "file": "canciones/madalena.md",
+    "content": "---\ntitle: \"Madalena\"\nartist: \"Ivan Lins / Milton Nascimento\"\nkey: \"Gm\"\ncapo: 0\ntempo: 100\ntags: [\"portugués\", \"mpb\", \"clásico\"]\n---\n\n## Verso 1\nIntro: [D7] [Gm]/ [A] [D7] (2)\n[Dm] [Gm] [A] [Dm] (2)\nChorar, como eu chorava\nNinguém pode chorar\nAmar, como eu amava\nNinguém deve amar.\n\n[D7] [Gm]/ [C] [F]/ [Dm] [Gm]/ [Dm] /[A#]-[A]-[Dm]    -[D7]\nChorava que dava pena, la la la\nPor amor a Madalena, la la la\nMas ela, me abandonou-\nE assim murchou em meu jardim,\nEssa linda flor.\n\n[Gm] [Dm] [A] [Dm] (2)\nLa la la la-la-la…\n\n[Gm]-[C] [F]/ [A] [Dm] [D7] (2)\nE Madalena foi como um anjo salvador\nQue eu adorava com fé.\nUm barco sem timão perdido em alto mar,\nSó Madalena, por ti amor.\n\n[Gm] [Dm]/ [A] [D7] (2)\nLa la la la-la-la…\n\n[Dm] [Gm] [A] [Dm] [D7] [Gm] [A] [Dm]\nChorar, como eu chorava\nNinguém pode chorar\nAmar, como eu amava\nNinguém deve amar.\n\n[D7] [Gm]/ [C] [F]/ [Dm]/ [Gm] [Dm] [A#] [A] [Dm] [D7]\nChorava que dava pena,\nPor amor a Madalena\nMas ela, me abandonou\nE assim murchou em meu jardim\nEssa linda flor.\n\n[Gm] [Dm]/ [A] [D7] (2)\nLa la la la-la-la…\n"
+  },
+  {
     "id": "madrigal",
     "title": "Madrigal",
     "artist": "Tuna de Filosofía y Letras de Málaga",
@@ -3521,6 +4699,21 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Madrigal\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"D\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n[Dm] ESTANDO CONTIGO ME [A7] OLVIDO DE TODO Y DE [Dm] MI\n[Gm] PARECE QUE TODO LO [C] TENGO TENIENDOTE A [F] TI\nY NO [D7] SIENTO ESTE MAL QUE ME AGOBIA Y QUE LLEVO [Gm] CONMIGO\n[C] ARRUINANDO ESTA VIDA QUE LLEVO Y NO PUEDO [A7] VIVIR\n[Dm] ERES LUZ QUE ILUMINA EN LA NOCHE EN MI LARGO [Gm] [D7] CAMINO\n[E7]                                        [A7]                             [D]     [B7]  [Em]\nY ES POR ESO QUE FRENTE [A7] AL DESTINO YO QUIERO VIVIR\nUNA [D] ROSA EN TU PELO PARECE [G] UNA ESTRELLA [A7] EN EL [D] CIELO\nY EN EL VIENTO PARECE UN [B7] ACENTO TU VOZ [A] [Em] MUSICAL\nY PARECE [Em] UN DESTELLO DE LUZ [A] LA MEDALLA EN TU [Em] CUELLO\nAL MENOR [A] MOVIMIENTO DE [A7] TU CUERPO AL [A7] [Em] [B7] [D] ANDAR\nYO A TU [D] LADO NO SIENTO LAS [G] HORAS QUE VAN [A7] CON EL [D] TIEMPO\n[D7]\nNI ME ACUERDO QUE LLEVO [G] EN MI PECHO UNA HERIDA MORTAL\nYO [Gm] CONTIGO NO SIENTO EL SONAR DE LA LLUVIA Y EL [B7] [D] VIENTO\nPORQUE [Em] LLEVO TU AMOR EN MI [A7] PECHO COMO UN [D] MADRIGAL\n## Instrumental\nYO A TU LADO...\n"
   },
   {
+    "id": "mag-ik-dan-bij-jou",
+    "title": "Mag ik dan bij jou",
+    "artist": "Claudia de Breij",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "neerlandés",
+      "balada",
+      "2000s"
+    ],
+    "file": "canciones/mag-ik-dan-bij-jou.md",
+    "content": "---\ntitle: \"Mag ik dan bij jou\"\nartist: \"Claudia de Breij\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"neerlandés\", \"balada\", \"2000s\"]\n---\n\n## Intro\n[C]                                    [Em]\n\n## Verso 1\nAls de oorlog komt, en als ik dan moet schuilen. Mag ik dan bij jou\n[Dm]                                                [C]                    [G]\nAls er een clubje komt, waar ik niet bij wil horen. Mag ik dan bij jou\n[C]                                   [Em]\nAls er een regel komt, waar ik niet aan voldoen kan. Mag ik dan bij jou\n[Dm]                                    [C]                   [G]\nEn als ik iets moet zijn, wat ik nooit geweest ben. Mag ik dan bij jou\n\n[C]           [Em]                     [F]                       [Dm]\nMag ik dan bij jou schuilen, als het nergens anders kan\n[G]                     [Am]                   [F]                         [G]\nEn als ik moet huilen, droog jij mijn tranen dan\n[C]         [Em]                    [F]             [Dm]\nWant als ik bij jou mag, mag jij altijd bij mij\nG                        Am                       F                       Gsus4 G\nKom wanneer je wilt, ik hou een kamer voor je vrij\n\n[C]                               [Em]\nAls er onweer komt, en als ik dan bang ben. Mag ik dan bij jou\n[Dm]                                [C]                     [G]\nAls de avond valt, en het is mij te donker. Mag ik dan bij jou\n[C]                                [Em]\nAls de lente komt, en als ik dan verliefd ben. Mag ik dan bij jou\n[Dm]                              [C]                      [G]\nAls de liefde komt, en ik weet het zeker. Mag ik dan bij jou\n\n[C]          [Em]                     [F]                       [Dm]\nMag ik dan bij jou schuilen, als het nergens anders kan\n[G]                     [Am]                   [F]                          [G]\nEn als ik moet huilen, droog jij mijn tranen dan\n[C]       [Em]                   [F]                [Dm]\nWant als ik bij jou mag, mag jij altijd bij mij\nG                        Am                       F                       Gsus4 G\nKom wanneer je wilt, ik hou een kamer voor je vrij           (BIS)\n\n[C]                                   [Em]\nAls het einde komt, en als ik dan bang ben. Mag ik dan bij jou\n[Dm]                                    [C]                      [G]      [C]\nAls het einde komt, en als ik dan alleen ben. Mag ik dan bij jou\n"
+  },
+  {
     "id": "magdalena",
     "title": "Magdalena",
     "artist": "Tuna de Filosofía y Letras de Málaga",
@@ -3533,6 +4726,21 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/magdalena.md",
     "content": "---\ntitle: \"Magdalena\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"A\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n## Intro\n[A] lai [A] [A] [A] [A] [A] lai [A] [A] [A] [A] [A] [A] [A] [A] [A] [A] [A] [A] [A] [A] [A] [A]\n[A] lai [A] [A] [A] [A] [A] lai [A] [A] [A] [A] [A] [A] [A] [A] [A] [A] [A] [A] [A] [A] [A] [A]\nLlorar (Llorar)\nComo he llorado (Como he llorado)\nNadie (Nadie)\nPuede llorar (Puede llorar)\nAmar (Amar)\nComo he amado (Como he amado)\nNadie (Nadie)\nPodrá jamás (La lai la lai la la lai la la)\nLloraba que daba pena (La lai la lai la la lai la la)\nPor amor a Magdalena (La lai la lai la la lai la la)\nMas ella me abandonó disminuyendo en mi jardín esa linda flor\nLa lai la lai la la la lai la lai la la\nLa lai la la lai la lai la la lai la la\nLa lai la lai la la la lai la lai la la\nLa lai la la lai la lai la la lai la la\nMi Magdalena fue como un ángel salvador\nY yo (Y yo) la adoraba con fe (La adoraba con fe)\nBarco sin timón perdido en alta mar\nSoy Magdalena sin tu amor\nLa lai la lai la la la lai la lai la la\nLa lai la la lai la lai la la lai la la\nLa lai la lai la la la lai la lai la la\nLa lai la la lai la lai la la lai la la\n"
+  },
+  {
+    "id": "maite-zaitut",
+    "title": "Maite Zaitut",
+    "artist": "Pirritx eta Porrotx",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "euskera",
+      "infantil",
+      "popular"
+    ],
+    "file": "canciones/maite-zaitut.md",
+    "content": "---\ntitle: \"Maite Zaitut\"\nartist: \"Pirritx eta Porrotx\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"euskera\", \"infantil\", \"popular\"]\n---\n\n## Verso 1\n[C]            [Am]\nMaite zaitut, maite- maite zaitut,\n[F]                               [G]\nPila, pila, pila patata tortilla!\n[C]                         [Am]\nMaite zaitut. Maite-maite zaitut,\n[F]            [G]                 [C]\nilargiraino eta buelta maite zaitut\n\n[C]                [G]\nKoloretako ametsak esna nagoenean\n[Am]                           [Em]\neta ezin loak hartu, gaua iristen denean.\n[F]                 [C]\nSaltoka hasita hegan, egiteko gogoa,\n[Am]       [F]                 [G]\nnire bihotza taupaka, aire ertzera doa.\n\n[C] [G]/[Am] [Em]/ [F] [C] [Am] [F] [G]\nElkarrekin hankaz gora,\nBuruz behera jartzean,\ntunelean sartu eta, irrintzika hastean,\nbitxiloreekin pultsera, egin dizudanean,\nbegietara begira, hauxe nahi dizut esan:\n"
   },
   {
     "id": "maitechu-mia",
@@ -3635,6 +4843,22 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/manolo.md",
     "content": "---\ntitle: \"Manolo\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n[Em]-[B7]-[Am]-[Em]-[B7] (bis)-[Em]\n[B7]-[Em] (bis)-[D]-[G]-[Am]-[B7]\nCUANDO LA TUNA, [B7] TUNA,\nPASEA POR [Em] LAS CALLES\nSALEN LAS [Am] CHICAS AL [Em] BALCON,\nNINGUNA [B7] PENSARIA\nQUE BAJO DE ESA [Em] CAPA\nVAYA ESCONDIDO [B7] UN [Em] EMPOLLON.\nCUANDO LA TUNA, [B7] TUNA,\nPASEA SU [Em] ALEGRIA\nPOR LAS [Am] CALLES DE LA [Em] CIUDAD,\nSU JUVENIL [B7] ENCANTO\nAMORES [Em] FEMENINOS\nCONSIGUE [B7] CON [E] FACILIDAD.\nESTUDIANTE, [E] ESTUDIANTE,\nQUE TE VAN A [B] SUSPENDER,\nPERO AL [F#m] CABO NO TE [B] IMPORTE\nSI CONSIGUES UN [E] QUERER.\nESTUDIANTE, [E] ESTUDIANTE,\nQUE TE [E7] CARGUEN NO ES LO [A] PEOR,\nPUES SERIA MAS [E] DENIGRANTE\nLAS CALABAZAS [B] EN EL [E] AMOR.\n## Verso 1\n(DA CAPO)\nPUES SERIA MAS [E] DENIGRANTE\nLAS CALABAZAS [B] EN [E] EL AMOR.\n"
+  },
+  {
+    "id": "margherita",
+    "title": "Margherita",
+    "artist": "Riccardo Cocciante",
+    "key": "Am",
+    "capo": 2,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "balada",
+      "clásico",
+      "70s"
+    ],
+    "file": "canciones/margherita.md",
+    "content": "---\ntitle: \"Margherita\"\nartist: \"Riccardo Cocciante\"\nkey: \"Am\"\ncapo: 2\ntempo: 100\ntags: [\"italiano\", \"balada\", \"clásico\", \"70s\"]\n---\n\n## Verso 1\n[Am] [C] / [E7] [F] [G7]-(2) [E7](bis)  [Am]\nIo non posso stare fermo,\nCon le mani nelle mani\nTante cose devo fare,\nPrima che venga domani,\nE se lei già sta dormendo\nIo non posso riposare\nFarò in modo che al risveglio\nNon mi possa più scordare\nPerché questa lunga notte,\nNon sia nera più del nero\nFatti grande, dolce luna,\nE riempi il cielo intero\nE perché quel suo sorriso\nPossa ritornare ancora,\nSplendi sole domattina, come non hai fatto ancora\n\n[Am] [C] / [E7] [F] [G7] (2) ( [E7]/ [D] ) (bis)  [Am]\nE per poi farle cantare\nLe canzoni che ha imparato\nIo le costruirò un silenzio\nChe nessuno ha mai sentito\nSveglierò tutti gli amanti,\nParlerò per ore ed ore\n“Abbracciamoci più forte,\nPerché lei vuole l’amore”\nPoi corriamo perle strade e mettiamoci a ballare\nPerché lei vuole la gioa, perché lei odia il rancore\nPoi, con secchi di vernice coloriamo tutti i muri,\nCase, vicoli e palazzi perche lei ama i colori.\n\n[Am] [C] / [E7] [F] [G7] / ( [E7]/ [Am] )  (2)\nRaccogliamo tutti i fiori che può darci primavera\nCostruiamole una culla\nPer amarci quando è sera\nPoi, saliamo su nel cielo e prendiamole una stella\nPerché Margherita è buona,\nPerché Margherita è bella.\n\n[Am] [C] / [E7] [F] [G7] (2)   [E7] [Am]\nPerché Margherita è dolce,\nPerché Margherita è vera\nPerché Margherita ama, e lo fa una notte intera,\nPerché Margherita è un sogno\nPerché Margherita è il sale,\nPerché Margherita è il vento\nE non sa che può far male\n\nPerché Margherita è tutto, ed è lei la mia pazzia\nMargherita è Margherita,\nMargherita adesso è mia\nNana, nana, nanana Margherita è mia\n"
   },
   {
     "id": "maria-chuchena",
@@ -3802,6 +5026,22 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Me importas tú\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"G\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n[Am]-[D7]-[Am]-[D7]-[G]-[Em]-[G]-[Em]\n[Am]-[D7]-[Am]-[D7]-[G] [G]-[G]-[G]\nQUE [Am] SE QUEDE EL [D7] INFINITO SIN [Em] [G] ESTRELLAS\nO QUE [Am] PIERDA EL ANCHO MAR [D7] SU [G] INMENSIDAD\nPERO EL [B7] NEGRO DE TUS OJOS QUE NO [Em] MUERA\nY EL CANELA [A] DE TU PIEL SE QUEDE IGUAL [D] (chk,chk,ch)\nSI [Am] PERDIESE EL ARCO [D7] IRIS SU [Em] [G] BELLEZA\nY LAS [Am] FLORES SU [D7] PERFUME Y SU [G] COLOR\nNO [B7] SERIA TAN INMENSA MI [Em] TRISTEZA\nCOMO [A] AQUELLA DE QUEDARME SIN TU [D] AMOR\nME IMPORTAS [Am] TU, [D7] Y TU, [Am] Y TU, Y [D7] SOLAMENTE TU, [G] Y [Em] TU, Y [G] TU\nME IMPORTAS TU, [Am] Y TU, [D7] Y TU, [Am] Y [D7] SOLAMENTE [G] TUUUUU\n[E] OJOS NEGROS, PIEL [Am] CANELA, QUE ME [A] LLEVAN A [C#] DESESPERAR\nME IMPORTAS TU, [Am] Y TU, [D7] Y TU, [Am] Y [D7] SOLAMENTE [G] TUUUUU\n[Am]-[D7]-[G]-[Em]-[Am]-[D7]-[G]\n[B7]-[Em]-[A]-[D]\n## Verso 1\nSI PERDIESE...\nME IMPORTAS...\n"
   },
   {
+    "id": "me-so-mbriacato",
+    "title": "Me so' 'mbriacato",
+    "artist": "Mannarino",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "folk",
+      "canción de autor",
+      "2000s"
+    ],
+    "file": "canciones/me-so-mbriacato.md",
+    "content": "---\ntitle: \"Me so' 'mbriacato\"\nartist: \"Mannarino\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"folk\", \"canción de autor\", \"2000s\"]\n---\n\n## Verso 1\n[E7] [Am] (4) [E7]\nQuando io sono solo con te\nSogno immerso in una tazza di the\nMa che caldo qua dentro\nMa che bello il momento\nQuando sono con te\nNon so più chi sono perché\nCrolla il pavimento\nE mi sciolgo di dentro\nQuando penso a te\nMi sento denso perché\nIo ti tengo qua dentro di me\nIo ti tengo qua dentro con me\n\n[Dm] [Am] [E7] [Am](4)\nMe so' 'mbriacato de 'na donna\nQuanto è bono l'odore della gonna\nQuanto è bono l'odore der mare\nCe vado de notte a cerca' le parole\nQuanto è bono l'odore der vento\nDentro lo sento, dentro lo sento\nQuanto è bono l'odore dell'ombra\nQuanno c'è 'r sole che sotto rimbomba\n\n[E7] [Am]\nCome rimbomba l'odore dell'ombra\nCome rimbomba, come rimbomba\nE come parte e come ritorna\nCome ritorna l'odore dell'onda\n\nQuando io sono solo con te\nIo cammino meglio perché\nLa mia schiena è più dritta\nLa mia schiena è più dritta\nQuando sono con te\nIo mangio meglio perché\nNon mi devo sfamare\nNon mi devo saziare con te\n\nMe so' 'mbriacato de 'na donna…\n"
+  },
+  {
     "id": "me-voy-pal-pueblo",
     "title": "Me voy pa'l pueblo",
     "artist": "Tuna de Filosofía y Letras de Málaga",
@@ -3832,6 +5072,36 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Mediterráneo\"\nartist: \"Joan Manuel Serrat\"\nkey: \"Am7\"\ncapo: 0\ntempo: 100\ntags: [\"canción de autor\", \"clásico\", \"español\", \"tuna\"]\n---\n\n## Verso 1\n6x4\n\nQui[Am7]zá porque mi [E7sus4] niñez [Am7] sigue ju[F]gando en tu [E7] playa\nY escon[Am7]dido tras las [G] cañas [C] duerme mi primer a[Am7]mor,\n[G] Llevo tu [F] luz y tu o[G]lor por donde [C] quiera que vaya,\n[E7] Y amonto[Am7]nado en tu arena [F] guardo amor, juegos y [E7] penas.\n\nYo, [Am7] que en la piel tengo el [E7sus4] sabor [Am7] amargo del [F] llanto e[E7]terno\nQue han ver[Am7]tido en ti cien [G] pueblos, [C] de Algeciras a Estam[Am7]bul,\n[G] Para que [F] pintes de a[G]zul sus largas [C] noches de invierno.\n[E7] A fuerza [Am7] de desventuras, [F] tu alma es profunda y os[Am7]cura.\n\nA tus [Dm] atardeceres [C] rojos, se acostum[E7]braron mis [Am] ojos como el recodo al camino.\n[Dm] Soy cantor, soy embus[C]tero, me gusta el [E7] juego y el [Am] vino, tengo alma de marinero.\n¡Qué le voy a ha[Dm]cer si [C] yo! [E7]\n¡Nací en el medite[Am]rráneo!\n[Dm] ¡Nací [C] en el [E7] medite[Am]rráneo!\n\nY te a[Am7]cercas y te [E7sus4] vas, [Am7] después de be[F]sar mi al[E7]dea,\nJu[Am7]gando con la ma[G]rea, [C] te vas pensando en vol[Am7]ver.\n[G] Eres co[F]mo una mu[G]jer, perfuma[C]dita de brea,\n[E7] Que se añora [Am7] y que se tiene, [F] que se conoce y se [E7] teme ¡ay!\n\nSi un [Am7] día para mi [E7sus4] mal [Am7] viene a bus[F]carme la [E7] Parca,\nEmpu[Am7]jad al mar mi [G] barca, [C] con un levante oto[Am7]ñal\n[G] Y dejad [F] que el tempo[G]ral desguace sus [C] alas blancas,\n[E7] Y a mí enter[Am7]radme sin duelo, [F] entre la playa y el [Am7] cielo.\n\nEn la [Dm] ladera de un [C] monte, más alto [E7] que el hori[Am]zonte, quiero tener buena vista.\n[Dm] Mi cuerpo será ca[C]mino, le daré [E7] verde a los [Am] pinos y amarillo a la genista,\n¡Cerca del [Dm] mar porque [C] yo! [E7]\nNací en el medite[Am]rráneo,\n[Dm] Nací [C] en el [E7] medite[Am]rráneo,\n[Dm] Nací [C] en el [E7] medite[Am]rráneo.\n"
   },
   {
+    "id": "medley-di-canzoni-italiane",
+    "title": "Medley di canzoni italiane",
+    "artist": "Varios",
+    "key": "G",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "medley",
+      "clásico"
+    ],
+    "file": "canciones/medley-di-canzoni-italiane.md",
+    "content": "---\ntitle: \"Medley di canzoni italiane\"\nartist: \"Varios\"\nkey: \"G\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"medley\", \"clásico\"]\n---\n\n## Verso 1\n[G] [Am] (2)/[A7] [D7]\nPenso che un sogno così non ritorni mai più\nMi dipingevo le mani e la faccia di blu,\nPoi d’improvviso venivo dal vento rapito\nE incominciavo a volare, nel cielo infinito…\n[Am7] [D7] [G] [Em] / [Am7] [D7] [G] (2)\nVolare, cantare,\nNel blu dipinto di blu, felice di stare lassù\n\n[Em] [Bm] /[B7] [Em]/ [Am] [C] [D7]\nE volavo, volavo felice, più in alto del sole,\nEd ancora più su\nMentre il mondo pian, piano spariva lontano laggiù\nUna musica dolce suonava soltanto per me\n\n[C] [G7]/ [Dm7] [G7] [C]/_[D/F#] *        *200230\nChe colpa ne ho se il cuore è uno zingaro e va\nCatene non ha, il cuore è uno zingaro e va\nFin che troverà il prato più verde che c’è\n[F7] [Em]/ [G7] [C] [G7]\nRaccoglierà le stelle su di se,\nE si fermerà, chissa, e si fermerà\n[C] [G7] [C] -[B]\nLa pioggia non bagna il nostro amore\nQuando il cielo è blu\nLa pioggia, la pioggia non esiste\nSe mi guardi tu\n[A7] [Dm] [B7] [G7]/ [C] [B7]\nButta via l’ombrello amor che non serve più,\nNon serve più, se ci sei tu.\n\n[C]_[Am]_[Dm]_[G7]\nSenti nell’aria c’è già\nLa nostra canzone d’amore che va\nCome un pensiero che sa di felicità\nSenti nel aria c’è già\nUn raggio di sole più caldo che va\nCome un sorriso che sa di felicità\n\n[C] [F] [G] [C]/ [G] [F] [G] [C] [G7]\nNon te ne andare, non mi lasciare,\nStammi vicino, non ho che te\nÈ grande il cielo che era in me, vissuto dentro,\nInsieme a te io scoprirò\nNon te ne andare, non mi lasciare,\nIl mio confine sei solo tu\nE l’ansia grande che era in me, vissuta dentro,\nIn un momento io vincerò\n\n[C] [G] [C]/ [C7] [F]/ [Dm] [A7] [Dm]/ [Am] [D7] [G]\nPiano, piano m’innamorai di te\nFu l’amore a parlarti per me\nQuella sera che il viso ti sfiorai\nSopra un libro che noi non leggemmo mai\n\n[C] [G] [C]/ [C7] [F]/ [Dm] [G] [C]/ [D7] [G]\nPiano, piano m’innamorai di te\nFu l’amore che scelse per me\nNel silenzio già pieno di magia\nParlò soltanto la tua fantasia\n\n[C] [G] [F] (3)\nIn quel giardino proibito cadeva il vestito,\nSi alzava la nostra incoscienza\nNon dirmi che adesso per fatto d’amore\nDeclina la mia trasparenza,\nIo con lei non vado più (2)\n\n[C] [G]/ [Am] [G] /[F] [A7] [Dm]\nNella mente negli occhi nel cuore\nCi sei tu, infinito amore,\nCi sei tu, ci sei tu, adesso solo tu\n[G] [Em]/ [F]                         -[G]\nScusa tanto se la vita è così,\nNon l’ho inventata io\n\n[C] [G]/ [Am] /[G] [F]/ [A7] [Dm]\nSe la voglia ti guarda negli occhi,\nTi prende per mano,\nSuccede che poi non ti accorgi nemmeno\nDi essere andato un po’ troppo lontano\n[C] [G] [Em]/ [F] [G]\nScusa tanto se la vita è così,\nCi son cascato anch’io\n\n[G] [Em]/ [C]_[G]_[D7] [G]\n(amore, amore mio)\nSei, sei la vita mia,\n(un anno non è un secolo)\nQuanta nostalgia\n(tornero)\nSenza te\n(pensami sempre, sai?)\nTornerò\n(tornerò)\nTornerò  (bis)\n\n[A] [D] [F#m7] [Em7] [A] (2)\nUn nuovo amore da scoprire\nIn fondo a questa solitudine,\nPerché diventi senza mai lo dire\nUn’instancabile abitudine\nImmaginare un nuovo amore\nChe nasca con le mani libere\nPer insegnargli a camminare e poi\nPer dargli un prato dove correre\n\n[Dm] [A7] [Dm] [A7]\nAmore, amore, amore, amore mio\nIn braccio a te me scordo ogni dolore\n[Gm]              [Dm]        [A7]       [Dm]\nVojo restà co’ te,   sinnò me moro (3)\n"
+  },
+  {
+    "id": "menina-estas-a-janela",
+    "title": "Menina estás à janela",
+    "artist": "Popular",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "portugués",
+      "popular",
+      "tradicional"
+    ],
+    "file": "canciones/menina-estas-a-janela.md",
+    "content": "---\ntitle: \"Menina estás à janela\"\nartist: \"Popular\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"portugués\", \"popular\", \"tradicional\"]\n---\n\n## Verso 1\nIntro: [C] [F] [G] [C] [A]- [F] [G] [C] x2\n[C] [F] [G] [C] [Am] [F]\nMenina estás à janela\nCom o teu cabelo à lua\nNão me vou daqui embora\n\n[G] [C7] [G] [C] [F]\nSem levar, sem levar, sem levar\nUma prenda tua\nUma prenda tua\n[C] [F] [G] [C] [Am] [F] [G] [C](2)\n[C] Do#d [D7]\n\n[G] [A] [D] [Bm] /[G] [A] (-[D7]) (2)\nMenina estás à janela\nCom o teu cabelo à lua\nNão me vou daqui embora\nSem levar uma prenda tua\nSem levar uma prenda tua é\nSem levar uma prenda dela\nCom o teu cabelo à lua\n\n[D] [F] [Am] [G] [C]\nMenina (pausa) estás à janela\nUma prenda dela\nCom o teu cabelo à lua\nMenina estás à janela\n\n[C] [F] [G] [C] [Am] [F] [G] [C]\n\n[C] [F] [G] [C] [Am] [F] [G] [C] (2)\nOs olhos requerem olhos\nE os corações, corações\nE os meus requerem os teus\nEm todas as ocasiões\nMenina estás à janela\nCom o teu cabelo à lua\nNão me vou daqui embora\nSem levar uma prenda tua\n"
+  },
+  {
     "id": "mentira",
     "title": "Mentira",
     "artist": "Manu Chao",
@@ -3859,6 +5129,51 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/merceditas.md",
     "content": "---\ntitle: \"Merceditas\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"E\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n## Intro\n[A] m dism. - [D] 7ª - [G] – [C] dism. – [A] m dism.- [B] 7ª - [E] m / [E] 7ª-\nla m dism.re 7ªSol\nQue dulce encato tienen tus recuerdos, Merceditas,\nDo dism.      la m dism.         Si 7ª           Mi m / Mi 7ª\naromada florecita, amor mío de una vez.\nla m dism.re 7ªSol\nLa conocí en el campo, allá muy lejos, una tarde,\nDo dism.      la m dism.         Si 7ª           Mi m\ndonde crecen los trigales, provincia de Santa Fe.\nAsí nació [B] nuestro querer, con ilusión, [E] con mucha fe,\npero no sé [B] por qué la flor se marchito [E] y muriendo fue.\nY amándola [B] con loco amor, así llegué [E] a comprender\nlo que es sufrir, [B] lo que es querer, porque [E] le di mi corazón.\nComo una queja errante, en la campiña va flotando\nel  eco vago de mi canto recordando aquel amor.\nPero a pesar del tiempo transcurrido, es Merceditas\nla leyenda que palpita en mi nostálgica canción.\nAsí nació nuestro querer, con ilusión, con mucha fe,\npero no sé por qué la flor se marchito y muriendo fue.\nY amándola con loco amor, así llegué a comprender\nlo que es sufrir, [B] lo que es querer, [B] [C] porque [E] le di mi corazón.\nLa m dism.Do dism.\n"
+  },
+  {
+    "id": "mes-s-afti-ti-varka",
+    "title": "Mes s'afti ti varka (Μες σ'αυτή τη βάρκα)",
+    "artist": "Popular",
+    "key": "Em",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "griego",
+      "clásico",
+      "60s"
+    ],
+    "file": "canciones/mes-s-afti-ti-varka.md",
+    "content": "---\ntitle: \"Mes s'afti ti varka (Μες σ'αυτή τη βάρκα)\"\nartist: \"Popular\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"griego\", \"clásico\", \"60s\"]\n---\n\n> “24\n\n## Verso 1\n[Em]                           [B7]           [Em]\nΜες σ' αυτή τη βάρκα είμαι μοναχή\n[Em]                              [B7]                [Em]\nΚι έχω συντροφιά μου, κάτασπρο πουλί\n\n[Bm]\nΣημάδι ρίχνω στο γιαλό,\n[F#]                  [Bm]\nΜα πώς να σου το πω\n[Bm]\nΕίσαι ένα αστέρι μακρινό,\n[F#]       [Bm]\nΤη νύχτα σε φιλώ\n\nλα λα λα λα\n\nΜπλέκω τα μαλλιά μου μ' άστρα και βροχή\n\nΚαι στα όνειρά μου κάνω προσευχή\n\n[Bm]\nΣημάδι ρίχνω στο γιαλό,\n[F#]                  [Bm]\nΜα πώς να σου το πω\n[Bm]\nΕίσαι ένα αστέρι μακρινό,\n[F#]       [B7]\nΤη νύχτα σε φιλώ\n\nΘέλω να φυτέψω πεύκο λυγερό\n\nΓια να μεγαλώσει και να το χαρώ\n\n[Bm]\nΣημάδι ρίχνω στο γιαλό,\n[F#]                  [Bm]\nΜα πώς να σου το πω\n[Bm]\nΕίσαι ένα αστέρι μακρινό,\n[F#]       [B7]\nΤη νύχτα σε φιλώ\n"
+  },
+  {
+    "id": "mesa-sou",
+    "title": "Mesa sou (Μέσα σου)",
+    "artist": "Stavento",
+    "key": "Em",
+    "capo": 3,
+    "tempo": 100,
+    "tags": [
+      "griego",
+      "pop",
+      "2000s"
+    ],
+    "file": "canciones/mesa-sou.md",
+    "content": "---\ntitle: \"Mesa sou (Μέσα σου)\"\nartist: \"Stavento\"\nkey: \"Em\"\ncapo: 3\ntempo: 100\ntags: [\"griego\", \"pop\", \"2000s\"]\n---\n\n## Verso 1\n[Em]\n> #3\nΜέσα σου μία στιγμή αν ζούσα\n[Am]          [C]\nΤίποτα άλλο δε, θα σου ζητούσα\n[Em]\nΤίποτα άλλο δε θα λαχταρούσα\n[Am]                 [C]\nΜέσα σου μία στιγμή να ζούσα. (2)\n"
+  },
+  {
+    "id": "meu-querido-meu-velho-meu-amigo",
+    "title": "Meu querido, meu velho, meu amigo",
+    "artist": "Roberto Carlos",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "portugués",
+      "balada",
+      "clásico"
+    ],
+    "file": "canciones/meu-querido-meu-velho-meu-amigo.md",
+    "content": "---\ntitle: \"Meu querido, meu velho, meu amigo\"\nartist: \"Roberto Carlos\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"portugués\", \"balada\", \"clásico\"]\n---\n\n## Verso 1\n[Am] [E7] [Am](2) [Am]\n(R. Carlos)\n> *\n[Am] [E7] [Am] [A7] [Dm] [Am] [E7] [Am]\nEsses seus cabelos brancos, bonitos\nEsse olhar cansado, profundo\nMe dizendo coisas num grito\nMe ensinando tanto do mundo\nE esses passos lentos de agora\nCaminhando sempre comigo\nJá correram tanto na vida\nMeu querido, meu velho, meu amigo\n\nSua vida cheia de histórias\nE essas rugas marcadas pelo tempo\nLembranças de antigas vitórias\nOu lágrimas choradas ao vento\nSua voz macia me acalma\nE me diz muito mais do que eu digo\nMe calando fundo na alma\nMeu querido, meu velho, meu amigo\n> *\nSeu passado vive presente\nNas experiências contidas\nNesse coração consciente\nDa beleza das coisas da vida\nSeu sorriso franco me anima\nSeu conselho certo me ensina\nBeijo suas mãos e lhe digo\nMeu querido, meu velho, meu amigo\n\n[E7] [Am] (2)\nEu já lhe falei de tudo,\nMas tudo isso é pouco\nDiante do que sinto\n\n[Dm] [Am] [E7] [Am]\nOlhando seus cabelos tão bonitos\nBeijo suas mãos e digo\nMeu querido, meu velho, meu amigo (4)\n\n> *am 424053 Mi7 535352 lam\n"
   },
   {
     "id": "mi-buen-amor",
@@ -4191,6 +5506,21 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Naturaleza muerta\"\nartist: \"Mecano\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"pop\", \"balada\", \"90s\"]\n---\n## Intro\n[C] [G] [Am] [G] [F] [Em] [Dm] [G]\n\n[C] No ha salido el [G] sol y Ana y Mi[Am]guel\nYa [G] prenden [F] llama\nElla [Em] sobre él, [Dm] hombre y mu[G]jer\nDeshacen la cama\n\n[G] Y el mar que está [F] loco por Ana\n[G] Prefiere no mi[F]rar. Los [G] celos no per[F]donan\nAl [G] agua, ni a las [F] algas, ni a la [E] sal\n\n[C] Al amane[G]cer, ya está Mi[Am]guel\nSobre [G] su [F] barca\nDame un [Em] beso amor, y [Dm] espera [G] quieta\nJunto a la [C] playa\n\n[G] Y el mar mur[F]mura en su lenguaje:\n[G] ¡Maldito pesca[F]dor! Des[G]pídete de [F] ella,\nNo [G] quiero compar[F]tir su cora[E]zón\n\n[Am] Y llorar, y [G] llorar, y [F] llorar por [E] él\n[Am] Y esperar, y es[G]perar, y es[F]perar de [E] pie\nEn la [Am] orilla a que [G] vuelva Mi[F]guel [E]\n\n[C] Dicen en la al[G]dea\nQue esa [Am] roca [G] blanca es Ana\n[F] Cubierta de [Em] sal y de co[Dm]ral\nEspera en la [G] playa\n\n[G] No esperes más [F] niña de piedra\n[G] Miguel no va a vol[F]ver\nEl [G] mar le tiene [F] preso\nPor [G] no querer ce[F]derle a una mu[E]jer\n\n[Am] Y llorar, y [G] llorar, y [F] llorar por [E] él…\n\n[G] Incluso hay [F] gente que asegura\n[G] Que cuando hay tempes[F]tad,\nLas [G] olas las pro[F]voca\n[G] Miguel luchando a [F] muerte con el [E] mar\n\n[Am] Y llorar, y [G] llorar, y [F] llorar por [E] él…(2)\n[Am] Y llorar, y [G] llorar y [F] llorar por [E] él (2)\n[Am] Y llorar, y [G] llorar, y [F] llorar sobre el [E] mar.\n"
   },
   {
+    "id": "ne-en-17-a-leidenstadt",
+    "title": "Né en 17 à Leidenstadt",
+    "artist": "Goldman, Fredericks & Jones",
+    "key": "G",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "chanson",
+      "90s"
+    ],
+    "file": "canciones/ne-en-17-a-leidenstadt.md",
+    "content": "---\ntitle: \"Né en 17 à Leidenstadt\"\nartist: \"Goldman, Fredericks & Jones\"\nkey: \"G\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"chanson\", \"90s\"]\n---\n\n## Verso 1\n[G]-    [D]               [A]               [Bm]  -[G] [D]                   [A]                    [Bm]    -[G]\nEt si j'étais né en 17 à Leidenstadt,         sur les ruines d'un champ de bataille\n[D]            [A]                   [Bm]                 [G]    [D]            [A]        [D]\nAurais-je été meilleur ou pire que ces gens,    si j'avais été allemand?\n[D]               [A]               [Bm]   -[G]  [D]          [A]               [Bm]     -[G]\nBercé d'humiliation, de haine et d'ignorance,    nourri de rêves de revanche\n[D]            [A]                [Bm]                 [G]        [D]            [A]               [Dsus4]\nAurais-je été de ces improbables consciences, larmes au milieu d'un torrent\n\n[G]                   [D]                [Em]    -[C]  [G]    [D]          [Em]            -[C]\nSi j'avais grandi dans les docklands de Belfast,        soldat d'une foi, d'une caste\n[G]         [D]                [Em]                       [C]  [G]               [D]          SOL4\nAurais-je eu la force envers et contre les miens, de trahir: tendre une main\n\n[C]                             [G]                 [Am] -[F]   [C]       [G]            [Am]     -[F]\nSi j'étais née blanche et riche à Johannesburg,        entre le pouvoir et la peur\n[C]           [G]                      [Am]            [F]   [C]                   [G]     [F]\nAurais-je entendu ces cris portés par le vent, rien ne sera comme avant\n\n[F]                       [Am7]                      [Dm] [A#] [F]     [C]         [Dm]             [A#]\nOn-saura-jamais c’qu’on a vraiment dans nos ventres,  caché derrière nos apparences\n[F]             [C]                       [Dm]                      [A#]     [F]                  [C]        [Dm]\nL'âme d'un brave ou d'un complice ou d'un bourreau?     Ou le pire ou le plus beau?\n\n[A#maj7]      [C]               [Dm]            [A#]\nSerions-nous de ceux qui résistent ou bien les moutons d'un troupeau\n[F]            [C]             [Fsus4]        -[F]- [A7]\n> LA#maj7  X13231/FAsus4  133311\nS'il fallait plus que des mots?\n\n[D]                 [A]               [Bm]  -[G] [D]                  [A]                    [Bm]    -[G]\nEt si j'étais né en 17 à Leidenstadt,         sur les ruines d'un champ de bataille\n[D]            [A]                   [Bm]                 [G]        [D]         [A]          [Bm]\nAurais-je été meilleur ou pire que ces gens,        si j'avais été allemand?\n\n[G]                [A]             [Bm]                 [G]    [D]               [A]       [G] -[D]\nEt qu'on nous-épargne-à toi-et-moi, si possible très longtemps,  d'avoir à choisir un camp.\n"
+  },
+  {
     "id": "ni-mas-ni-menos",
     "title": "Ni más ni menos",
     "artist": "Los Chichos",
@@ -4373,6 +5703,37 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Noches de Bohemia\"\nartist: \"Navajita Plateá\"\nkey: \"D\"\ncapo: 0\ntempo: 100\ntags: [\"flamenco\", \"rumba\", \"español\", \"90s\"]\n---\n\n## Intro\n[D] [F#m] [G] [A7] (x2)\n\n## Coro\n[D] Noches de bohemia [F#m] y de ilusión,\n[G] Yo no me doy a la ra[A7]zón,\n¿Tú cómo te olvidaste de [D] eso?\n[D] Busco y no encuentro una expli[F#m]cación,\n[G] Sólo la desilu[A7]sión\nDe que falsos fueron tus [D] besos. [F#m] [Bm]\n\n## Verso 1\n[Bm] Ya no sé cómo olvi[A]darte, eh, eh, eh...\n[Bm] Cómo arrancarte de mis a[A]dentros,\nDesde que te marchaste, mi vida es un tor[D]mento. [G]\n[Bm] Ya no quiero recor[A]darte, eh, eh, eh...\n[Bm] Tan siquiera ni un mo[A]mento,\nPero llevo tu imagen grabada en mi pensa[D]miento. [G] [F#7]\n\n## Coro\n[D] Noches de bohemia [F#m] y de ilusión,\n[G] Yo no me doy a la ra[A7]zón,\n¿Tú cómo te olvidaste de [D] eso?\n[D] Busco y no encuentro una expli[F#m]cación,\n[G] Sólo la desilu[A7]sión\nDe que falsos fueron tus [D] besos.\n\n## Verso 2\n[Bm] Yo quiero vivir dis[A]tante, eh, eh, eh...\n[Bm] De todo aquello que era [A] nuestro,\nPero el aire me trae aromas del re[D]cuerdo. [G]\n[Bm] No pidas que me [A] calle, eh, eh, eh...\n[Bm] Que tú no sabes lo que [A] siento,\nMe has hecho una herida en mis senti[D]mientos. [G] [F#7]\n\n## Coro Final\n[D] Noches de bohemia [F#m] y de ilusión,\n[G] Yo no me doy a la ra[A7]zón,\n¿Tú cómo te olvidaste de [D] eso?\nBusco y no encuentro una expli[F#m]cación,\n[G] Sólo la desilu[A7]sión\nDe que falsos fueron tus [D] besos... [D]\n"
   },
   {
+    "id": "nomadi",
+    "title": "Nomadi",
+    "artist": "Franco Battiato",
+    "key": "A",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "canción de autor",
+      "80s"
+    ],
+    "file": "canciones/nomadi.md",
+    "content": "---\ntitle: \"Nomadi\"\nartist: \"Franco Battiato\"\nkey: \"A\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"canción de autor\", \"80s\"]\n---\n\n## Verso 1\n[A] [E] [F#m] [D] (4)\nNomadi che cercano\nGli angoli della tranquillità\nNelle nebbie del nord\nE nei tumulti delle civiltà\nTra i chiari scuri e la monotonia\nDei giorni che passano\nCamminatore che vai\nCercando la pace al crepuscolo\n\n[D]         [A]     [F#m] [C#m]- [E]-\nLa troverai,           ah\n[D]       [A].   [F#m] [C#m]-[E]                   [D]\nLa troverai,       ah          alla fine della strada\n\n[A] [E] [F#m] [D] (4)\nLungo il transito dell'apparente dualità\nLa pioggia di settembre\nRisveglia i vuoti della mia stanza\nEd i lamenti della solitudine si prolungano\nCome uno straniero non sento\nLegami di sentimento\n\n[D]             [A]     [F#m] [C#m] -[E]-\nE me ne andrò,        oh,\n[D]     [A]  [F#m] [C#m]       [E]        [D]\nAlle città,      ah,        nell'attesa del risveglio\n\n[A] [E] [F#m] [D] (4)\nI viandanti vanno in cerca di ospitalità\nNei villaggi assolati\nE nei bassifondi dell'immensità\nE si addormentano sopra\nI guanciali della terra\nForestiero che cerchi\nLa dimensione insondabile\n\n[D]         [A]   [F#m] [C#m] -[E]-\nLa troverai,       ah\n[D]       [A]     [F#m] [C#m]       [E]       [D]\nFuori città,         ah,         alla fine della strada\n"
+  },
+  {
+    "id": "non-c-e",
+    "title": "Non c'è",
+    "artist": "Laura Pausini",
+    "key": "D",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "pop",
+      "balada",
+      "90s"
+    ],
+    "file": "canciones/non-c-e.md",
+    "content": "---\ntitle: \"Non c'è\"\nartist: \"Laura Pausini\"\nkey: \"D\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"pop\", \"balada\", \"90s\"]\n---\n\n## Verso 1\n[D]                                             [Bm]\nTu non rispondi più al telefono, e appendi al filo ogni speranza mia            Arpegio\n[G]                            [A]                              [Bm]         [A]\nIo non avrei creduto mai di poter, perder la testa, per te\n[D]                                                  [Bm]\nE all'improvviso sei fuggito via, lasciando il vuoto in questa vita mia\n[G]                                  [A]                            [Bm]        [A]\nSenza risposte ai miei perché adesso cosa mi resta, di te\n\n[D]                                    [A]\nNon c'è, non c'è il profumo della tua pelle, non c'è, il respiro di te sul viso\n[G]                  [Em7]                  [A]                         [Em7]        [A7]\nNon c'è, la tua bocca di fragola, non c'è, il dolce miele dei tuoi capelli\n[D]                                      [A]\nNon c'è, che il veleno di te sul cuore, non c'è, via d'uscita per questo amore\n[G]                  [Em7]                              [A]                         [Em7]                [A7]\nNon c'è, non c'è vita per me, più, non c'è, non c'è altra ragione (che mi liberi)(2ª per me)\n[D]                                          [Bm]\nL'anima incatenata a notte di follia,                        Arpegio\n[G]         [A]                          [Bm]           [A]\nAnche in prigione me ne andrei per te, solo una vita non basta, per me\n[D]                                               [Bm]\nE anche l'estate ha le sue nuvole, e tu sei l'uragano contro me\n[G]                                        [A]                                   [Bm]            [A]\nStrappando i sogni nei giorni miei, te ne sei andato di fretta perché\n\n[D]                              [A]\nNon c'è, non c'è che il veleno di te sul cuore, non c'è, via d'uscita per questo amore\n[G]                    [Em7]                            [A]                           [Em7]         [A7]\nNon c'è, non c'è vita per me, più, non c'è, non c'è altra ragione per me\n\n[D]                                                                     [A]\nSe esiste un Dio no può scordarsi di me, anche se fra lui e me\n[G]                           [Em7]                              [A]\nC'è un cielo nero, nero senza fine, lo pregherò, lo cercherò e, lo giuro, ti troverò\n[Em7]          [A7]\nDovessi entrare in altre dieci cento mille vite\n[D]                                                            [A]\nIn questa vita buia senza di te, sento che ormai per me sei diventato l'unica ragione\n[G]                               [Em7]                             [A]                                 [Em7]           [A7]\nSe c'è un confine nell'amore, giuro, lo passerò, e nell'immenso vuoto di quei giorni senza fine\n[D]                                              [Bm]                                         [G]\nT’amerò come la prima volta a casa tua, ogni tuo gesto mi portava via\n[A]                        [Bm]          [A]\nSentivo perdermi dentro, di te\n[D]                                 [A]                         [G]\nNon c'è, non c'è, il profumo della tua pelle, non c'è, il respiro di te sul viso\nNon c'è, non c'è il veleno di te sul cuore … (fading\n"
+  },
+  {
     "id": "nos-sobran-los-motivos",
     "title": "Nos sobran los motivos",
     "artist": "Joaquín Sabina",
@@ -4416,6 +5777,84 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Nube gris\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"D\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n[G]-[A]-[D]-[A]-[D]-[B7]-[Em]-[Gm]-[D]-[A]-[D]\nSI ME ALEJO DE [D] TI ES PORQUE HE [A] COMPRENDIDO\nQUE SOY LA NUBE GRIS QUE NUBLA TU [D] CAMINO;\nME VOY PARA [D7] DEJAR QUE CUMPLAS TU [G] DESTINO,\nQUE SEAS MUY FELIZ [D] MIENTRAS YO BUSCO [A] EL [D] MIO.\nSI ME ALEJO DE TI [D] ES PORQUE YO [A] QUISIERA\nQUE FUERAS MUY FELIZ AUNQUE MI AMOR SE [D] MUERA;\nME VOY SIN REALIZAR [D7] MI SUEÑO MAS [G] QUERIDO,\nME VOY CON EL PESAR [D] DE NO SER [D] [A] COMPRENDIDO.\nY OTRA VEZ [A] VOLVERE A SER EL ERRANTE [D] TROVADOR\nQUE VA EN [A] BUSCA DEL AMOR, DEL AMOR DE UNA [D] MUJER;\nSE [B7] PERDIO EL CELAJE AZUL DONDE GUARDABA [Em] LA [Gm] ILUSION,\n[D] VUELVE LA DESOLACION, [A] VIVO SIN [D] TI.\n[G]-[A]-[D]-[A]-[D]-[B7]-[Em]-[Gm]-[D]-[A]-[D]\nY OTRA VEZ [A] VOLVERE A SER EL ERRANTE [D] TROVADOR\nQUE VA EN BUSCA [A] DEL AMOR, DEL AMOR DE UNA [D] MUJER;\nSE [B7] PERDIO EL CELAJE AZUL DONDE GUARDABA [Em] LA [Gm] ILUSION,\nVUELVE [D] LA DESOLACION, [A] VIVO SIN [D] LUZ.\n"
   },
   {
+    "id": "nur-aleyn",
+    "title": "Nur Aleyn (نور العين)",
+    "artist": "Amr Diab",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "árabe",
+      "pop",
+      "90s"
+    ],
+    "file": "canciones/nur-aleyn.md",
+    "content": "---\ntitle: \"Nur Aleyn (نور العين)\"\nartist: \"Amr Diab\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"árabe\", \"pop\", \"90s\"]\n---\n\n## Transliteración\n[Am] [Dm] [E7](2)\nHabibi ya nur aleayn ya sakin jayali\nEashiq biqali sinín wala ghyrk fi baly (bis)\n[Am] [E7] [Dm] [E7](4)\nHabiby habiby habiby ya nur aleayn (ah)\nHabiby habiby habiby ya nur aleayn (2)   ya sakin jayali\n\n[Am] [G] [D#] [E7] (2)/ [Dm] [E] (4) [Am] [E]\n'Ajmal euyun fi alkun 'ana shaftaha\nAllah ealayk allah ealaa shajrha (bis)\nEuyunik maeaya, euyunk kifaya (bis) tanwur layali\n\n## Original\n[Am] [Dm] [E7](4)\nحبيبي يا نور العين يا ساكن خيالي\nعاشق بقالي سنين ولا غيرك في بالي\n\n[Am] [E7] [Dm] [E7](4)\n(حبيبي حبيبي حبيبي يا نور العين (آه\nحبيبي حبيبي حبيبي يا نور العين\n(حبيبي حبيبي حبيبي يا نور العين (آه\nحبيبي حبيبي حبيبي يا نور العين يا ساكن خيالي\n\n[Am] [G] [D#] [E7] (2)/ [Dm] [E] (4) [Am] [E]\nأجمل عيون في الكون أنا شفتها\nالله عليك الله) على سحرها)\n\nعيونك معايا، عيونك كفاية\nعيونك معايا، عيونك كفاية\nتنور ليالي\n"
+  },
+  {
+    "id": "o-aetos",
+    "title": "O Aetos (Ο αετός)",
+    "artist": "Notis Sfakianakis",
+    "key": "Am",
+    "capo": 2,
+    "tempo": 100,
+    "tags": [
+      "griego",
+      "laiko",
+      "90s"
+    ],
+    "file": "canciones/o-aetos.md",
+    "content": "---\ntitle: \"O Aetos (Ο αετός)\"\nartist: \"Notis Sfakianakis\"\nkey: \"Am\"\ncapo: 2\ntempo: 100\ntags: [\"griego\", \"laiko\", \"90s\"]\n---\n\n## Verso 1\n[Am] [Em] [F]-[G]-[C]/ [Dm] [Am] [Em]([E]) [F]-[G]-[Am](2)\n> * 34”\n\n[Am]                      [G]\nΚαι αν μoυ κάψεισ, τα φτερά\n[Am]        [F]\nVα μηv ξαvαπετάξω\n[Dm]                    [E]\nΑπ' τησ φωτιάσ μoυ τov καπvό\n[Am]\nΠάλι ψηλά θα, φτάσω\n\n[G]\nΟ αετόσ, πεθαίvει στov αέρα\n[F]       [G]  [Am]\nΕλεύθερoσ και δυvατόσ\n[G]\nΤησ απovιάσ, όταv τov βρίσκει σφαίρα\n[F]       [G]  [Am]    [F] [G] [Am]\nΤov αγκαλιάζει o ουρανόσ\n\n[Am] [Em] [F]-[G]-[C]/[Dm] [Am] [E] [F]-[G]-[Am]\n> 1’58\n\n[Am]             [G]\nΤo αετήσιο δάκρυ μoυ\n[Am]   [F]\nΣτo χώμα δεv θα φτάvει\n[Dm]              [E]\nΘα με ζητάσ τα δειλιvά\n[Am]\nΚι ύπvoσ δεv θα σε πιάvει\n> 2’31\n[G]\nΟ αετόσ πεθαίvει στov αέρα\n[F]       [G]  [Am]\nΕλεύθερoσ και δυvατόσ\n[G]\nΤησ απovιάσ, όταv τov βρίσκει σφαίρα\n[F]       [G]  [Am]      [F] [G] [Am]\nΤov αγκαλιάζει o ουρανόσ (2)\n\nLyrics+ English\n> https://lyricstranslate.com/en/O-aetos-eagle.html\n\nYoutube + lyrics\n> https://youtu.be/RQPZ6GyI1mc?si=LY4kEFMmCxkwe8oK\n\n> #2  50525340424342404220 (mim) /322021203230 (DO)  /434240(2)4240535250/52534042/434240/505253(FA-SOL-LAm) (bordón 5)\n"
+  },
+  {
+    "id": "o-bella-ciao",
+    "title": "O Bella ciao",
+    "artist": "Popular",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "popular",
+      "tradicional",
+      "himno"
+    ],
+    "file": "canciones/o-bella-ciao.md",
+    "content": "---\ntitle: \"O Bella ciao\"\nartist: \"Popular\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"popular\", \"tradicional\", \"himno\"]\n---\n\n## Verso 1\n[Am] [Dm] [Am] [E7] [Am]\nUna mattina mi son svegliato\nO bella ciao, bella ciao,\nBella ciao ciao ciao\nUna mattina mi son svegliato,\ne ho trovato l'invasor.\n\nO partigiano, portami via,\nO bella ciao, bella ciao,\nBella ciao ciao ciao\nO partigiano, portami via,\nChe mi sento di morir.\n\nE se io muoio lassù in montagna,\nO bella ciao, bella ciao,\nBella ciao ciao ciao\nE se muoio lassù in montagna,\nTu mi devi seppellir.\n\nE tu mi devi poi sepellire\nO bella ciao, bella ciao,\nBella ciao ciao ciao\nE tu mi devi poi sepellire,\nSotto l’ombra di un bel fior.\n\nE le genti che passeranno,\nO bella ciao, bella ciao,\nBella ciao ciao ciao\nE le genti che passeranno\nE diranno: “Che bel fior!”\n\nQuesto il fiore del partigiano\nO bella ciao, bella ciao,\nBella ciao ciao ciao\nQuesto il fiore del partigiano\nMorto per la libertà\nMorto per la libertà\nMorto per la libertà\n\n*[Dm] [Gm] [Dm] [A7] [Dm]\n"
+  },
+  {
+    "id": "o-sole-mio",
+    "title": "O sole mio",
+    "artist": "Popular",
+    "key": "G",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "clásico",
+      "tradicional",
+      "napolitano"
+    ],
+    "file": "canciones/o-sole-mio.md",
+    "content": "---\ntitle: \"'O sole mio\"\nartist: \"Popular\"\nkey: \"G\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"clásico\", \"tradicional\", \"napolitano\"]\n---\n\n## Verso 1\n[G]                                   [C]\nChe bella cosa na jurnata 'e sole\n[D]   [D7]              [G]   -[G]\nN'aria serena doppo na tempesta\n[G]                      [C]     [Cm]\nPe' ll'aria fresca pare gia' na festa\n[G]       [A7]  [D]   [G]\nChe bella cosa na jurnata 'e sole\n\n[G]              [Am7]   [D7]\nMa n'atu sole, cchiu' bello, oi ne'\n[Am]  [F]  [D7]            [G7]\n'O sole mio                     sta 'nfronte a te\n[Cm]             [G]\nO sole, 'o sole mio\n[D7]                        [G]\nSta 'nfronte a te,     sta 'nfronte a te\n[G]                          [C]\nQuanno fa notte e 'o sole se ne scenne\n[D]        [D7]        [G]   -[D7]\nMe vene quase 'na, malincunia\n[G]                   [C]     -[Cm]\nSotto 'a fenesta toia restarria\n[G]               [A7]-[D7]-[G]\nQuanno fa notte e 'o sole   se ne scenne\n\n[G]               [Am7]   [D7]\nMa n'atu sole, cchiu' bello, oi ne'…\n"
+  },
+  {
+    "id": "ochi-chorne",
+    "title": "Ochi Chorne (Очи чёрные)",
+    "artist": "Popular",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "ruso",
+      "tradicional",
+      "romance",
+      "folk"
+    ],
+    "file": "canciones/ochi-chorne.md",
+    "content": "---\ntitle: \"Ochi Chorne (Очи чёрные)\"\nartist: \"Popular\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"ruso\", \"tradicional\", \"romance\", \"folk\"]\n---\n\n## Transliteración\n[Am]- [E] [Am] [E] [F] / [Dm] [Am] [E]  [Am]\nOchi chorneye, ochi strasnyye\nOchi zhguchiye y prikrasniye\nKak liubliú ya vas, kak bayús sia vas\nSnat uvidiel vas, ya v niedobry chas\n(Elena Frolova)\nSkatiert biélaya, zalitá vinom\nFsie tsyganie spiat, nieprabudnym snom\nLish adin nie spit, piot shampánskaia,\nZa liubof za svaiu, za tsigánskuyu.\n\n## Original\n[Am]  [E]                    [Am]\nОчи чёрные, очи страстные,\n[E]                  [F]\nОчи жгучие и прекрасные!\n[Dm]                      [Am]\nКак люблю я вас, как боюсь я вас!\n[E]                                     [Am]\nЗнать, увидел вас я в недобрый час!\n\n[Am]         [E]             [Am]\nСкатерть белая залита вином\n[E]                      [F]\nВсе цыгане спят, непробудным сном\n[Dm]                           [Am]\nЛишь один не спит пьёт шампанская\n[E]                                   [Am]\nЗа любовь за свою за цыганскую!\n\nОх, недаром вы глубины темней!\nВижу траур в вас по душе моей,\nВижу пламя в вас я победное:\nСожжено на нём сердце бедное.\n"
+  },
+  {
     "id": "ojos-de-espana",
     "title": "Ojos de España",
     "artist": "Tuna de Filosofía y Letras de Málaga",
@@ -4456,6 +5895,21 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/okal.md",
     "content": "---\ntitle: \"Okal\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"A\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n[A] EN UNAS EXCAVACIONES [E] QUE HEMOS HECHO EN NUEVA [A] YORK\nEN UNAS EXCAVACIONES [E] QUE HEMOS HECHO EN NUEVA [A] YORK\nHEMOS DESCUBIERTO [E] COSAS DE MUCHISIMO [A] VALOR\nUNA LATA DE TOMATE, [D] LA CAMA DE [E] DOS [A] AMANTES,\nY UN CONDON CUADRICULADO, [E] DE DON MIGUEL DE [A] CERVANTES\n[D] OKAL, [A] OKAL, [E] OKAL, ES UN PRODUCTO [A] SUPERIOR\n[D] OKAL (CALIENTE, CALIENTE) [A] OKAL, [E] OKAL ES UN PRODUCTO [A] SUPERIOR\nEN OTRAS EXCAVACIONES [E] QUE HEMOS HECHO EN NUEVA [A] YORK\nEN OTRAS EXCAVACIONES [E] QUE HEMOS HECHO EN NUEVA [A] YORK\nHEMOS ENCONTRADO [E] COSAS DE MUCHISIMO [A] VALOR\nUN CONDON [D] FOSILIZADO, DE DON [E] CRISTOBAL [A] COLON\nY UNA TETA [E] DISECADA DE AGUSTINA DE [A] ARAGON\n## Verso 1\nOKAL...\nNO HAY COSA QUE MAS ME [E] JODA QUE PASEAR CUANDO [A] LLUEVE\nNO HAY COSA QUE MAS ME [E] JODA QUE PASEAR CUANDO [A] LLUEVE\nUNA BOTELLA SIN [D] VINO, UNA CAMA [E] SIN [A] MUJERES\nY AL LLEGAR AL CHAMINADE, [E] QUE MI NOVIA TENGA EL [A] MES\nOKAL...\nSE LIBRE ME CAGO EN LA, ES [A] LA COMPRESA, ME CAGO EN LA\nQUE MAS [E] ABSORBE Y MENOS [A] PESA\nSE LIBRE ME CAGO EN LA, ES [A] LA COMPRESA, ME CAGO EN LA\nQUE USAMOS [E] TODOS CUANDO NOS [A] LLEGA\nOKAL...    (TIRA DE LA CUERDA, CHINPUN)\n"
+  },
+  {
+    "id": "ondas-do-douro",
+    "title": "Ondas do Douro",
+    "artist": "Popular",
+    "key": "D",
+    "capo": 7,
+    "tempo": 100,
+    "tags": [
+      "portugués",
+      "popular",
+      "tradicional"
+    ],
+    "file": "canciones/ondas-do-douro.md",
+    "content": "---\ntitle: \"Ondas do Douro\"\nartist: \"Popular\"\nkey: \"D\"\ncapo: 7\ntempo: 100\ntags: [\"portugués\", \"popular\", \"tradicional\"]\n---\n\n## Verso 1\nIntro = 1ª [D] [Bm] [Em] [A7] [D7] [G] [Gm] [D] [A] [D]\n\n[D] [Bm] [Em] /[A7] [D/D] [D7] [G] -[Gm]/ [D] [A] [D] [F]\nLinda donzela vem à janela\nQue a tuna passa\nOuve este canto que o teu encanto\nEnche de graça\nOlha p'ra lua que a noite é tua\nE o trovador\nEnamorado canta enlevado\nTrovas de amor.\n\n[Bm] [F#]/ [Bm] [B7] [Em] [Bm] [F#] [B] [A]\nSão teus cabelos\nOndas que o Douro leva pró mar\nLento embalo de melodia que faz sonhar\nBarcos Rabelos\nFeitos da esp’rança de um teu olhar\nE a tuna ronda\nJunto à Ribeira p'ra te cantar.\n\n[D] [Bm] [Em] /[A7] [D/D] [D7] [G] -[Gm]/ [D] [A] [D] [F]\nLinda donzela, vem à janela\nQue a tuna passa\nOuve este canto, que o teu encanto\nEnche de graça\nOlha p’ra lua que a noite é tua\nE o trovador\nEnamorado canta enlevado\nTrovas de amor.\n\n[Bm] [F#]/ [Bm] [B7] [Em] [Bm] [F#] [B] [A]\nLevo nos olhos a tua imagem brando fulgor\nLevo a saudade deixo esta trova ao teu amor\nPõe um sorriso, não te entristeças se a tuna parte\nQue o estudante eterno amante virá cantar-te.\n\n[D] [Bm] [Em] /[A7] [D/D] [D7] [G] -[Gm]/ [D] [A] [D] [Gm]/ [D] [A] [D]\nLinda donzela vem à janela\nQue a tuna passa\nOuve este canto que o teu encanto\nEnche de graça\nOlha p'ra lua que a noite é tua\nE o trovador\nEnamorado canta enlevado\nTrovas de amor.\nEnamorado, canta enlevado\nTrovas de amor.\n"
   },
   {
     "id": "oracion-del-remanso",
@@ -4645,6 +6099,21 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Pedro Navaja\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"A\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n[F#m]                               [B7]\nMIRA Y SONRIE Y EL DIENTE [E] DE ORO VUELVE A BRIL\n[Db7]\nMIENTRAS CAMINA [F#m] PASA LA [B7] VISTA DE ESQUINA\n## Verso 1\nESQUINA\nNO SE VE UN [F#m] ALMA ESTA DESIERTA [B7] TOA LA AVENI\n[Db7]\nCUANDO DE PRONTO [F#m] ESA [B7] MUJER SALE DEL ZAGUÁN\n[F#m]                         [B7]\nY PEDRO NAVAJA APRIETA [E] EL PUÑO DENTRO´L GABAN\nFA                                                  RE7                        S\n-[C7]\nRO NAVAJA\nIm-MIRA PA UN LADO MIRA PAL OTRO Y NO VE A NADIE\n[C7] Y A LA [Gm] CARRERA PERO SIN [C7] RUIDO CRUZA LA [F] CALLE\nY MIENTRAS [D7] TANTO, EN LA OTRA [Gm] ACERA, [C7] VA ESA MUJER\nINAR                 SOLm                                 DO7\nREFUNFUÑANDO PUES NO [F] HIZO PLATA CON QUE COMER\n[D7]\nMIENTRAS CAMINA [Gm] DEL VIEJO [C7] ABRIGO SACA UN\nÑALREVÓLVER\nIm-                     SOLm                        DO7\nY VA GUARDANDO EN SU [F] CARTERA PA QUE NO ESTORBE\nUN 38 SMITH AND [D7] WESSON DEL [C7] [Gm] ESPECIAL\nQUE CARGA [Gm] ENCIMA PA QUE LA [C7] LIBRE DE TODO [F] MAL\n[G]                                              [E7]\nY PEDRO NAVAJA PUÑAL [Am] EN [D7] MANO LE FUE PA ENCIMA\n[Am]                            [D7]\nEL DIENTE DE ORO LE [G] IBA ALUMBRANDO TOA LA\nAVENIDA\nA                                                          [E7]\nMIENTRAS REÍA EL [Am] PUÑAL [D7] HUNDÍA SIN COMPASIÓN\n[D7] [Am] VEZSOL\nCUANDO DE PRONTO SONÓ UN DISPARO COMO UN\nCAÑÓN\nA\n[A]                                                        [F#7]\nY PEDRO NAVAJA [Bm] CALLO EN LA [E7] ACERA MIENTRAS VEÍA A\nESA MUJER\n[B7]                                     [E7]\nQUE REVÓLVER EN MANO [A] Y DE MUERTE HERIDA A ÉL LE\nDECIA\n[F#7] MISIm-MI7\nCIALO QUE PENSABA:\"HOY NO ES MI DIA Y ESTOY SALÁ.\nPEDRO [Bm] NAVAJA TU ESTAS [E7] PEOR TU ESTAS EN [A] NÁ\"\nAN                                                                        FA#7\nY CREAME GENTE QUE [Bm] AUNQUE [E7] HUBO RUIDO NADIE\nLARSALIÓ\n[B7]                                   [E7]\nA NO HUBO CURIOSOS, NO [A] HUBO PREGUNTAS, NADIE\nLLORÓ\n[F#7] [E] DASIm-MI7\nSOLO UN BORRACHO CON LOS DOS CUERPOS SE\nTROPEZÓ\n[Bm]                                       [E7]\nCOGIÓ EL REVÓLVER, [A] EL [A7] PUÑAL, LOS PESOS Y SE\nOLm MARCHÓ\n[D]                             [Dm]                        [A]\nY TROPEZANDO SE FUE CANTANDO DESAFINAO\n[D]                                    [E7]\nEL CORO QUE AQUÍ LES [A] TRAJE MIRA EL MENSAJE D\nCANCION\n[F#7] LA VIDA TE DA [Bm] SORPRESAS, [E7] SORPRESAS TE DA LA VI\nPEDRO [F#7] NAVAJA, MATON DE [Bm] ESQUINA\nQUIEN A HIERRO MATA [E7] A HIERRO [A] TERMINA\n[F#7]                     [Bm]                  [E7]\nLA VIDA TE DA SORPRESAS, [A] SORPRESAS TE DA LA VI\n[F#7]                    [Bm]                 [E7]\nMIRA PEDRITO PISABA [A] FUERTE PERO HOY SE ACABÓ\nSUERTE\n[F#7]                       [Bm]                 [E7]\n[A]\nLA VIDA TE DA SORPRESAS, SORPRESAS TE DA LA VIDA\nVAYA CARNADA [F#7] QUE [Bm] PUSISTE\n[E] QUERÍAS UNA [E7] SARDINA Y PESCASTE UN [A] TIBURÓN\n[E7] [Bm] [F#7] [A] DALA\nLA VIDA TE DA SORPRESAS, SORPRESAS TE DA LA VIDA\nANDA [F#7] PEDRITO CAMINA CON [Bm] PESCAO\nANDA [E7] PEDRITO CAMINA [A] BACALAO\n[E7] [Bm] [F#7] DALA\nLA VIDA TE DA SORPRESAS, SORPRESAS TE DA LA VIDA\nTU SE ACABÓ\n"
   },
   {
+    "id": "peraj",
+    "title": "Peraj (פרח)",
+    "artist": "Popular",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "hebreo",
+      "balada",
+      "popular"
+    ],
+    "file": "canciones/peraj.md",
+    "content": "---\ntitle: \"Peraj (פרח)\"\nartist: \"Popular\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"hebreo\", \"balada\", \"popular\"]\n---\n\n## Transliteración\n[C] [Dm] [G7] [C] (2)\nSham beafar utjelet,\nJelkat shalom yEshná\nNumi, peraj, numi,\nNumi yaldá ktaná\n\n[Am] [Dm] [G7] [C] (2)\nEt hajaim, lakju laj,\nHo miljamot kdoshot\nMalaajim baju laj,\nBeeinaim, yaveshot\n\n[G] [Am] [D] [G] (2)\nEt jiujej tinoket, kavrú baadamaá\nEj someaj sheket, mitoj amehumá.\nMi shelajats al hedek,\nDam et libó majtim\nBemiljamot letsedek\nGam yeladim metim\n\n[Am] [Dm] [G7] [C]\nEt hajaim, lakju laj,\nHo miljamot kdoshot\nMalaajim baju laj,\nBeeinaim, yaveshot\n\n[G] [Am] [D] [G] (2)\nSham beafar utjelet,\nJelkat shalom yashná\nNumi, peraj, numi,\nNumi yaldá ktaná.\n\n## Original\n[C] [Dm] [G7] [C] (2)\nשם, בעפר ותכלת\nחלקת שלום ישנה\nנומי פרח, נומי\nנומי ילדה קטנה\n\n[Am] [Dm] [G7] [C]\n\nאת החיים לקחו לך\nהו, מלחמות קדושות\nמלאכים בכו לך\nבעיניים יבשות\n\n[C] [Dm] [G7] [C] (2)\n\nאת חיוכך, תינוקת\nקברו באדמה\nאיך צומח שקט\nמתוך המהומה\n\nמי שלחץ על הדק\nדם את ליבו מכתים\nבמלחמות לצדק\nגם ילדים מתים\n\n[Am] [Dm] [G7] [C]\nאת החיים לקחו לך\nהו, מלחמות קדושות\nמלאכים בכו לך\nבעיניים יבשות\n\n[C] [Dm] [G7] [C] (2)\nשם, בעפר ותכלת\nחלקת שלום ישנה\nנומי פרח, נומי\nנומי ילדה קטנה\n"
+  },
+  {
     "id": "perfect",
     "title": "Perfect",
     "artist": "Ed Sheeran",
@@ -4746,6 +6215,22 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/pin-pirivi-pin-pin.md",
     "content": "---\ntitle: \"Pin piriví pin pin\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"D\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\nA MI ME GUSTA EL PIN PIRIVI [G] PIN PIN,\nDE LA BOTA [A] EMPINAR, PARAVA [D] PAN PAN.\nCON EL PIN PIRIVI [D] PIN PIN,\nCON EL PAN PARAVA [G] PAN PAN,\nA QUIEN [A] NO LE GUSTE EL [D] VINO\nES UN [D] [A] ANIMAL,\nES UN [D] [A] ANIMAL.\nCUANDO [D] YO ME MUERA TENGO YA [G] DISPUESTO\n[A] EN EL TESTAMENTO [D] QUE ME HAN DE [D] [A] ENTERRAR,\nQUE ME HAN DE [D] [A] ENTERRAR,\nEN UNA [D] BODEGA, AL PIE DE [G] UNA CUBA,\n[A] CON UN GRANO DE UVA [D] EN EL [A] PALADAR,EN [D] EL [D] [A] PALADAR.\n## Verso 1\nA MI ME GUSTA...\n[D] POBRECITOS LOS [G] BORRACHOS\nQUE ESTAIS EN [A] EL CAMPOSANTO [D] (BIS).\n[G] QUE DIOS OS TENGA EN LA [A] GLORIA\nPOR HABER BEBIDO TANTO [D] (BIS).\nAPAGA [A] LUZ, MARILUZ, APAGA [D] LUZ,\nQUE YO NO [A] PUEDO VIVIR CON TANTA [D] LUZ;\nLOS [D] BORRACHOS [D] EN EL [D] CEMENTERIO [A] [D] [D] JUEGAN [A] AL [D] [A] [D] [A] MUS.\n"
+  },
+  {
+    "id": "po-poleka",
+    "title": "Po-poleka (По-полека)",
+    "artist": "Stefan Valdobrev",
+    "key": "Bm",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "búlgaro",
+      "rock",
+      "pop",
+      "2010s"
+    ],
+    "file": "canciones/po-poleka.md",
+    "content": "---\ntitle: \"Po-poleka (По-полека)\"\nartist: \"Stefan Valdobrev\"\nkey: \"Bm\"\ncapo: 0\ntempo: 100\ntags: [\"búlgaro\", \"rock\", \"pop\", \"2010s\"]\n---\n\n## Transliteración\n[Bm]                                    [Em]                       [F#]\nTrǎgvam na tam kǎdeto, niama pǎt ilí, pǎteka, biaga sveta no nie, shte ia karamé, poleka.\n[Bm]                                  [Em]               [F#]\nSiadame pred vǎlnite, i na piasǎka s kitara, bara e do moreto, i moreto e do bara.\n\n[Bm]\nVremeto letí, vse po-daleko, níe go sledim, no po-poleka.\n[Em]                                      [F#]\nChorlavi glaví, kato pirati, peem i chakamé, zorata.\n[Bm]\nVremeto letí, vse po-daleko, níe go sledim, no po-poleka.\n[Em]                                 [F#]\nOgǎnia gorí, lunata miga, i zasega tová, mi stiga.\n[Bm]                               [Em]                       [F#]\nUtroto bez alarma, e kato nebé bez oblak, niakoy e sprial zemiata, a bedrata ti, sa topli.\n[Bm]                                  [Em]               [F#]\nGledame kǎm vǎlnite, i na piasǎka s kitara, bara e do moreto, i moreto e do bara.\nZabavi, zabavi... Po-poleka (4)\n\n## Original\n[Bm]                                    [Em]                 [F#]\nТръгвам на там където, няма път или пътека, бяга света но ние, ще я караме полека\nСядаме пред вълните, и на пясъка с китара, бара е до морето, и морето е до бара\n\nВремето лети, все по-далеко, ние го следим, но по-полека\nЧорлави глави, като пирати, пеем и чакаме зората\nВремето лети, все по-далеко ние го следим, но по-полека\nОгъня гори, луната мига, и засега това, ми стига\n\nУтрото без аларма, е като небе без, облак, някой е спрял земята, а бедрата ти са топли\nГледаме към вълните, и на пясъка с китара, бара е до морето, и морето е до бара\n\nВремето лети, все по-далеко, ние го следим, но по-полека\nЧорлави глави, като пирати, пеем и чакаме зората\nВремето лети, все по-далеко ние го следим, но по-полека\nОгъня гори, луната мига, и засега това, ми стига\n\nЗабави, забави... По-полека (4)\n"
   },
   {
     "id": "popurri-canario",
@@ -4853,6 +6338,36 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Princesas\"\nartist: \"Pereza\"\nkey: \"G\"\ncapo: 0\ntempo: 120\ntags: [\"rock\", \"pop\", \"español\", \"2000s\"]\n---\n\n## Intro\n[G] [D] [Em] [C] (x2)\n\n## Verso 1\n[G] Sigo buscando una sonrisa de repente en un bar,\nUna calada de [D] algo que me pueda colocar,\nUna película que con[Em]siga hacerme llorar, ahá... [C]\n[G] Cambiar un \"no me creo nada\" por \"te quiero, chaval\",\nCualquier excusa, una cho[D]rrada, es buena para brindar,\nSoltar en una carca[Em]jada todo el aire y después respi[C]rar.\n\n## Pre-Coro\n[Em] Sentirme como una co[D]lilla entre unos labios al fu[C]mar,\n[Em] Colgado de tu pelo [D] rojo que me va a matar... [C] [D]\n\n## Coro\nDe prin[G]cesas que buscan tipos que coleccio[D]nar\nA los pies de su [Em] cama, eres algo que he olvi[C]dado ya.\nDe prin[G]cesas que buscan tipos que coleccio[D]nar\nEn el fondo del [Em] vaso, me parece que te [C] vi pasar.\n\n## Verso 2\n[G] Ando silbando, me paro con la gente a charlar,\nMe tomo algo, son[D]río y me lo vuelvo a tomar,\nEscucho música [Em] y me pongo a bailar. [C]\n[G] Sigo flipando cuando veo mi cara en el As,\nÚltimamente las [D] cosas cambian cada vez más,\nA veces pienso que algo [Em] malo viene detrás. [C]\n\n## Pre-Coro\n[Em] Sentirme como una co[D]lilla entre unos labios al fu[C]mar,\n[Em] Colgado de tu pelo [D] rojo que me va a matar... [C] [D]\n\n## Coro Final\nDe prin[G]cesas que buscan tipos que coleccio[D]nar\nA los pies de su [Em] cama, eres algo que he olvi[C]dado ya.\nDe prin[G]cesas que buscan tipos que coleccio[D]nar\nEn el fondo del [Em] vaso, me parece que te [C] vi pasar... [G]\n"
   },
   {
+    "id": "promeny",
+    "title": "Proměny",
+    "artist": "Čechomor",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "checo",
+      "folk",
+      "tradicional"
+    ],
+    "file": "canciones/promeny.md",
+    "content": "---\ntitle: \"Proměny\"\nartist: \"Čechomor\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"checo\", \"folk\", \"tradicional\"]\n---\n\n## Verso 1\n[Am] [G] [C]/_ [E7] [Am]/ [G] [C] [G] [C]/[Dm] [E] [Am]\nDarmo sa ty trápíš, můj milý synečku,\nnenosím já tebe, nenosím v srdéčku.\nPřece tvoja ne-bu-du, ani jednu hodinu.\n"
+  },
+  {
+    "id": "quant-e-bello-lu-primmo-ammore",
+    "title": "Quant'è bello lu primmo ammore",
+    "artist": "Popular",
+    "key": "D",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "popular",
+      "tradicional"
+    ],
+    "file": "canciones/quant-e-bello-lu-primmo-ammore.md",
+    "content": "---\ntitle: \"Quant'è bello lu primmo ammore\"\nartist: \"Popular\"\nkey: \"D\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"popular\", \"tradicional\"]\n---\n\n## Verso 1\n(Toni Santagata)\n\n[D] [A7] [D]\nA lu balcone mio ce so' li rose\nA la fenestra tua li corn' appese\nQuant'è bello lu primmo ammore\nLu secondo è cchiù bello ancor\n\nE si' le corna tue fossero bandiere\nSarebbe tutti i giorni festa nazionale\nQuant'è bello lu primmo ammore…\n\nE si le corna tua fossero lampioni\n'Nta la casa tua che illuminazione.\nQuant'è bello lu primmo ammore…\n\nE si le corna tue fossero, frasche\n'Nta na casa tua ce sarria nu bosche.\nQuant'è bello lu primmo ammore…\n\nLu vi, lu vi, lu vi ca mo se ne vene\nco' 'a sigaretta 'mmocca va facendo 'o scemo.\nQuant'è bello lu primmo ammore…\n\nMari', Mari', Mari', nuje ci amma fa' 'na risa\nNuie ci amma fa' 'na balla senza la cammisa.\nQuant'è bello lu primmo ammore…\n\nChi è uomo è sempre uomo disse Bracalone\nIl giorno che la moglie ci fece 'nu mazziatone\nQuant'è bello lu primmo ammore…\n\nTiene le gambe dritte comme 'na brocca\nCe po' passa 'nu cane co' la scopa in bocca\nQuant'è bello lu primmo ammore…\n\nTe voglio fa' l'augurio da qua a Foggia\nPozza campa' cent'anne, l'ultim'iuorno è oggi\nQuant'è bello lu primmo ammore…\n\nTi sei messo la vesta bianca\nQuanno cammini, fai 'ndringhe e 'ndranghe\nQuant'è bello lu primmo ammore…\n\nTe si' misa na vesta rossa\nQuanno camine se vecono 'e cosce\nQuant'è bello lu primmo ammore…\n\nTe faccio fa' la fine de lu castreto\nPrima nasce cornuto e po' more ammazzeto\nQuant'è bello lu primmo ammore…\n\nTi faccio fa' la fine de lu figliulo\nPrima la piglia 'n capa e poi la piglia 'n\nE poi la piglia 'n, e poi la piglia 'n\nPiglia 'n, piglia 'n e\nQuant'è bello lu primmo ammore\nLu secondo è cchiù bello ancor (2)\n"
+  },
+  {
     "id": "que-nadie-sepa-mi-sufrir",
     "title": "Que nadie sepa mi sufrir",
     "artist": "Ángel Cabral",
@@ -4897,6 +6412,22 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/querria.md",
     "content": "---\ntitle: \"Querría\"\nartist: \"El Kanka\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"canción de autor\", \"rumba\", \"poético\"]\n---\n## Intro\n[Am] [Dm] [E] [Am] (2)\n\n[Am] Querría, sujetarte las mañanas hacer malabarismos, con tu voz y con mi voz\n[Dm] Querría abrirte, todas las ventanas pa que nos diese, [E] la brisa del mar en el [Am] colchón\n\n[Dm] [Am] [E] [Am] (2)\n[Dm] Querría, festejar tus alegrías, sufrir tus melancolías y besarte en el, [Am] corazón\n[E] Querría guardar esta melodía y escribirte una canción con todo lo que, [Am] querría\n\n[E] [Am] (4[)/] [Dm] [Am] [E] [Am] (2)\n[E] Si yo pudiera, si me dejaras\nSi me atreviera, si el cielo hablara\nTe diría que pierdo las ganas de odiar\nSi acomodo mis pasos a tu caminar\nY que el mundo contigo se ve, menos enfermo\nQue ya es primavera en el Corte Inglés\nQue he pedido una caña y me han puesto tres\nQué va a ser que se ha puesto de moda\nEl [Am] amor, otra vez\n\n[Am] Querría, traducirte la mirada, pararme en tu parada, y plantarme en tu jardín\nY protagonizar tus carcajadas y que mis madrugadas fuesen todas para [E] ti\n\n[Am] [Dm] [E] [Am] (2)\n[Dm] [Am] [E] [Am] (2)\n[Dm] Querría salpimentarte los días, rebuscarte las manías, y darle armonía, a tu [Am] son\n[E] Querría, que toda la poesía se rindiera ante la rima de tu vida con la [Am] mía\n\n[E] [Am] (4[)/] [Dm] [Am] [E] [Am] (2)\n[E] Si yo pudiera, si me dejaras, si me atreviera, si el cielo hablara\nTe diría que pierdo las ganas de odiar, si acomodo mis pasos a tu caminar\nY que el mundo contigo se ve, menos enfermo\nQue ya es primavera, en el Corte Inglés,\nQue he pedido una caña y me han puesto tres\n\n[E] [Am] (3)\nQué va a ser que se ha puesto de moda el amor, otra vez (3)\n"
+  },
+  {
+    "id": "questo-piccolo-grande-amore",
+    "title": "Questo piccolo grande amore",
+    "artist": "Claudio Baglioni",
+    "key": "Em",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "balada",
+      "clásico",
+      "70s"
+    ],
+    "file": "canciones/questo-piccolo-grande-amore.md",
+    "content": "---\ntitle: \"Questo piccolo grande amore\"\nartist: \"Claudio Baglioni\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"balada\", \"clásico\", \"70s\"]\n---\n\n## Verso 1\n[Em], [D] [C]-[G](2)  (BIS)\nQuella sua maglietta fina,\nTanto stretta al punto che, m’immaginavo tutto\nE quella aria da bambina,\nChe non gliel’ho detto ma, io ci andavo matto.\n\n[G]-  [Am]  (2) [C] (2)\nE chiare sere d’estate, il mare, i giochi, le fate\nLa paura e la voglia di essere soli\nUn bacio a labbra salate, un fuoco, quattro risate\nFar l’amore giù al faro...\nTi amo davvero, ti amo ti giuro,\nTi amo, ti amo davvero\n\n[B7] [Em] [D7] [G](2)\nE lei, lei mi guardava con sospetto,\nPoi mi sorrideva e mi teneva stretto, stretto\nEd io, io non ho mai capito niente,\nVisto che ora mai non me lo levo dalla mente\n\n[G7] [C] [G] [Am] [Em] [F] [C](2) [F] [C] [F] [Em]-[F] [C] [G]\nChe lei, lei era un piccolo grande amore,\nSolo un piccolo grande amore,\nNiente più di questo... Niente più...\nMi manca da morire,\nQuel suo piccolo grande amore,\nAdesso che saprei cosa dire,\nAdesso che saprei cosa fare\nAdesso che voglio un piccolo grande amore...\n\n[Em], [D] [C]-[G](2)  (BIS)\nQuella camminata strana,\nPure in mezzo a chissà che, avrei riconosciuta\nMi diceva “sei una frana”\nMa io questa cosa qui, mica l’ho mai creduta\n\n[G]- [Am]  (2) [C] (2)\nE lunghe corse affannate in contro a stelle cadute\nE mani sempre più ansiose, e scarpe bagnate\nE le canzoni stonate, urlate al cielo lassù,\n“Chi arriva prima quel muro...!\nNon sono sicuro, se ti amo davvero,\nNon sono, non sono sicuro\n\n[B7] [Em] [D7] [G](2)\nE lei tutto ad un tratto non parlava,\nMa le si leggeva chiaro in faccia che soffriva\nEd io, io non lo so quant’ è che pianto,\nSolamente adesso me ne sto rendendo conto\n\nChe lei, lei era un piccolo grande amore…\n"
   },
   {
     "id": "quiereme",
@@ -4989,6 +6520,21 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Reloj\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"D\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n[D]-[Bm]-[Em]-[A]\n[D] RELOJ [Bm] NO MARQUES LAS [A7] [Em] HORAS\n[D] PORQUE [Bm] VOY A [A7] [Em] ENLOQUECER\n[D] ELLA [Bm] SE IRA PARA [A7] [Em] SIEMPRE\n[D] CUANDO [Bm] AMANEZCA OTRA [A7] [Em] VEZ\nNO [D] MAS NOS [Bm] QUEDA ESTA [A7] [Em] NOCHE\n[D] PARA VIVIR [Bm] NUESTRO [A7] [Em] AMOR\n[D] Y TU [Bm] TIC-TAC ME [A7] [Em] RECUERDA\n[D] MI [Bm] IRREMEDIABLE [A7] [Em] DOLOR\n[D] RELOJ [Bm] DETEN [F#m] TU [Em] [Fm] CAMINO\nPORQUE [A7] MI VIDA SE [D7] [D] APAGA\n[Em] ELLA ES LA [A7] ESTRELLA QUE [D] ALUMBRA MI [Bm] SER\n[Em] YO SIN SU [A7] AMOR NO SOY [D7] [D] NADA\n[D] DETEN [Bm] EL TIEMPO EN [F#m] TUS [Em] [Fm] MANOS\n[Em] HAZ ESTA [A7] NOCHE [D7] [D] PERPETUA\n[Em] PARA QUE [A7] NUNCA SE [D] ALEJE DE [Bm] MI\n[Em] PARA QUE [A7] NUNCA [D7] [D] AMANEZCA\n[Em] PARA QUE [A7] NUNCA [D7] [D] AMANEZCA\n[Em] PARA QUE [A7] NUNCA [D7] [D] AMANEZCA\n"
   },
   {
+    "id": "repondez-moi",
+    "title": "Répondez-moi",
+    "artist": "Francis Cabrel",
+    "key": "D",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "canción de autor",
+      "80s"
+    ],
+    "file": "canciones/repondez-moi.md",
+    "content": "---\ntitle: \"Répondez-moi\"\nartist: \"Francis Cabrel\"\nkey: \"D\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"canción de autor\", \"80s\"]\n---\n\n## Verso 1\n[D]                       [D9]               [D]               [D9]\n> RE9 XX0230\nJe vis dans une maison sans balcon, sans toiture                    SI9  X24422\n[Bm]                  [B9]                  [Bm]               [B9]\n> LA9 X02200\nOù y a même pas d'abeilles sur les pots de confiture\n[A]                 [A9]     [A]                   [A9]             [A]                         [G]\nY a même pas d'oiseaux, même pas la nature, c'est même pas une maison\n[D]               [D9]        [D]                     [D9]           [Bm]              [B9]           [Bm]                [B9]\nJ'ai laissé en passant quelques mots sur le mur du couloir qui descend au parking des voitures\n[A]                        [A9]     [A]                   [A9]            [A]                 [G]        [D]-[C]-[G]\nQuelques mots pour les grands, même pas des injures si quelqu'un les entend: répondez-moi(2)\n[Gm]                      [D]\nMon cœur a peur d'être emmuré entre vos tours de glace\n[A#]                 [A]                             [G]\nCondamné au bruit des camions qui passent\n[Gm]                      [D]\nLui qui rêvait de champs d'étoiles, de colliers de jonquilles\n[A#]             [A]                         [G]             -[D] [C]\nPour accrocher aux épaules des filles\n\n[D] [D9] (2) [Bm] [B9] (2) [A] [A9] (2) [A] [G]\nMais-le-matin vous entraîne en courant, vers vos habitudes\nEt le soir votre forêt d'antennes est branchée sur la solitude\nEt que brille la lune pleine, que souffle le vent du sud, vous, vous n'entendez pas\n[D] [D9] (2) [Bm] [B9] (2) [A] [A9] (2) [A] [G] [D] [C] [G]\nEt moi je vois passer vos-chiens-superbes aux yeux de glace\nPortés sur des coussins, que les maîtres embrassent\nPour s'effleurer la main, il faut des mots de passe\nPour s'effleurer la main: répondez-moi (2)\n\n[Gm] [D]/ [A#] [A] [G] (2) -[D] [C]\nMon cœur a peur de s'enliser dans aussi peu d'espace\nCondamné au bruit des camions qui passent\nLui qui rêvait de champs d'étoiles et de pluies de jonquilles\nPour s'abriter aux épaules des filles\n[D] [D9] (2) [Bm] [B9] (2) [A] [A9] (2) [A] [G]\nMais la dernière des fées cherche sa baguette magique\nMon ami, le ruisseau dort dans-une bouteille en plastique\nLes saisons se sont arrêtées aux pieds des arbres synthétiques : il n'y a plus que moi\n\n[D]                              [D9]              [D]        [D9]\nEt moi je vis dans une maison sans balcon, sans toiture….\n"
+  },
+  {
     "id": "resistire",
     "title": "Resistiré",
     "artist": "Dúo Dinámico",
@@ -5003,6 +6549,21 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/resistire.md",
     "content": "---\ntitle: \"Resistiré\"\nartist: \"Dúo Dinámico\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"pop\", \"clásico\", \"español\", \"80s\"]\n---\n## Intro\n[Am] [Dm] [G] [C] / [Am] [Dm] [E7] [Am]\n\n[Am] Cuando pierda todas las partidas\n[Dm] Cuando duerma con la soledad\n[G] Cuando se me cierren las salidas\n[C] Y la noche no me deje en [Am] paz\n[Am] Cuando sienta miedo del silencio\n[Dm] Cuando cueste mantenerse en pie\n[G] Cuando se rebelen los recuerdos\n[C] Y me pongan contra la [E7] pared\n\n[Am] [Dm] / [G] [C] [E7] / [Am] [E7] [Am](2) [E7]\n[Am] Resistiré, erguido frente a todos\n[Dm] Me volveré de hierro para endurecer la [G] piel\nY aunque los [C] vientos\nDe la vida [E7] soplen fuerte\n[Am] Soy como el junco que se dobla,\nPero siempre sigue en [E7] pie\n[Am] Resistiré, para seguir viviendo\n[Dm] Soportaré, los golpes y jamás me [G] rendiré\nY aunque los [C] sueños se me rompan en pedazos\n[Am] Resistiré, [E7] resistiré\n\n[Am] [Dm] [G] [C] / [Am] [Dm] [E7] [Am]\n[Am] Cuando el mundo pierda toda magia\n[Dm] Cuando mi enemigo sea yo\n[G] Cuando me apuñale la nostalgia\n[C] Y no reconozca ni mi [Am] voz\n[Am] Cuando me amenace la locura\n[Dm] Cuando en mi moneda salga cruz\n[G] Cuando el diablo pase la factura\n[E7] O si alguna vez me falta tú\n"
+  },
+  {
+    "id": "rimmel",
+    "title": "Rimmel",
+    "artist": "Francesco De Gregori",
+    "key": "G",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "canción de autor",
+      "70s"
+    ],
+    "file": "canciones/rimmel.md",
+    "content": "---\ntitle: \"Rimmel\"\nartist: \"Francesco De Gregori\"\nkey: \"G\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"canción de autor\", \"70s\"]\n---\n\n## Verso 1\nIntro: [G] [Am] [Bm] [C] (2)\n\n[G]/ [C]-[D]-[G]/[Em] [Bm]-[C]-[D]-[G]/[Am] [Bm] [C]\n[G] [D] (2)\nE qualcosa rimane,\nFra le pagine chiare e le pagine scure,\nE cancello il tuo nome dalla mia facciata\nE confondo i miei alibi e le tue ragioni\nI miei alibi e le tue ragioni.\nChi mi ha fatto le carte, mi ha chiamato vincente\nMa uno zingaro è un trucco, è un futuro invadente,\nFossi stato un po’ più giovane,\nL'avrei distrutto con la fantasia,\nL'avrei stracciato con la fantasia.\n\n[Em]/ [Bm]/ [C]_ /[G]/ [Em]/ [Bm]/ [C] [D]/ [C] [D]\nOra le tue labbra puoi spedirle\nA un indirizzo nuovo\nE la mia faccia, sovrapporla\nA quella di chissà chi altroo…\nAncora i tuoi quattro assi,\nBada bene, di un colore solo.\nLi puoi nascondere o giocare come vuoi,\nO farli rimanere buoni amici come noi.\n\n[G] [Am] [Bm] [C] (2)\n\n[G]/ [C]-[D]-[G]/[Em] [Bm]-[C]-[D]-[G]/[Am] [Bm] [C]\n[G] [D] (2)\nSanta voglia di vivere\nE dolce Venere di Rimmel.\nCome quando fuori pioveva e tu mi domandavi\nSe per caso avevo ancora quella foto\nIn cui tu sorridevi e non guardavi.\nEd il vento passava\nSul tuo collo di pelliccia e sulla tua persona\nE quando io, senza capire, ho detto sì.\nHai detto \"È tutto quel che hai di me\".\nÈ tutto quel che ho di te.\n\n[Em]/ [Bm]/ [C]_ /[G]/ [Em]/ [Bm]/ [C] [D]/ [C] [D]\nOra le tue labbra puoi spedirle\nA un indirizzo nuovo.\nE la mia faccia, sovrapporla\nA quella di chissà chi altroo…\nAncora i tuoi quattro assi,\nBada bene, di un colore solo.\nLi puoi nascondere o giocare con chi vuoi,\nO farli rimanere buoni amici come noi.\n"
   },
   {
     "id": "rio-manso",
@@ -5168,6 +6729,21 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Sailing\"\nartist: \"Rod Stewart\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"rock\", \"balada\", \"70s\", \"classic\", \"inglés\"]\n---\n\n## Intro\n[C] [Am] [F] [C] [Dm] [Am] [Dm] [G]\n\n## Verso 1\nI am [C] sailing, I am [Am] sailing home a[F]gain 'cross the [C] sea\nI am [D] sailing stormy [Am] waters, to be [Dm] near you, to be [C] free [G]\n\n## Verso 2\nI am [C] flying, I am [Am] flying like a [F] bird 'cross the [C] sky\nI am [D] flying passing [Am] high clouds, to be [Dm] with you, to be [C] free [G]\n\n## Verso 3\nCan you [C] hear me, can you [Am] hear me, through the [F] dark night far a[C]way?\nI am [D] dying, forever [Am] crying, to be [Dm] with you; who can [C] say? [G]\n\n## Verso 4\nWe are [C] sailing, we are [Am] sailing home a[F]gain 'cross the [C] sea\nWe are [D] sailing stormy [Am] waters, to be [Dm] near you, to be [C] free [G]\nOh Lord, to be [Dm] near you, to be [C] free\n"
   },
   {
+    "id": "samaya-lyubimaya-pesnya",
+    "title": "Samaya Lyubimaya Pesnya (Самая любимая песня)",
+    "artist": "Oleg Mityaev",
+    "key": "Dm",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "ruso",
+      "canción de autor",
+      "folk"
+    ],
+    "file": "canciones/samaya-lyubimaya-pesnya.md",
+    "content": "---\ntitle: \"Samaya Lyubimaya Pesnya (Самая любимая песня)\"\nartist: \"Oleg Mityaev\"\nkey: \"Dm\"\ncapo: 0\ntempo: 100\ntags: [\"ruso\", \"canción de autor\", \"folk\"]\n---\n\n## Transliteración\n[Dm] [Gm] [A7] [Dm]/ [Gm] [A] [Dm]/ [Gm] [C] [F]/ [Gm] [Dm] [Gm] [A]\nSamayú liubimayú, ty buylá mayeyu\nYa sheptal tibiá va sñé, ya s taboy vstaval\nYa za kraskami jadil zholtuyu al.leyu\nI v marrozy na stiklié, ziuki risaval\n\n[Dm] [Gm] [A7] [Dm] / [Gm] [C] [F] [A7] (2)\nProsiñ atrazhalas vsierkale akonam\nBuytsvietal at azhidaña lies\nOsiñ svoya adriab vershila pa zakonam\nNie suliá sabuiti i chudies\n\n[Dm] [Gm] [A] [Dm]/ [Gm] [A] [Dm]/ [Gm] [C] [F]/ [Gm] [Dm] [Gm] [A]\nA toy nochu ya bradil, pa pustomu goradu\nSabirraya pauzi, da askolki dña\nA vitrá da pietujof, fsió igrali s voranam,\nDa sluchaina s listiamí, priniesli tibiá\n\n## Original\n[Dm]  [Gm] 11 11 10\n\n[Dm]              [Gm]         [A7]                  [Dm]\nСамою любимою ты была моею.\n[Gm]               [A7]                         [Dm]\nЯ шептал тебя во сне, я с тобой вставал,\n[Gm]               [C]                       [F]\nЯ за красками ходил в желтую аллею\n[Gm]                 [Dm]               [Gm]                [A7]\nИ в морозы на стекле звуки рисовал.\n\n[Dm]             [Gm]                         [A]                 [Dm]\nПросинь отражалась в зеркале оконном,\n[Gm]                      [C]                      [F]         [A7]\nВыцветал от ожиданья лес.\n[Dm]         [Gm]                           [A]                 [Dm]\nОсень свой обряд вершила по законам,\n[Gm]                 [C]                    [F]     [A7]\nНе суля событий и чудес.\n\n[Dm]                  [Gm]                [A7]                  [Dm]\nА той ночью я бродил по пустому городу,\n[Gm]          [A7]                   [Dm]\nСобирая паузы, да осколки дня,\n[Gm]               [C]                       [F]\nА ветра до петухов все играли с вороном,\n[Gm]                       [Dm]                [Gm]                [A7]\nДа случайно с листьями принесли тебя\n"
+  },
+  {
     "id": "san-benito",
     "title": "San Benito",
     "artist": "Tuna de Filosofía y Letras de Málaga",
@@ -5194,6 +6770,38 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/san-cayetano.md",
     "content": "---\ntitle: \"San Cayetano\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n[C]-[G]-[C] (bis)\nHAY UN LUGAR [C] EN EL MUNDO\nDONDE DIOS PUSO LA [G] MANO,\nMADRID SE LLAMA [F] ESE SITIO\nY ES EN MADRID LA [G] VERBENA\nMAS CHULA DE SAN [C] CAYETANO.\nLAS CALLES [C] ENGALANADAS,\nLA [C] CORRALA, QUE [F] EMOCION,\nRECUERDAN [G] TIEMPOS [C] PASADOS\nCON EL [G] CHOTIS VERBENERO Y [C] CHULAPON.\nVERBENAS Y [C] VERBENAS,\nLAS MAS [G] CHIPEN,\n## Verso 1\nCHAVALAS DE ESTE BARRIO\nSON LAS QUE ESTAN [C] FETEN.\nVERBENAS Y [C] VERBENAS,\nLAS MAS [F] [C7] CHIPEN,\nCOHETES, COHETES [C] VERBENEROS\nY A BAILAR [G] A LA [C] QUERMES.\n[C]-[G]-[C] (bis)\nVERBENAS..\n"
+  },
+  {
+    "id": "sapore-di-sale",
+    "title": "Sapore di sale",
+    "artist": "Gino Paoli",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "balada",
+      "clásico",
+      "60s"
+    ],
+    "file": "canciones/sapore-di-sale.md",
+    "content": "---\ntitle: \"Sapore di sale\"\nartist: \"Gino Paoli\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"balada\", \"clásico\", \"60s\"]\n---\n\n## Verso 1\n[C] [Am] /[Dm7] [G7] /[Em] [Am]/ [Dm7] [G7]\nSapore di sale, sapore di mare\nChe hai sulla pelle, che hai sulle labbra\nQuando esci dall’acqua e ti vieni a sdraiare\nVicino a me, vicino a me.\nSapore di sale, sapore di mare\nUn gusto un po’ amaro, di cose perdute\nDi cose lasciate lontano da noi\nDove il mondo è diverso, diverso da qui.\n\n_[F] [Bm7]/5* [Em]-[Am]/_[Dm7] [G7] [C]\nQui il tempo e dei giorni che passano pigri\nE lasciano in bocca il gusto del sale.\n_[F] [Bm7]/5* [Em]-[Am]/_[Dm7] [G7]\nTi butti nell’acqua e mi lasci a guardarti\nE rimango da solo, nella sabbia e nel sole.\n\n[C] [Am] [Dm7] [G7] / [Em] [Am] [Dm7] [C]\nPoi torni vicino e ti lasci cade re\nCosì sulla sabbia e nelle mie braccia;\nE mentre ti bacio, sapore di sale,\nE mentre ti bacio, sapore di sale\nSapore di mare, sapore di te\n\n[C] [Am] /[Dm7] [G7] /[Em] [Am]/ [Dm7] [G7]\n\n_[F] [Bm7]/5* [Em]-[Am]/_[Dm7] [G7] [C]\nQui il tempo e dei giorni che passano pigri\nE lasciano in bocca il gusto del sale.\n_[F] [Bm7]/5* [Em]-[Am]/_[Dm7] [G7]\nTi butti nell’acqua e mi lasci a guardarti\nE rimango da solo, nella sabbia e nel soole.\n\n[C] [Am]/ [Dm7] [G7] / [Em] [Am] [Dm7] [C]\nPoi torni vicino e ti lasci cade re\nCosì sulla sabbia, e nelle mie braccia;\nE mentre ti bacio, sapore di sale\n[Am] [Dm7] [G7]\nSapore di mare  sapore di te\n> (,)\n\n*[Bm7]/5- x2323x\n"
+  },
+  {
+    "id": "sara-perche-ti-amo",
+    "title": "Sarà perché ti amo",
+    "artist": "Ricchi e Poveri",
+    "key": "D",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "pop",
+      "clásico",
+      "80s"
+    ],
+    "file": "canciones/sara-perche-ti-amo.md",
+    "content": "---\ntitle: \"Sarà perché ti amo\"\nartist: \"Ricchi e Poveri\"\nkey: \"D\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"pop\", \"clásico\", \"80s\"]\n---\n\n## Verso 1\n[D]_ [Bm]_ SO_ [A]\nChe confusione, sarà perché ti amo\nÈ un'emozione che cresce piano piano\nStringimi forte e stammi più vicino\nSe ci sto bene, sarà perché ti amo\n\n[D] [Bm] [G] [A]\nIo canto al ritmo del dolce tuo respiro\nÈ primavera, sarà perché ti amo\nCade una stella, ma dimmi dove siamo\nChe te ne frega, sarà perché ti amo\n\n[D] [Bm] [G] [A] [D]\nE vola, vola, si sa\nSempre più in alto si va \nE vola, vola con me\nIl mondo è matto perché\nE se l'amore non c'è\nBasta una sola canzone,\nPer far confusione, fuori e dentro di te (bis)\n\n[D] [Bm] [G] [A]\nMa, dopotutto, che cosa c'è di strano?\nÈ una canzone, sarà perché ti amo\nSe cade il mondo, allora ci spostiamo\nSe cade il mondo, sarà perché ti amo\n\n[D] [Bm] [G] [A]\nStringimi forte e stammi più vicino\nÈ così bello che non mi sembra vero\nSe il mondo è matto, che cosa c'è di strano?\nMatto per matto, almeno noi ci amiamo\n\n[D] [Bm] [G] [A] [D]\nE vola, vola, si sa\nSempre più in alto si va \nE vola, vola con me\nIl mondo è matto perché\nE se l'amore non c'è\nBasta una sola canzone,\nPer far confusione, fuori e dentro di te (bis)\n"
   },
   {
     "id": "scarborough-fair",
@@ -5590,6 +7198,52 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Sweet Home Alabama\"\nartist: \"Lynyrd Skynyrd\"\nkey: \"D\"\ncapo: 0\ntempo: 98\ntags: [\"rock\", \"southern\", \"70s\", \"classic\", \"fácil\"]\n---\n\n// El legendario riff de 3 acordes: Re - Do - Sol (D - C - G)\n## Intro\n[D] [C] [G] (x4)\n\n## Verso 1\n[D] Big wheels [C] keep on [G] turning\n[D] Carry me [C] home to see my [G] kin\n[D] Singing [C] songs about the [G] Southland\n[D] I miss [C] Alabamy once [G] again and I think it's a sin, yes\n\n## Verso 2\n[D] Well, I heard Mister [C] Young sing a[G]bout her\n[D] Well, I heard ol' [C] Neil put her [G] down\n[D] Well, I hope Neil [C] Young will re[G]member\n[D] A southern man don't [C] need him around, [G] anyhow\n\n## Coro\n[D] Sweet [C] home [G] Alabama\n[D] Where the [C] skies are so [G] blue\n[D] Sweet [C] home [G] Alabama\n[D] Lord, I'm [C] coming home to [G] you\n\n## Verso 3\n[D] In Birmin[C]gham they love the [G] Governor (boo-boo-boo)\n[D] Now we all [C] did what we could [G] do\n[D] Now Water[C]gate does not [G] bother me\n[D] Does your [C] conscience bother [G] you? Tell the truth!\n\n## Coro\n[D] Sweet [C] home [G] Alabama\n[D] Where the [C] skies are so [G] blue\n[D] Sweet [C] home [G] Alabama\n[D] Lord, I'm [C] coming home to [G] you\n\n## Verso 4\n[D] Now Muscle [C] Shoals has got the [G] Swampers\n[D] And they've been known to [C] pick a song or [G] two (yes, they do)\n[D] Lord, they [C] get me off so [G] much\n[D] They pick me up when I'm [C] feeling blue, [G] now how 'bout you?\n\n## Coro Final\n[D] Sweet [C] home [G] Alabama\n[D] Where the [C] skies are so [G] blue\n[D] Sweet [C] home [G] Alabama\n[D] Lord, I'm [C] coming home to [G] you... [D] [C] [G]\n"
   },
   {
+    "id": "t-is-moeilijk-bescheiden-te-blijven",
+    "title": "T is moeilijk bescheiden te blijven",
+    "artist": "Peter Blanker",
+    "key": "D",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "neerlandés",
+      "popular",
+      "clásico"
+    ],
+    "file": "canciones/t-is-moeilijk-bescheiden-te-blijven.md",
+    "content": "---\ntitle: \"'T is moeilijk bescheiden te blijven\"\nartist: \"Peter Blanker\"\nkey: \"D\"\ncapo: 0\ntempo: 100\ntags: [\"neerlandés\", \"popular\", \"clásico\"]\n---\n\n## Verso 1\n[D]\n't is moeilijk bescheiden te blijven\n[A7]\nWanneer je zo goed bent als ik\nZo stoer, zo charmant en zo aardig\n[D]\nDat zie je in een ogenblik.\nIk denk als ik kijk in de spiegel\n[D7]                            [G]\nDaar staat een geweldige vent\n[D]\n't is moeilijk bescheiden te blijven\n[A7]                          [D]\nVoor een kerel met zoveel talent, jaja\n\n[D]\nDe allermooiste meiden\n[A7]\nDie mij eenmaal hebben gezien\nDie vallen meteen aan m'n voeten\n[D]\nAan iedere teen minstens tien\n\nIk lig zelfs ook goed bij de mannen\n[D7]                                   [G]\nMaar dat geeft me ook al geen kick\n[D]\nWant er is er niet een op de wereld\n[A7]                                 [D]\nDie zo goed en volmaakt is als ik\n\n[D]\n't is moeilijk bescheiden te blijven\n[A7]\nWanneer je zo goed bent als ik\nZo stoer, zo charmant en zo aardig\n[D]\nDat zie je in een ogenblik.\n\nIk denk als ik kijk in de spiegel\n[D7]                            [G]\nDaar staat een geweldige vent\n[D]\n't is moeilijk bescheiden te blijven\n[A7]                          [D]\nVoor een kerel met zoveel talent, jaja\n"
+  },
+  {
+    "id": "ta-paidia-tou-peiraia",
+    "title": "Ta Paidia tou Peiraia (Τα Παιδιά του Πειραιά)",
+    "artist": "Manos Hadjidakis",
+    "key": "E",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "griego",
+      "clásico",
+      "60s"
+    ],
+    "file": "canciones/ta-paidia-tou-peiraia.md",
+    "content": "---\ntitle: \"Ta Paidia tou Peiraia (Τα Παιδιά του Πειραιά)\"\nartist: \"Manos Hadjidakis\"\nkey: \"E\"\ncapo: 0\ntempo: 100\ntags: [\"griego\", \"clásico\", \"60s\"]\n---\n\n## Verso 1\n[E]                                           [B7]\nAπ' το παράθυρό μου στέλνω ένα,\n[E]\nΔύο και τρία και τέσσερα φιλιά\nΠου φτάνουν στο λιμάνι\n[B7]                          [E]\nΈνα και δύο και τρία και τέσσερα πουλιά\n[E]                                         [B7]\nΠώς ήθελα να έχω ένα και δύο\n[E]\nΚαι τρία και τέσσερα παιδιά\n[B7]\n[E]\nΠου σαν θα μεγαλώσουν όλα\nΝα γίνουν λεβέντες για χάρη του Πειραιά\n\n[B7]              [E]                                         [B7]\nΌσο κι αν ψάξω, δεν βρίσκω άλλο λιμάνι\n[A]      [B7]                  [E]\nΤρελή να με 'χει κάνει, όσο τον Πειραιά\n[B7]                  [E]                                      [B7]\nΠου όταν βραδιάζει, τραγούδια μ' αραδιάζει\n[A]      [B7]                      [E]\nΚαι τις πενιές του αλλάζει, γεμίζει από παιδιά\n\n[E]                                   [B7]\n[E]\nAπό την πόρτα μου σαν βγω\nΔεν υπάρχει κανείς που να μην τον αγαπώ\n[B7]\nΚαι σαν το βράδυ κοιμηθώ, ξέρω πως\n[E]\nΞέρω πως θα τον ονειρευτώ\n\n[E]                                 [B7]\nΠετράδια βάζω στο λαιμό\n[E]\nΚαι μια χά-, και μια χάντρα φυλακτό\n[B7]\nΓιατί τα βράδια καρτερώ, στο λιμάνι σαν βγω\n[E]\nΚάποιον άγνωστο να βρω\n"
+  },
+  {
+    "id": "tanti-auguri",
+    "title": "Tanti auguri",
+    "artist": "Raffaella Carrà",
+    "key": "Am",
+    "capo": 7,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "pop",
+      "clásico",
+      "70s"
+    ],
+    "file": "canciones/tanti-auguri.md",
+    "content": "---\ntitle: \"Tanti auguri\"\nartist: \"Raffaella Carrà\"\nkey: \"Am\"\ncapo: 7\ntempo: 100\ntags: [\"italiano\", \"pop\", \"clásico\", \"70s\"]\n---\n\n## Verso 1\n[Am] [E7] [Am] (2)\nSe per caso cadesse il mondo\nIo mi sposto un po' più in là\nSono un cuore vagabondo\nChe di regole non ne ha\nLa mia vita è una roulette\nI miei numeri tu li sai\nIl mio corpo è una moquette\nDove tu ti addormenterai\n\n[C] [Dm] [G7] [C]       -[E7]\nMa girando la mia terra\nIo mi sono convinta che\nNon c'è odio, non c'è guerra\nQuando a letto l'amore c'è\n\n[A] [E] [A] [Bm] [A]/ [E] [C]-[F#m] [D] [A] [E] [A]\nCom'è bello far l'amore da Trieste in giù\nCom'è bello far l'amore, io son pronta e tu\nTanti auguri, a chi tanti amanti ha\nTanti auguri, in campagna ed in città\nCom'è bello far l'amore da Trieste in giù\nL'importante è farlo sempre\nCon chi hai voglia tu\nE se ti lascia lo sai che si fa\nTrovi un altro più bello che problemi non ha\n\n[Am] [E7] [Am] (2)\nTutti dicono che l'amore\nVa a braccetto con la follia\nMa per una che è già matta\nTutto questo che vuoi che sia\nTante volte l'incoscienza\nÈ la strada della virtù\nLitigare, litigare\nPer amarsi sempre di più\n\n[C] [Dm] [G7] [C]. -[E7]\nMa girando la mia terra…\n\n[A] [E] [A] [Bm] [A]/ [E] [C]-[F#m] [D] [A] //[E] [A](3)\nCom'è bello far l'amore da Trieste in giù\nCom'è bello far l'amore, io son pronta e tu\nTanti auguri, a chi tanti amanti ha\nTanti auguri, in campagna ed in città\nCom'è bello far l'amore da Trieste in giù\nL'importante è farlo sempre con chi hai voglia tu\nE se ti lascia lo sai che si fa\nTrovi un altro più bello che problemi non ha (3)\n"
+  },
+  {
     "id": "te-estoy-amando-locamente",
     "title": "Te estoy amando locamente",
     "artist": "Las Grecas",
@@ -5652,6 +7306,21 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Tears in Heaven\"\nartist: \"Eric Clapton\"\nkey: \"A\"\ncapo: 0\ntempo: 100\ntags: [\"acoustic\", \"balada\", \"90s\", \"classic\", \"inglés\"]\n---\n\n## Intro\n[A] [E] [F#m] [D] [Bm] [E] [A] (2)\n\n## Verso 1\n[A] Would you [E] know my [F#m] name [D]\nIf I [A] saw you in [E] heaven?\n[A] Would it [E] be the [F#m] same [D]\nIf I [A] saw you in [E] heaven?\n[F#m] I must be [C#m] strong [Em] and carry [F#7] on\n'Cause I [Bm] know I don't be[E7]long here in [A] heaven\n\n## Verso 2\n[A] Would you [E] hold my [F#m] hand [D]\nIf I [A] saw you in [E] heaven?\n[A] Would you [E] help me [F#m] stand [D]\nIf I [A] saw you in [E] heaven?\n[F#m] I'll find my [C#m] way [Em] through night and [F#7] day\n'Cause I [Bm] know I just can't [E7] stay here in [A] heaven\n\n## Puente\n[C] Time can [G] bring you [Am] down, time can [D] bend your [G] knees [Em] [C]\nTime can [G] break your [Am] heart, have you [D] begging [G] please, begging [E] please\n\n## Solo\n[F#m] [C#m] [Em] [F#7] [Bm] [E7] [A]\n\n## Verso 3\n[F#m] Beyond the [C#m] door, there's [Em] peace, I'm [F#7] sure\nAnd I [Bm] know there'll be no [E7] more tears in [A] heaven\n\n## Verso 4\n[A] Would you [E] know my [F#m] name [D]\nIf I [A] saw you in [E] heaven?\n[A] Would it [E] be the [F#m] same [D]\nIf I [A] saw you in [E] heaven?\n[F#m] I must be [C#m] strong [Em] and carry [F#7] on\n'Cause I [Bm] know I don't be[E7]long here in [A] heaven\n"
   },
   {
+    "id": "teorema",
+    "title": "Teorema",
+    "artist": "Marco Ferradini",
+    "key": "Em",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "pop",
+      "80s"
+    ],
+    "file": "canciones/teorema.md",
+    "content": "---\ntitle: \"Teorema\"\nartist: \"Marco Ferradini\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"pop\", \"80s\"]\n---\n\n## Verso 1\n[Em] [C] [D] 5 / [Em] [B7] [Em]\nPrendi una donna, dille che l’ami\nScrivile canzoni d’amore\nMandale rose, poesie\nDalle anche spremute di cuore\nFarla sempre sentire importante\nDalle meglio per meglio che hai\nCerca di essere un tenero amante\nSei sempre presente, risolvile i guai\n\n[Em]-[C]-[D] 3 / [Em] [B7]  [Em]\nSta sicuro che ti lascerà\nChi è troppo amato amore non da\nSta sicuro che ti lascerà\nChi meno ama è il più forte si sa\n\n[Em] [C] [D] 5 / [Em] [B7] [Em]\nPrendi una donna, trattala male\nLascia che ti aspetti per ore\nNon farti vivo quando la chiami\nFa come se fosse un favore\nFa sentire che è poco importante\nDosa bene amore e crudeltà\nCerca di essere un tenero amante,\nMa fuori da letto, nessuna pietà\n\n[Em]-[C]-[D] 3 / [Em] [B7]  [Em]\nE allora si vedrai che t’amerà\nChi è meno amato più amore ti da\nE allora si vedrai che t’amerà\nChi meno ama è il più forte, si sa\n\n[Em] [C] [D] 5/ [Em] [C] [B7]\nNo, caro amico, non sono d’accordo,\nParli da uomo ferito,\nPezzo di pane e lei se n’è andata,\nE tu non hai resistito,\nNon esistono leggi in amore,\nBasta essere quello che sei,\nLascia aperta la porta del cuore\nVedrai che una donna ce n’cerca di te\n\n[Em]-[C]-[D] 3 / [Em] [B7]  [Em]\nSenza l’amore un uomo che cos’è?\nSu questo sarai d’accordo con me\nSenza l’amore un uomo che cos’è?\nE questa è l’unica legge che c’è\n"
+  },
+  {
     "id": "the-boxer",
     "title": "The Boxer",
     "artist": "Simon & Garfunkel",
@@ -5703,6 +7372,21 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"The House of the Rising Sun\"\nartist: \"The Animals\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"folk rock\", \"classic\", \"60s\", \"himno\", \"inglés\"]\n---\n\n## Intro\n[Am] [C] [D] [F] / [Am] [E] [Am] [E]\n\n## Verso 1\nThere [Am] is a [C] house in [D] New Or[F]leans\nThey [Am] call the [C] Rising [E] Sun\nAnd it's [Am] been the [C] ruin of [D] many a poor [F] boy\nAnd [Am] God, I [E] know I'm [Am] one [C] [D] [F] [Am] [E] [Am] [E]\n\n## Verso 2\nMy [Am] mother [C] was a [D] tailor [F]\nShe [Am] sewed my [C] new blue [E] jeans\nMy [Am] father [C] was a [D] gamblin' [F] man\n[Am] Down in [E] New Or[Am]leans [C] [D] [F] [Am] [E] [Am] [E]\n\n## Verso 3\nNow the [Am] only [C] thing a [D] gambler [F] needs\nIs a [Am] suitcase [C] and a [E] trunk\nAnd the [Am] only [C] time he's [D] satis[F]fied\nIs [Am] when he's [E] on a [Am] drunk [C] [D] [F] [Am] [E] [Am] [E]\n\n## Verso 4\nOh [Am] mother, [C] tell your [D] children [F]\nNot to [Am] do what [C] I have [E] done\n[Am] Spend your [C] lives in [D] sin and mise[F]ry\nIn the [Am] House of the [E] Rising [Am] Sun [C] [D] [F] [Am] [E] [Am] [E]\n\n## Verso 5\nWell, I got [Am] one foot [C] on the [D] platform [F]\nThe [Am] other foot [C] on the [E] train\nI'm [Am] goin' [C] back to [D] New Or[F]leans\nTo [Am] wear that [E] ball and [Am] chain [C] [D] [F] [Am] [E] [Am] [E]\n\n## Verso 6\nWell, there [Am] is a [C] house in [D] New Or[F]leans\nThey [Am] call the [C] Rising [E] Sun\nAnd it's [Am] been the [C] ruin of [D] many a poor [F] boy\nAnd [Am] God, I [E] know I'm [Am] one [C] [D] [F] [Am] [E] [Am]\n"
   },
   {
+    "id": "thelo-na-me-nioseis",
+    "title": "Thelo na me nioseis (Θέλω να με νιώσεις)",
+    "artist": "Nikos Vertis",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "griego",
+      "laiko",
+      "2010s"
+    ],
+    "file": "canciones/thelo-na-me-nioseis.md",
+    "content": "---\ntitle: \"Thelo na me nioseis (Θέλω να με νιώσεις)\"\nartist: \"Nikos Vertis\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"griego\", \"laiko\", \"2010s\"]\n---\n\n## Verso 1\n[Am]              [Em]                   [Am]\nΝα 'ξερες τα βράδια πως μισώ\n[Am]              [Dm]                   [Am]\nΠου με τιμωρούν που σε 'χω χάσει\n[Am]             [Em]              [Am]\nΘέλω να σε δω το ομολογώ\n[Am]              [Em]             [Am]\nΆλλη τέτοια νύχτα ας μη περάσει\n\n[Am]                                [C]\n[Dm] [Am]       [Dm].     [F]    [Em]\nΘέλω να με νιώσεις να μη με προδώσειςR\nΘέλω να σ΄ακούω να μου λες πως μ'αγαπάς\n[Am]                                [C]\nΘέλω να με νιώσεις να μη με σκοτώσεις\n[Dm]\nΠες πως δε τελειώσαν \n[Am] [Em]         [Am]\nΌσα άρχισαν για μας\n\n[Am]              [Em]                   [Am]\nΝα 'ξερες τις ώρες πως μετρώ\n[Am]              [Dm]                   [Am]\nΣαν πληγές στο σώμα μου επάνω\n[Am]              [Em]                   [Am]\nΕίναι τόσες που έχω να σε δω\n[Am]              [Em]                   [Am]\nΚ' αν δεν έρθεις νιώθω θα πεθάνω\n\nΘέλω να με νιώσεις να μη με προδώσεις…\n"
+  },
+  {
     "id": "thinking-out-loud",
     "title": "Thinking Out Loud",
     "artist": "Ed Sheeran",
@@ -5734,6 +7418,37 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/those-were-the-days.md",
     "content": "---\ntitle: \"Those Were the Days\"\nartist: \"Mary Hopkin\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"folk\", \"pop\", \"60s\", \"classic\", \"inglés\"]\n---\n\n## Intro\n[Em] [Am] [Em] [B7]\n\n## Verso 1\n[Em] Once upon a time there was a tavern\nWhere we [Am] used to raise a glass or two\n[Em] Remember how we laughed away the hours\nAnd [B7] dreamed of all the great things we would do.\n\n## Coro\n[Em] Those were the [B7] days my [Em] friend\nWe [Am] thought they'd never [D] end,\nWe'd [G] sing and dance for[Am]ever and a day\nWe'd [Em] live the life we choose\nWe'd [B7] fight and never lose\nFor we were [Em] young and sure to have our way.\n[Am] La la la la [Em] la la, [B7] la la la la [Em] la la,\nThose were the [B7] days, oh yes, those were the [Em] days.\n\n## Verso 2\n[Em] Then the busy years went rushing by us\nWe [Am] lost our starry notions on the way\n[Em] If by chance I'd see you in the tavern\nWe'd [B7] smile at one another and we'd say:\n\n## Coro\n[Em] Those were the [B7] days my [Em] friend\nWe [Am] thought they'd never [D] end,\nWe'd [G] sing and dance for[Am]ever and a day\nWe'd [Em] live the life we choose\nWe'd [B7] fight and never lose\nThose were the [B7] days, oh yes, those were the [Em] days.\n\n## Verso 3\n[Em] Just tonight I stood before the tavern\n[Am] Nothing seemed the way it used to be\n[Em] In the glass I saw a strange reflection\n[B7] Was that lonely woman really me?\n\n## Coro\n[Em] Those were the [B7] days my [Em] friend\nWe [Am] thought they'd never [D] end,\nWe'd [G] sing and dance for[Am]ever and a day\nWe'd [Em] live the life we choose\nWe'd [B7] fight and never lose\nThose were the [B7] days, oh yes, those were the [Em] days.\n\n## Verso 4\n[Em] Through the door there came familiar laughter\nI [Am] heard your voice and heard you call my name\n[Em] Oh, my friend, we're older but no wiser\nFor [B7] in our hearts the dreams are still the same.\n\n## Coro Final\n[Em] Those were the [B7] days my [Em] friend\nWe [Am] thought they'd never [D] end,\nWe'd [G] sing and dance for[Am]ever and a day\nWe'd [Em] live the life we choose\nWe'd [B7] fight and never lose\nThose were the [B7] days, oh yes, those were the [Em] days.\n"
+  },
+  {
+    "id": "ti-amo",
+    "title": "Ti amo",
+    "artist": "Umberto Tozzi",
+    "key": "A",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "pop",
+      "clásico",
+      "70s"
+    ],
+    "file": "canciones/ti-amo.md",
+    "content": "---\ntitle: \"Ti amo\"\nartist: \"Umberto Tozzi\"\nkey: \"A\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"pop\", \"clásico\", \"70s\"]\n---\n\n## Verso 1\n[A] [F#m] [Bm] [E7] [G] [Em] [Am] [C]\n> (arpegio)\nTi amo, un soldo, ti amo, in aria, ti amo\nSe viene testa vuol dire che basta, lasciamoci\nTi amo, io sono, ti amo, un fondo un uomo\nChe non ha freddo nel cuore\nNel letto, comando io\nMa tremo davanti al tuo seno\nTi odio e ti amo\nÈ una farfalla che muore sbattendo le ali\n\nL'amore (ti amo) che a letto si fa  ti amo (2)\nPrendimi l'altra metà (ti amo, ti amo)\nOggi ritorno da lei (ti amo (4)\nPrimo Maggio, su coraggio\n\nIo ti amo e chiedo perdono, ricordi chi sono\nApri la porta a un guerriero di carta igienica\nE dammi il tuo vino leggero\nChe hai fatto quando non c'ero\nE le lenzuola di lino\nDammi il sonno di un bambino\n\nChe ‘ta, sogna cavalli e si gira è un po' di lavoro\nFammi abbracciare una donna che stira cantando\nE poi fatti un po' prendere in giro ti amo (2)\nPrima di fare l'amore (ti amo, ti amo)\nVesti la rabbia di pace e sottane sulla luce\n\nIo ti amo e chiedo perdono, ricordi chi sono\nTi amo, ti amo, ti amo, ti amo, ti amo\nDammi il tuo vino leggero\nChe hai fatto quando non c'ero\nE le lenzuola di lino\nDammi il sonno di un bambino\n\nChe ‘ta sognar (sognar) cavalli e si gira (gira)\nE un po' di lavoro, fammi abbracciare\nUna donna che stira cantando\n\nE poi fatti un po' prendere in giro (ti amo (2)\nPrima di fare l'amore (ti amo, ti amo)\nVesti la rabbia di pace e sottane sulla luce\nIo ti amo, ti amo, ti amo, ti amo, ti amo\nTi amo, ti amo, ti amo, ti amo, ti amo\nTi amo, ti amo, ti amo…\n"
+  },
+  {
+    "id": "ti-ein-afto-pou-to-lene-agapi",
+    "title": "Ti ein' afto pou to lene agapi (Τι είν' αυτό που το λένε αγάπη)",
+    "artist": "Takis Morakis / Giannis Fermanoglou",
+    "key": "Em",
+    "capo": 1,
+    "tempo": 100,
+    "tags": [
+      "griego",
+      "clásico",
+      "balada"
+    ],
+    "file": "canciones/ti-ein-afto-pou-to-lene-agapi.md",
+    "content": "---\ntitle: \"Ti ein' afto pou to lene agapi (Τι είν' αυτό που το λένε αγάπη)\"\nartist: \"Takis Morakis / Giannis Fermanoglou\"\nkey: \"Em\"\ncapo: 1\ntempo: 100\ntags: [\"griego\", \"clásico\", \"balada\"]\n---\n\n## Verso 1\n(Τάκης/ Γιάννης 1957)\n[Em] [Am]\n> #1\nΤι είν' αυτό που το λένε αγάπη\n[Em] [Am]              [Em]\nΤι είν' αυτό,        τι είν' αυτό\n[Am]\nΠου κρυφά τισ καρδιέσ οδηγεί,\n[Em]\nΚι όποιοσ το 'νιωσε το νοσταλγεί\n\n[Em]     [Am]\nΤι είν' αυτό που το λένε αγάπη\n[Em] [Am]              [Em]\nΤι είν' αυτό,        τι είν' αυτό\n[Am]\nΓέλιο δάκρυ λιακάδα βροχή\n[Em]                [B7]             [Em]\nΤησ ζωήσ μασ και τέλοσ κι αρχή\n\n[D]                [G]\nΠοτέ ποτέ κανένα στόμα\n[F#]                                [C]-[B7]\nΔεν το 'βρε και δεν το 'πε ακόμα\n\n[Em] [Am]\n> /:\nΤι είν' αυτό που το λένε αγάπη\n[Em] [Am]              [Em]\nΤι είν' αυτό,        τι είν' αυτό\n\n[Am]\nΣτο λεπτό που σου δίνει φτερά\n[Em]        [B7]          [Em]\nΚι είναι λύπη μαζί και χαρά\n\n[Em]     [Am]\nΤι είν' αυτό που το λένε αγάπη\n[Em] [Am]              [Em]\nΤι είν' αυτό,        τι είν' αυτό\n[Am]\nΚαι σε κάνει να λεσ το σκοπό\n[Em]            [B7]           [Em]\nΣ' αγαπώ, σ' αγαπώ, σ' αγαπώ. :/\n\n> *#1“24 Mim lam Mim... SI7 Mim\n> Ποτέ RE SOL FA# DO-SI7 2’26\n"
   },
   {
     "id": "tierra-canaria",
@@ -5822,6 +7537,37 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/torn.md",
     "content": "---\ntitle: \"Torn\"\nartist: \"Natalie Imbruglia\"\nkey: \"G\"\ncapo: 0\ntempo: 100\ntags: [\"pop rock\", \"90s\", \"classic\", \"inglés\"]\n---\n\n## Intro\n[G] [Bm] [C] / [Em] [D] [Bm]\n\n## Verso 1\n[G] I thought I saw a man brought to life\n[Bm] He was warm, he came around like he was [C] dignified\nHe showed me what it was to cry\n[G] Well, you couldn't be that man I adored\n[Bm] You don't seem to know, or seem to care what your [C] heart is for\nBut I don't know him anymore\n[Em] There's nothing where he used to lie, [D] the conversation has run dry\n[Bm] That's what's going on,\n\n[D] Nothing's fine, I'm [G] torn,\nI'm all out of [D] faith, this is how I [Em] feel\nI'm cold and I'm [C] shamed, lying naked on the [G] floor\nIllusion never [D] changed, into something [Em] real\nI'm wide a[C]wake, and I can see the perfect sky is [G] torn\nYou're a little [D] late, I'm already [Em] torn [D] [C]\n\n[G] So, I guess the fortune teller's right\n[Bm] Should've seen, just what was there, and not some [C] holy light\nBut you crawled beneath my veins and now\n[Em] I don't care, I had no luck, [D] I don't miss it all that much\n[Bm] There's just so many things,\n\n[D] That I can't touch, I'm [G] torn,\nI'm all out of [D] faith, this is how I [Em] feel\nI'm cold and I'm [C] shamed, lying naked on the [G] floor\nIllusion never [D] changed, into something [Em] real\n[Em] I'm wide a[D]wake, and [C] I can see the perfect sky is [Em] torn. [G] [D]\nYou're a little late, I'm already torn, Torn (Ooh, ooh-ooh, ooh)\n\n[Em] There's nothing where he used to [D] lie\nMy inspiration has [Bm] run dry, and that's what's going on. [D] Nothing's right,\n\nI'm [G] torn,\nI'm all out of [D] faith, this is how I [Em] feel\nI'm cold and I'm [C] shamed, lying broken on the [G] floor\nIllusion never [D] changed, into something [Em] real\nI'm wide a[C]wake, and I can see the perfect sky is [G] torn\nYou're a little [D] late, I'm already [Em] torn, [D] torn, [C] woah. Oh, yeah, oh, yeah (3)\n"
+  },
+  {
+    "id": "toute-la-pluie-tombe-sur-moi",
+    "title": "Toute la pluie tombe sur moi",
+    "artist": "Sacha Distel",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "pop",
+      "clásico",
+      "60s"
+    ],
+    "file": "canciones/toute-la-pluie-tombe-sur-moi.md",
+    "content": "---\ntitle: \"Toute la pluie tombe sur moi\"\nartist: \"Sacha Distel\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"pop\", \"clásico\", \"60s\"]\n---\n\n## Verso 1\n[C] [Cmaj7]/ [C7] [F] [Em7] [A7] [Em7]/ [A7] [Dm] [Dm7] ([F]-[G]) (2)\nToute la pluie tombe sur moi,\nEt comme pour quelqu’un dont les souliers sont trop étroits,\nTout va des guingois, car, toute la pluie tombe sur moi de tous les toits\nÀ chaque instant je me demande vraiment, ce qui m’arrive, ce que j’ai fait au Bon Dieu,\nOu à mes aieux pour qu’autant de pluie tombe soudain comme ça sur moi\n\n- [C] [Cmaj7]/ [F]-[Dm] [G]/ [Em7] [A7] [Dm] [Dm7] ([F]-[G] [F]-[G])\nMais je me dis, qu’au fond, j’en ai reçu bien d’autres dans ma vie,\nQue je m’en suis toujours sorti avec le sourire\n[C] [Cmaj7]/ [C7] [F] [Em7] [A7] [Em7]/ [A7] [Dm] [Dm7] ([F]-[G]) (2)\nToute la pluie tombe sur moi, ouais, mais moi je fais comme si je ne la sentais pas,\nJe ne bronche pas, car, j’ai le moral et je me dis qu’après la pluie\nVient le beau temps, et moi j’ai tout mon temps\n\n-[C] [Cmaj7]/ [F]-[Dm] [G]/ [Em7] [A7] [Dm] [Dm7] ([F]-[G] [F]-[G])\nMais je me dis, qu’au fond, j’en ai reçu bien d’autres dans ma vie,\nQue je m’en suis toujours sorti avec le sourire\n[C] [Cmaj7]/ [C7] [F] [Em7] [A7] [Em7]/ [A7] [Dm] [Dm7] ([F]-[G]) (2)\nToute la pluie tombe sur moi, ouais, mais moi je fais comme si je ne la sentais pas,\nJe ne bronche pas, car, j’ai le moral et je me dis qu’après la pluie (2)\nOui, je sais bien qu’après la pluie… vient le bon temps et moi j’ai tout mon temps (3)\n"
+  },
+  {
+    "id": "tracadinho",
+    "title": "Traçadinho",
+    "artist": "Popular",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "portugués",
+      "popular",
+      "tradicional"
+    ],
+    "file": "canciones/tracadinho.md",
+    "content": "---\ntitle: \"Traçadinho\"\nartist: \"Popular\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"portugués\", \"popular\", \"tradicional\"]\n---\n\n## Verso 1\nIntro: [C] [Dm] [A] [F] [G] [C]\n\n[C] [G] [Dm] [G] [C]\nVejo a lua duas vezes\nE o céu está a abanar\nQue diabo aconteceu\nComo é que aqui vim parar\n\n[C] [Dm] [A] [Dm] [F] [G] [C]// [E] [Am] (2) [F] [G] [C] (?)\nAs pernas estão a tremer\nIsto agora vai ser bom\nQueria cantar um fadinho\nMas não acerto com o tom\n\n[F] [G] [Em] [Am] [F] [C] [G] [C7]\nDesta vez estou mesmo à rasca\nVou-me pirar de mansinho\nNão volto aquela tasca\nNão bebo mais traçadinho (Bis)\n\n[C] [G] [Dm] [G] [C]\nTenho a guitarra partida\nEsta noite é prá desgraça\nNão conheço esta avenida\nAfinal o que se passa?\n\n[C] [Dm] [A] [Dm] [F] [G] [C]\nEsta vida é de loucos\nEsta vida é ir e vir\nPorque um homem bebe uns copos\nComeça logo a cair\n\n[F] [G] [Em] [Am] [F] [C] [G] [C7]\nDesta vez estou mesmo à rasca\nVou-me pirar de mansinho\nNão volto aquela tasca\nNão bebo mais traçadinho (Bis)\n\nNão volto àquela tasca\nNão bebo mais traçadinho\nDesta vez estou mesmo à rasca\nVou-me pirar de mansinho\n"
   },
   {
     "id": "tu-calorro",
@@ -5959,6 +7705,22 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/twist-and-shout.md",
     "content": "---\ntitle: \"Twist and Shout\"\nartist: \"The Beatles\"\nkey: \"D\"\ncapo: 0\ntempo: 124\ntags: [\"rock\", \"60s\", \"classic\", \"fácil\", \"fiesta\"]\n---\n\n// Tres acordes eternos de rock and roll: D - G - A\n\n## Intro\n[D] [G] [A]\n[D] [G] [A]\n\n## Verso 1\nWell, [D] shake it up, [G] baby, now ([A] shake it up, baby)\n[D] Twist and [G] shout ([A] twist and shout)\nC'mon, [D] c'mon, c'mon, c'mon, [G] baby, now ([A] c'mon, baby)\nCome on and [D] work it on [G] out ([A] work it on out)\n\n## Verso 2\nWell, [D] work it on [G] out, honey ([A] work it on out)\nYou know you [D] look so [G] good ([A] look so good)\nYou know you [D] got me [G] goin' now ([A] got me goin')\nJust like I [D] knew you [G] would ([A] like I knew you would)\n\n## Coro\nWell, [D] shake it up, [G] baby, now ([A] shake it up, baby)\n[D] Twist and [G] shout ([A] twist and shout)\nC'mon, [D] c'mon, c'mon, c'mon, [G] baby, now ([A] c'mon, baby)\nCome on and [D] work it on [G] out ([A] work it on out)\n\n## Puente (Ahhh... Ahhh...)\n[A] Ah... ah... [A7] ah... ah... [A] WAAAAAH!\n\n## Coro Final\nWell, [D] shake it up, [G] baby, now ([A] shake it up, baby)\n[D] Twist and [G] shout ([A] twist and shout)\nC'mon, [D] c'mon, c'mon, c'mon, [G] baby, now ([A] c'mon, baby)\nCome on and [D] work it on [G] out ([A] work it on out)\n[D] Shake it, shake it, [G] shake it, baby, [A] now\n[D] Shake it, shake it, [G] shake it, baby, [A] now\n[D] Shake it, shake it, [G] shake it, baby, [A] now... [D]\n"
+  },
+  {
+    "id": "uber-den-wolken",
+    "title": "Über den Wolken",
+    "artist": "Reinhard Mey",
+    "key": "G",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "alemán",
+      "canción de autor",
+      "folk",
+      "70s"
+    ],
+    "file": "canciones/uber-den-wolken.md",
+    "content": "---\ntitle: \"Über den Wolken\"\nartist: \"Reinhard Mey\"\nkey: \"G\"\ncapo: 0\ntempo: 100\ntags: [\"alemán\", \"canción de autor\", \"folk\", \"70s\"]\n---\n\n## Verso 1\n[G] [Am] [D] [G] (4)\nWind Nord/Ost Startbahn null drei\nBis hier hör' ich die Motoren\nWie ein Pfeil zieht sie vorbei\nUnd es dröhnt in meinen Ohren\nUnd der nasse Asphalt bebt\nWie ein Schleierstaub der Regen\nBis sie abhebt und sie schwebt\nDer Sonne entgegen\n\n[G]              [C]\nÜber den Wolken\n[D]                                          [G]\nMuss die Freiheit wohl grenzenlos sein\n[Em]                           [Am]\nAlle Ängste, alle Sorgen, sagt man\n[D]                                    [G]\nBlieben darunter verborgen und dann\n[C]                                               [G]\nWürde, was uns groß und wichtig erscheint\n[D]                                      [G]\nPlötzlich nichtig und klein\n\n[G] [Am] [D] [G] (4)\nIch seh' ihr noch lange nach\nSeh' sie die Wolken erklimmen\nBis die Lichter nach und nach\nGanz im Regengrau verschwimmen\nMeine Augen haben schon\nJenen winzigen Punkt verloren\nNur von fern klingt monoton\nDas Summen der Motoren\n"
   },
   {
     "id": "un-ano-de-amor",
@@ -6127,6 +7889,36 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Vampiro\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"D\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\n[D]-[D7]-[G]-[Gm]-[D]-[A]-[D] [D7] (BI\n[A]-[D] (bis)-[Dm]-[Dm]-[Dm]-[Dm]\nSI ESTA NOCHE, FACIENDO [Dm] UN FRIO QUE PE\nME CONTEMPLAS VESTIDO DE [A] VAMPIRO,\n## Verso 1\nNO TE CREAS QUE COBRO ALGUNA PELA\nLO QUE PASA ES QUE POR TU AMOR [Dm] SUSPIRO\nSI ESTA NOCHE ESTUDIANDO ME ENCONTRABA,\nL\nCUAL GALLINA EMPOLLABA LA LECCION;\nSI PENSABA QUE YA NO TE ACORDABAS\nDE AQUEL TUNO QUE UN DIA TE [D] RONDO\nPUESTO DE CUERVO Y COGIENDO EL INSTRUME\nDEJANDO LIBROS, [D7] APUNTES Y [G] DEMAS,\nHEMOS VENIDO A DARTE [D] TORMENTO\n[A7]\nY A VER UN MOMENTO [D7] LO BUENA QUE EST\nPUES NO TE [Gm] CREAS QUE SOMOS [D] CARADUR\nQUE SOMOS DE LA [A7] TUNA, ¡NO FALTARIA MA\n[A]-[D] (bis)-[D]-[D]-[D]-[D]\nABRE TU CORAZON, MIRA [D] CON QUE PASIO\nTE ESTOY CANTANDO, CANTANDO, CANTAN\nVAMPIRO\nS))\n[A],\n7\nMIRA CON QUE CALOR, MIRA CON QUE VALOR\n;                                                                  RE\nTE ESTOY TOCANDO, TOCANDO, TOCANDO.\n.\nCON TODA LA ILUSION ABRENOS EL PORTON,\nQUIERO BESARTE [D7] COMO NADIE HIZO [G] JAMAS;\n[D] [Gm] A7\nMIRA QUE TUNA SOLAMENTE HAY UNA\nY COMO ESTA [A] TUNA NO HAY NINGUNA [D7] [D] IGUAL.\n.                     SOLm                                  RE\nMIRA QUE TUNA SOLAMENTE HAY UNA\nNTO,Y DESPUES DE LA UNA NOS VAMOS A [D] ACOSTAR.\nm\n[D] [A] CON TODA [D] LA [D] [A] [D] [D] [D] [D] ILUSION...\n[Dm]-\nMIRA QUE [Gm] TUNA...\nAS.\nAS,[A]-[D] (bis)-[D]-[D]-[D]-[D]\n[D] MIRA QUE TUNA SOLAMENTE HAY UNA (A CAPPELLA)\nS!\n-[D]\n(10 (veces)\nY COMO ESTA TUNA NO HAY NINGUNA IGUAL. (A\nCAPPELLA)\nMIRA QUE [Gm] TUNA SOLAMENTE HAY [D] UNA\nN\n[A] Y DESPUES DE LA [A] UNA\nDO;\nNOS VAMOS A ACOSTAR. (AD [D] [A] LIBITUM) ( A [D] [D] [D] [D] CAPPELLA)\n"
   },
   {
+    "id": "varna",
+    "title": "Varna (Варна)",
+    "artist": "Tuturutka",
+    "key": "Em",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "búlgaro",
+      "pop",
+      "2020s"
+    ],
+    "file": "canciones/varna.md",
+    "content": "---\ntitle: \"Varna (Варна)\"\nartist: \"Tuturutka\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"búlgaro\", \"pop\", \"2020s\"]\n---\n\n## Verso 1\n[Em]                                               [Am]\n> A.C.\nЗалезът гори, във сърцето, нощ се спуска над морето,\n[C]               [D]                       [B7]\nВ жилите кръвта лудува, а в очите гларус плува.\n[Em]                                          [Am]\nКотва пусна ми в душата, сякъш беше във водата,\n[Em]                                [B7]                                        [E]\nВ този град, изпълнен с мъка, по настъпваща разлъка, с летните, горещи дни.\n\n[E]                        [B7]                       [E]\nВарна, морето, сините вълни, вятърът в косите, голите жени!\n[B7]                                                               [E]\nВъв Варна живота кипи чак до зори, а къпе се луната във, морските води!\n\n[Em]                     [Am]\nУтрото в мъгла се ражда, гларус с писък се обажда,\n[C]          [D]                           [B7]\nСтар рибарс лула в устата, хвърля мрежа във водата.\n[Em]                                           [Am]\nОт небето блика лава, слънцето пак се прозява,\n[Em]                                  [B7]                                          [E]\nУморени са вълните, уморени са и дните, дългите, горещи дни.\n\n[E]                        [B7]                       [E]\nВарна, морето, сините вълни, вятърът в косите, голите жени!\n[B7]                                                               [E]\nВъв Варна живота, кипи чак до зори, а къпе се луната във, морските води!\n[E]                  [B7]                                 [E]\nVarna, moreto, sinite bǎlni, biatǎrǎt f kosite, gólite zhení\n[B7]                                                         [E]\nVǎv Varna zhivota, kipí chak do zorí, a kǎpe se lunata vǎv morskite vodí!\n"
+  },
+  {
+    "id": "vem-kan-segla-forutan-vind",
+    "title": "Vem kan segla förutan vind",
+    "artist": "Popular",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "sueco",
+      "folk",
+      "tradicional"
+    ],
+    "file": "canciones/vem-kan-segla-forutan-vind.md",
+    "content": "---\ntitle: \"Vem kan segla förutan vind\"\nartist: \"Popular\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"sueco\", \"folk\", \"tradicional\"]\n---\n\n## Verso 1\n[Am] [Am7] [Dm] [Am] / [Dm] [Am] [E7] [Am]\nVem kan segla förutan vind\nVem kan ro utan åror\n/:Vem kan skiljas från vännen sin\nUtan att fälla tårar:/\n[Am] [Am7] [Dm] [Am] / [Dm] [Am] [E7] [Am]\nJag kan segla förutan vind\nJag kan ro utan åror\n//: Men ej skiljas från vännen min\nUtan att fälla tårar:// u/y/ ; å/o/; ski /sh/; ro /ru/\n"
+  },
+  {
     "id": "verde-campina",
     "title": "Verde campiña",
     "artist": "Tuna de Filosofía y Letras de Málaga",
@@ -6154,6 +7946,22 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/verde-que-te-quiero-verde.md",
     "content": "---\ntitle: \"Verde que te quiero verde\"\nartist: \"Manzanita\"\nkey: \"Em\"\ncapo: 0\ntempo: 100\ntags: [\"rumba\", \"flamenco\", \"español\"]\n---\n\n## Intro\n[Em] [E7] [Am] [D7] [G] / [C] [B7] [Em] (3)\n\n[Em] Verde que te quiero [E7] verde,\n[Am] Verde viento, verdes ramas\nEl [D7] barco sobre la mar,\nEl ca[G]ballo en la mon[C]taña [B7] [Em]\n\nVerde, [B7] que yo te quiero verde, [Em] sí, sí\nYo te quiero [B7] verde ay, [Em] ay\nYo a ti te quiero, [B7] verde [Em]\n\n[Em] Con la sombra en la cin[E7]tura,\n[Am] Ella sueña en su baranda\n[D7] Verdes ojos, negro pelo,\n[G] Su cuerpo de fría [C] plata [B7] [Em]\n\nVerde, [B7] que yo te quiero verde, [Em] sí, sí\n\n[Em] Compadre quiero cam[E7]biar\n[Am] Mi caballo por tu casa,\n[D7] Mi montura por tu espejo,\n[G] Mi cuchillo por tu [C] manta [B7] [Em]\n\nVerde, [B7] que yo te quiero verde, [Em] sí, sí\n\n[Em] Compadre vengo san[E7]grando\n[Am] Desde los puertos de cabra\n[D7] Y si yo fuera mocito,\n[G] Este trato lo ce[C]rraba [B7] [Em]\n\nVerde, [B7] que yo te quiero verde, [Em] sí, sí\n\n[Em] Compadre dónde está [E7] dime,\n[Am] Dónde está esta niña amarga\n[D7] Cuántas veces la esperé,\n[G] Cuántas veces la espe[C]raba. [B7] [Em]\n\nVerde, [B7] que yo te quiero verde, [Em] sí, sí\n\n[Em] Compadre quiero mo[E7]rir\n[Am] Decentemente en mi cama\n[D7] De acero, si puede ser,\n[G] Con las sábanas de Ho[C]landa. [B7] [Em]\n\nVerde, [B7] que yo te quiero verde, [Em] sí, sí\n\n[Em] Verde que te quiero [E7] verde,\n[Am] Verde viento, verdes ramas\nEl [D7] barco sobre la mar,\nEl ca[G]ballo en la mon[C]taña [B7] [Em]\n"
+  },
+  {
+    "id": "vesoul",
+    "title": "Vesoul",
+    "artist": "Jacques Brel",
+    "key": "Dm",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "francés",
+      "chanson",
+      "clásico",
+      "60s"
+    ],
+    "file": "canciones/vesoul.md",
+    "content": "---\ntitle: \"Vesoul\"\nartist: \"Jacques Brel\"\nkey: \"Dm\"\ncapo: 0\ntempo: 100\ntags: [\"francés\", \"chanson\", \"clásico\", \"60s\"]\n---\n\n## Verso 1\n[Am7]                      [Em7]                   [Am7]\nT'as voulu voir Vierzon et on a vu Vierzon\nT'as voulu voir Vesoul et on a vu Vesoul\nT'as voulu voir Honfleur et on a vu Honfleur\nT'as voulu voir Hambourg et on a vu Hambourg\nJ'ai voulu voir Anvers, on a revu Hambourg\nJ'ai voulu voir ta soeur et on a vu ta mère, comme toujours.\n\nT'as plus aimé Vierzon, on a quitté Vierzon\nT'as plus aimé Vesoul, on a quitté Vesoul\nT'as plus aimé Honfleur, on a quitté Honfleur\nT'as plus aimé Hambourg, on a quitté Hambourg\nT'as voulu voir Anvers, on a vu qu'ses faubourgs\nT'as plus aimé ta mère, on a quitté ta soeur, comme toujours.\n\n[A7]          [Dm] [G7]                    [C]    [A7]                [Dm] [G7]                [C]\nMais, je te le dis, je n'irai pas plus loin, mais je te préviens, j'irai pas а Paris\n[D]                          [E7]      [D]                 [E7]         [D]          [E7]         [D]            [E7]\nD'ailleurs, j'ai horreur de tous les flonflons de la valse musette et de l'accordéon\n\nT'as voulu voir Paris et on a vu Paris\nT'as voulu voir Dutronc et on a vu Dutronc\nJ'ai voulu voir ta soeur, j'ai vu l'Mont Valérien\nT'as voulu voir Hortense, elle était dans l'Cantal\nJe voulais voir Byzance et on a vu Pigalle\nА la gare St-Lazare, j'ai vu \"Les Fleurs du Mal\", par hasard\n\nT'as plus aimé Paris, on a quitté Paris\nT'as plus aimé Dutronc, on a quitté Dutronc\nMaintenant, j'confonds ta soeur et le Mont Valérien\nDe c'que je sais d'Hortense, j'irai plus dans l'Cantal\nEt tant pis pour Byzance puisque que j'ai vu Pigalle\nEt la gare St-Lazare, c'est cher et ça fait mal, au hasard\n\n[A7]          [Dm] [G7]                    [C]    [A7]                [Dm] [G7]                [C]\nMais, je te le dis, je n'irai pas plus loin, mais je te préviens, j'irai pas а Paris\n[D]                          [E7]      [D]                 [E7]         [D]          [E7]         [D]            [E7]\nD'ailleurs, j'ai horreur de tous les flonflons de la valse musette et de l'accordéon\n"
   },
   {
     "id": "vida-de-rico",
@@ -6211,6 +8019,22 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/viva-espana.md",
     "content": "---\ntitle: \"Viva España\"\nartist: \"Tuna de Filosofía y Letras de Málaga\"\nkey: \"A\"\ncapo: 0\ntempo: 100\ntags: [\"tuna\", \"español\"]\n---\n\nENTRE FLORES [Dm] FANDANGUILLOS Y ALEGRIAS,\nNACIO MI [C] ESPAÑA, LA [A#] TIERRA DEL [A] AMOR\nSOLO DIOS PUDIERA [Dm] HACER TANTA BELLEZA\nY ES [C] IMPOSIBLE QUE [A#] PUEDA HABER [A] DOS\n[Gm] ESPAÑA SIEMPRE HA SIDO Y [A] SERA\n[Gm] ETERNO PARAISO SIN [A] IGUAL\nPOR ESO SE OYE [D] ESTE CANTAR\nQUE VIVA ESPAÑA, Y SIEMPRE [A] LA RECORDARA\nQUE VIVA ESPAÑA, LA TUNA [D] CANTA CON AMOR\nQUE VIVA ESPAÑA, LA VIDA TIENE [A] OTRO COLOR\nESPAÑA ES LA [A] [A#] [C] [Dm] MEJOR\nQUE BONITO ES EL [Dm] MAR MEDITERRÁNEO\nLA COSTA [C] BRAVA Y [A#] LA COSTA DEL [A] SOL\nLA SARDANA Y EL FANDANGO [Dm] ME EMOCIONAN\nPORQUE EN SUS [C] NOTAS HAY [A#] VIDA Y HAY [A] AMOR\nY [Gm] TODOS SABEN QUE ES [A] VERDAD,\n[Gm] Y LLORAN CUANDO TIENEN QUE [A] MARCHAR\n## Verso 1\nPOR ESO...\n"
+  },
+  {
+    "id": "voglio-vederti-danzare",
+    "title": "Voglio vederti danzare",
+    "artist": "Franco Battiato",
+    "key": "C",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "italiano",
+      "pop",
+      "clásico",
+      "80s"
+    ],
+    "file": "canciones/voglio-vederti-danzare.md",
+    "content": "---\ntitle: \"Voglio vederti danzare\"\nartist: \"Franco Battiato\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"italiano\", \"pop\", \"clásico\", \"80s\"]\n---\n\n> 532 52(2) 502/ 60 502 (3) 52 532 /53 402(2) 40 422 40/ 532 52(2) 53\n\n## Verso 1\nIntro:  [C] [Am] [F] / [C] [G] [Am] [F]\n\n[C] [G] [Dm] [Am]/ [C] [G]/ [C] [F] [G]\nVoglio vederti danzare\nCome le zingare del deserto\nCon candelabri in testa\nO come le balinesi nei giorni di festa\n\n[C] [G] [Dm] [Am]/ [C] [G]/ [C] [F] [G]\nVoglio vederti danzare\nCome i Derviches Tourneurs che girano \nSulle spine dorsali,\nO al suono di cavigliere del Kathakali.\n\n[F]_[C]/ [G] [Am] /[F]_[C]/ [G] -[A]\nE gira tutt’intorno alla stanza\nMentre si danza, danza\nE gira tutt’intorno alla stanza\nMentre si danza\n\n[D] [A]/ [Em] [Bm]/ [D] [A]/ [D] [G]-[A]\nE Radio Tirana trasmette,\nMusiche balcaniche mentre,\nDanzatori bulgari\nA piedi nudi sui bracieri ardenti\n\n[D] [A] [Em] [Bm]/ [D] [A]/ [B]\nNell'Irlanda del Nord, nelle balere estive\nCoppie di anziani che ballano\nAl ritmo di sette ottavi\n\n> 532 52(2) 502/ 60 502 (3) 52 532 /53 402(2) 40 422 40/ 532 52(2) 53\n\n[F] [C]/ [G] [Am] /[F] [C]/ [G] [A]\nE gira tutt’intorno alla stanza\nMentre si danza, danza\nE gira tutt’intorno alla stanza\nMentre si danza\n\n[D] [A]/ [Em] [Bm]/ [D] [A]/ [D] [G] [A]\nNei ritmi ossessivi la chiave dei riti tribali\nRegni di sciamani e suonatori zingari ribelli\n\n[D] [A]/ [Em] [Bm]/ [D] [A]/  [B]\nNella Bassa padana, nelle balere estive,\nCoppie di anziani che ballano,\nVecchi valzer viennesi\n[E] [C#m] [A] [E]/ [B] [C#m] [A] [E]\n"
   },
   {
     "id": "volando-voy",
@@ -6308,6 +8132,21 @@ export const DEFAULT_SONGS = [
     "content": "---\ntitle: \"Y nos dieron las diez\"\nartist: \"Joaquín Sabina\"\nkey: \"F\"\ncapo: 0\ntempo: 100\ntags: [\"ranchera\", \"canción de autor\", \"clásico\"]\n---\n\n## Verso 1\n[F] [C] [Dm] [G] [C] [G7] [C]\n\n[C] Fue en un pueblo con [Dm] mar, una [G7] noche, después de un con[C]cierto.\nTú reinabas de[Dm7]trás, de la [G7] barra del único [C] bar que vimos abierto.\n[C7] Cántame una can[F]ción al oído, y te pongo un cu[C]bata.\nCon una condi[D7]ción, que me dejes abierto el balcón de tus ojos de [G] gata. [G7]\n[C] Loco por cono[Dm]cer los se[G7]cretos, de mi dormi[C]torio\nEsa noche can[Dm7]té, al pi[G7]ano del amanecer, [C] todo mi repertorio.\n\n[C] Los clientes del [Dm] bar, uno a [G7] uno, se fueron mar[C]chando\nTú saliste a ce[Dm7]rrar, yo me [G7] dije cuidado, chaval, te estás enamo[C]rando\n[C7] Luego todo pa[F]só de repente, mi dedo en tu [C] espalda dibujó un corazón,\n[D7] Mi mano le correspondió debajo de tu [G] falda. [G7]\n[C] Caminito al hos[Dm]tal nos be[G7]samos en cada fa[C]rola\nEra un pueblo con [Dm7] mar yo que[G7]ría dormir contigo y tú no que[C]rías dormir sola.\n\n[F] Y nos dieron las [C] diez, y las once, [Dm] las doce y la [G7] una y las dos y las [C] tres\nY des[F]nudos al ano[C]checer, [Dm] nos encon[G7]tró la [C] luna.\n\n[C] Nos dijimos a[Dm]diós, oja[G7]lá que volvamos a [C] vernos.\nEl verano aca[Dm7]bó, el o[G7]toño duró lo que tarda en lle[C]gar el invierno\n[C7] Y a tu pueblo el a[F]zar, otra vez, el verano si[C]guiente\nMe llevó y al fi[D7]nal del concierto me puse a buscar tu cara entre la [G] gente. [G7]\n[C] Y no hallé quien, de [Dm] ti, me di[G7]jera ni media pa[C]labra.\nParecía como [Dm7] si nos qui[G7]siera gastar el destino una [C] broma macabra.\n\n[C] No había nadie de[Dm]trás de la [G7] barra del otro ve[C]rano.\nY en lugar de tu [Dm7] bar, me encon[G7]tré una sucursal del Banco Hispanoame[C]ricano\n[C7] Tu memoria ven[F]gué a pedradas, contra los cris[C]tales.\nSé que no lo so[D7]ñé, protestaba mientras me esposaban los munici[G]pales. [G7]\n[C] En mi declara[Dm]ción ale[G7]gué que llevaba tres [C] copas\nY empecé esta can[Dm7]ción en el [G7] cuarto donde aquella vez te qui[C]taba la ropa.\n\n[F] Y nos dieron las [C] diez, y las once, [Dm] las doce y la [G7] una y las dos y las [C] tres\nY des[F]nudos al ano[C]checer, [Dm] nos encon[G7]tró la [C] luna (2)\n"
   },
   {
+    "id": "yalla-bina-yalla",
+    "title": "Yalla Bina Yalla (يالا بينا يالا)",
+    "artist": "Popular",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "árabe",
+      "pop",
+      "tradicional"
+    ],
+    "file": "canciones/yalla-bina-yalla.md",
+    "content": "---\ntitle: \"Yalla Bina Yalla (يالا بينا يالا)\"\nartist: \"Popular\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"árabe\", \"pop\", \"tradicional\"]\n---\n\n## Verso 1\n[Am] [G] [F] [E]\nيلا بينا يلا يا حبيبي يلا\nنفرح ونقول ماشاء الله\nيلا بينا على طول\nاللي بينا يطول\nيلا بينا على طول، اللي بينا يطول\nيا عيني، ويلي ويلي\nويلي ويلي، قولو ان شالله\n"
+  },
+  {
     "id": "yellow-submarine",
     "title": "Yellow Submarine",
     "artist": "The Beatles",
@@ -6338,6 +8177,21 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/yellow.md",
     "content": "---\ntitle: \"Yellow\"\nartist: \"Coldplay\"\nkey: \"G\"\ncapo: 2\ntempo: 88\ntags: [\"pop\", \"rock\", \"2000s\", \"balada\"]\n---\n\n## Intro\n[G] [D] [C] [G]\n\n## Verso 1\n[G] Look at the stars\nLook how they shine for [D]you\nAnd everything you [C]do\nYeah, they were all yellow. [G]\n\n[G] I came along\nI wrote a song for [D]you\nAnd all the things you [C]do\nAnd it was called, \"Yellow\". [G]\n\n[G] So then I took my [D]turn\nOh, what a thing to have [C]done\nAnd it was all yellow. [G]\n\n## Coro\n[C] Your skin, oh yeah, your [Em]skin and [D]bones\n(Ooh) [C]turn into [Em]something [D]beautiful\n(Ah) [C]and you know, [Em]you know I [D]love you so, [C]\nYou know I love you so.\n\n## Verso 2\n[G] I swam across\nI jumped across for [D]you\nOh, what a thing to [C]do\n'Cause you were all yellow. [G]\n\n[G] I drew a line\nI drew a line for [D]you\nOh, what a thing to [C]do\nAnd it was all yellow. [G]\n\n## Coro\n[C] And your skin, oh, yeah, your [Em]skin and [D]bones\n(Ooh) [C]turn into [Em]somethin' [D]beautiful\n(Ah) [C]and you know, [Em]for you, I'd [D]bleed myself dry, [C]\nFor you, I'd bleed myself dry.\n\n## Puente\n[G] It's true\nLook how they shine for [D]you\nLook how they shine for [C]you\nLook how they shine for-\n[G] Look how they shine for [D]you\nLook how they shine for [C]you\nLook how they shine.\n\n## Outro\n[G] Look at the stars\nLook how they shine for [Em]you\nAnd all the things that you [C]do... [G]\n"
+  },
+  {
+    "id": "yerushalaim-shel-zahav",
+    "title": "Yerushalaim Shel Zahav (ירושלים של זהב)",
+    "artist": "Naomi Shemer",
+    "key": "Am",
+    "capo": 0,
+    "tempo": 100,
+    "tags": [
+      "hebreo",
+      "tradicional",
+      "himno"
+    ],
+    "file": "canciones/yerushalaim-shel-zahav.md",
+    "content": "---\ntitle: \"Yerushalaim Shel Zahav (ירושלים של זהב)\"\nartist: \"Naomi Shemer\"\nkey: \"Am\"\ncapo: 0\ntempo: 100\ntags: [\"hebreo\", \"tradicional\", \"himno\"]\n---\n\n## Transliteración\n(NAOMI SHEMER)\nרושלים של זהב‎\n\n[Am] [Dm]/ [A7]/ [Dm]/ [Am] [E7] [Am]\nAvir harim tsalul kayayin, vereaj oranim,\nnisa beru'aj ha'arbayim, im kol pa'amonim.\nUvetardemat ilan va'even, shvuyá bajalomá,\nha'ir asher badad yoshevet, uvelibá jomá.\n\n[Am] [Dm] [C]/ [F] [Am]/  [F] [C]/ [Am] [E7] [Am]\nYerushalayim shel zahav\nveshel nejoshet veshel or\n(bis)\nhaló lejol shiraij ani kinor\n\nEijá yavshú borot hamayim, kikar hashuk reiká\nve'ein poked et har habayit, ba'ir ha'atiká.\nUvame'arot asher basela meyalelot rujot,\nve'ein yored el yam hamelaj bederej yerijo.\n\n[Am] [Dm] [C]/ [F] [Am]/  [F] [C]/ [Am] [E7] [Am]\nYerushalayim shel zahav\nveshel nejoshet veshel or\n(bis)\nhaló lejol shiraij ani kinor\n\n[Am] [Dm]/ [A7]/ [Dm]/ [Am] [E7] [Am]\nAj bevo'i hayom lashir laj, velaj lik'shor k'tarim\nkatonti mitze'ir bana'ij\nUme'ajaron ham'shorerim.\nKi shmej tzorev et hasfatayim\nkeneshikat saraf ,\nim eshkajej yerushalayim asher kulá zahav...\n\n[Am] [Dm] [C]/ [F] [Am]/  [F] [C]/ [Am] [E7] [Am]\nYerushalayim shel zahav\nveshel nejoshet veshel or\n(bis)\nhaló lejol shiraij ani kinor\n\n[Am] [Dm]/ [A7]/ [Dm]/ [Am] [E7] [Am]\nJazarnu el borot hamayim lashuk velakikar,\nshofar koré behar habayit ba'ir ha'atiká.\nUvame'arot asher basela\nalfei shmashot zorjot,\nnashuv nered el yam hamelaj bederej yerijo!\n\n## Original\n[Am] [Dm]/ [A7]/ [Dm]/ [Am] [E7] [Am]\nהאוויר צלול כיין\nוריח אורנים\nנישא ברוח הערביים\nעם קול פעמונים\nובתרדמת אילן ואבן\nשבויה בחלומה\nיר אשר בדד יושבת\nובליבה חומה\n[Am] [Dm] [C]/ [F] [Am]/  [F] [C]/ [Am] [E7] [Am]\nירושלים של זהב\nושל נחושת ושל אור\nהלוא לכל שירייך\nאני כינור\nאיך יבשו בורות המים\nכיכר השוק ריקה\nואין פוקד את הר הבית\nבעיר העתיקה\nובמערות אשר בסלע\nמייללות רוחות\nואין יורד אל ים המלח\nבדרך יריחו\nפזמון)\nאך בבואי היום לשיר לך\nולעטר כתרים\nקטונתי מצעיר בנייך\nומאחרון המשוררים\nכי שמך צורב שפתיים\nכנשיקת שרף\nאם אשכחך ירושלים\nאשר כולה זהב\n"
   },
   {
     "id": "yesterday",
@@ -6400,6 +8254,21 @@ export const DEFAULT_SONGS = [
     ],
     "file": "canciones/yolanda.md",
     "content": "---\ntitle: \"Yolanda\"\nartist: \"Pablo Milanés\"\nkey: \"C\"\ncapo: 0\ntempo: 100\ntags: [\"nueva trova\", \"balada\", \"cubano\"]\n---\n\n## Intro\n[C] [F] [G] [C]\n\n[C] Esto no puede ser no más que una can[F]ción\n[G] Quisiera fuera una declaración de [C] amor\nRomántica, sin reparar en formas [F] tales\nQue [G] pongan freno a lo que siento ahora a rau[C]dales\n\n[C] Te amo, [F] te amo, [G] eternamente, [C] te amo\n\n[C] Si me faltaras no voy a mo[F]rirme\n[G] Si he de morir quiero que sea con[C]tigo\nMi soledad se siente acompa[F]ñada,\nPor [G] eso a veces sé qué nece[C]sito\n\n[C] Tu mano, [F] tu mano, [G] eternamente, [C] tu mano\n\n[C] Cuando te vi, sabía que era [F] cierto\n[G] Este temor de haberte descu[C]bierto\nTú me desnudas con siete ra[F]zones\nY [G] abres el pecho siempre que me [C] colmas\n\n[C] De amores, [F] de amores,\n[G] Eternamente [C] de amores\n\n[C] Si alguna vez me siento derrum[F]bado\n[G] Renuncio a ver el sol cada ma[C]ñana\nRezando el credo que me has ense[F]ñado\n[G] Miro a tu cara y digo en la ven[C]tana\n\n[C] Yolanda, [F] Yolanda, [G] eternamente Yo[C]landa\n"
+  },
+  {
+    "id": "za-tebe-horata-govoryat",
+    "title": "Za tebe horata govoryat (За тебе хората говорят)",
+    "artist": "Toni Dimitrova",
+    "key": "Am",
+    "capo": 6,
+    "tempo": 100,
+    "tags": [
+      "búlgaro",
+      "pop",
+      "90s"
+    ],
+    "file": "canciones/za-tebe-horata-govoryat.md",
+    "content": "---\ntitle: \"Za tebe horata govoryat (За тебе хората говорят)\"\nartist: \"Toni Dimitrova\"\nkey: \"Am\"\ncapo: 6\ntempo: 100\ntags: [\"búlgaro\", \"pop\", \"90s\"]\n---\n\n## Transliteración\n- [Am]          [E]    [Am]                    [E]   [Am]\nOtdavna jórata govoriat, che ti si tǎmen leten oblak\n[Dm]          [Am]                     [E]                    [Am]\nPriízhdash bǎrzo, i otminavash, i posle sto bedí, sled teb ostaviash (2)\n\n[Am]                       [E]     [Am]                                 [E]   [Am]\nNo da poviarvam ne, ne moga, az vizhdam slǎntse f tvoia pogled,\n[Dm]                     [Am]                [E]                      [Am]\nS lǎchi ot nézhnost, ti fse me galish, i strasti ógneni, vǎv mene palish (2)  (ti/vie= tú/vos.)\n\n[A#m]            [F]    [A#m]                               [F]          [A#m]\nI oshte horata govoryat, che ti napomnyash dǎzhd poroen.\n[D#m]          [A#m]                           [F]                           [A#m]\n> **#6\nZalivash krehki trevi zeleni, pogubvash vsékigo, nay-mnogo, mene (2)\n\n[Bm]                             [F#]      [Bm]                   [F#].    [Bm]\nDa vyarvam v dumi, ne, ne iskam, za mene ti si ruchey bistǎr!\n[Em]           [Bm]                          [F#]                 [Bm]\nPred tebe samo az kolenicha, otpivam svétlina i te obicham! (2)\n\n## Original\n> #1\n[Am]           [E]            [Am]                 [E]                  [Am]\nОтдавна хората говорят, че ти си тъмен летен облак\n[Dm]                    [Am]                           [E]                [Am]\nПрииждаш бързо, и отминаваш, и после сто беди, след теб оставяш (2)\n\n[Am]           [E]                       [Am]                                    [E]     [Am]\nНо да повярвам не, не мога, аз виждам слънце в твоя поглед.\n[Dm]                         [Am]                              [E]                 [Am]          -[A#m]\nС лъчи от нежност, ти все ме галиш, и страсти огнени, във мене палиш (2)\n\n[A#m]               [F]    [A#m]                               [F]          [A#m]\nИ още хората говорят, че ти напомняш дъжд пороен\n[D#m]                                        [A#m]                           [F]                        [A#m]\n> **#6\nЗаливаш крехки, треви зелени, погубваш всекиго, най-много мене (2)\n\n[Bm]                             [F#]      [Bm]                   [F#].    [Bm]\nДа вярвам в думи не, не искам, за мене ти си ручей бистър!\n[Em]               [Bm]                          [F#]            [Bm]\nПред тебе само аз коленича, отпивам светлина и те обичам!\n"
   },
   {
     "id": "zombie",
